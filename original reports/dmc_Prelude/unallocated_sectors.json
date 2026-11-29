@@ -1,9 +1,0 @@
-[
-  {
-    "first_physical_lba": 224975,
-    "last_physical_lba": 225124,
-    "sector_count": 150,
-    "nonzero_payload_sectors": 0,
-    "examples": []
-  }
-]

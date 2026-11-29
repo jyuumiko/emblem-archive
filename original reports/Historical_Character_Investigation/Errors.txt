@@ -1,4 +1,0 @@
-Missing message: Dengeki/MG1/GEVMSG21.MES
-Missing message: Dengeki/MG1/GEVMSG62.MES
-Missing message: Prelude/MG1/GEVMSG21.MES
-Missing message: Prelude/MG1/GEVMSG62.MES
