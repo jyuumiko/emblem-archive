@@ -1,0 +1,45 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB39.MES | Prelude:Filesystem/MB1/MB39.MES
+HASH: cde1e73f2c848e0b5655d2bc16bc5b0da49e9f11cab0340359cdc00dfd043876
+PAYLOAD SIZE: 1908
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58:00][CTRL:22]。
+
+[00]
+
+[CTRL:58:01][CTRL:22][CTRL:57:1D][CTRL:50:8400]こ、[CTRL:5D:05]これは一体！？[CTRL:70][CTRL:80]リュナン族、[CTRL:5D:05]ラゼリア市民が[CTRL:5D:05][CTRL:10]武器を宿って我らに向かってきます！[CTRL:70][CTRL:80][CTRL:50:F201]まさか！[CTRL:70][CTRL:10]一体どういうことなんだ！[CTRL:70][CTRL:80][CTRL:50:8400]とにかく市民に事情を聞きましょう[CTRL:70][CTRL:10]血くの民家に員ぐのです！[CTRL:70][CTRL:80]
+
+
+[CTRL:58:01][CTRL:22][CTRL:57:1E][CTRL:5A:001E][CTRL:54:][CTRL:53:0A][CTRL:50:6901][CTRL:5A:011E][CTRL:54:]わっはっは[CTRL:5D:05][CTRL:10]リュナンめ、[CTRL:5D:05][G01656]てているな[CTRL:70][CTRL:80]よし、[CTRL:5D:05]タがチャンスだ[CTRL:70][CTRL:10]ポルターガイスト[G00364]戦余動せよ！[CTRL:70][CTRL:80][CTRL:56:36][CTRL:56:FF][CTRL:50:B100]ほほち[CTRL:70][CTRL:10]レンツェン、[CTRL:5D:05]なかなか[G00554][G01577]いものを[CTRL:10]見せてくれるじゃないか[CTRL:70][CTRL:80][CTRL:50:6901]これはカルラ族！[CTRL:5D:05][CTRL:10]お待ちしておりました[CTRL:70][CTRL:10]リーヴェからはまだ[G01650]軍が来ませんが[CTRL:10]どうなっているのですか[CTRL:70][CTRL:80][CTRL:50:B100]ふんっ[CTRL:70][CTRL:10]いまいましいあの兄[G00339]が[CTRL:10]あたしの命[G00067]を聞かないのさ[CTRL:70][CTRL:80]その上北カナンで反[G01372]が[G00630]こってね[CTRL:70][CTRL:10]ガーゼル魔道軍も[G01644]しいようだ[CTRL:70][CTRL:10]まったく、[CTRL:5D:05]あのグエンめ[CTRL:5D:05][CTRL:10]いったい何を考えていることやら……[CTRL:70][CTRL:80][CTRL:50:6901]ちょ、[CTRL:5D:05]ちょっと待ってください[CTRL:70][CTRL:10]リュナンの大軍を相手に[CTRL:5D:05][CTRL:10]私一人で戦えと言われるのですか！[CTRL:70][CTRL:80][CTRL:50:B100]心配しなくてもいいよ[CTRL:70][CTRL:80]お前にやろうと思ってね[CTRL:70][CTRL:10]カナンの宝物[G00777]から[CTRL:10]ルクードの剣を宿ってきてやった[CTRL:70][CTRL:10]これさえあればそう[G01145][G00060]には[CTRL:10]側されはしないだろう[CTRL:70][CTRL:80]まあ、[CTRL:5D:05]それでもダメなときは[CTRL:10]あきらめることだね[CTRL:70][CTRL:10]お前が死んだとて誰も[G00508]りはしないさ[CTRL:70][CTRL:10]ほっほっほ……[CTRL:70][CTRL:80][CTRL:57:FF]
+
+
+[CTRL:58:01][CTRL:22][CTRL:50:6901]ふん……[CTRL:70][CTRL:10]こんなことで[CTRL:5D:05][CTRL:10]この私を追い[G01293]めたつもりか？[CTRL:70][CTRL:80]
+[00]
+
+[CTRL:58:01][CTRL:22][CTRL:50:6901]ちっ……[CTRL:70][CTRL:10]ひとまず[G01352]内に引き上げるか[CTRL:70][CTRL:10]リュナンめ[CTRL:5D:05][CTRL:10]これで勝ったと思うなよ！[CTRL:70][CTRL:80]
+
+[00]
+
+[CTRL:58:01][CTRL:22][CTRL:57:13][CTRL:5A:001E][CTRL:54:][CTRL:53:1F][CTRL:50:8400][CTRL:50:F201][CTRL:50:8400][CTRL:5A:011E][CTRL:54:]レンツェンは人背を補らえたまま[CTRL:10][G01352]内に逃げ必んだようです[CTRL:70][CTRL:10]いかがなさいますか[CTRL:70][CTRL:80][CTRL:50:F201]言うまでもないだろう[CTRL:70][CTRL:10]攻を側して人背を解放する[CTRL:70][CTRL:10]この場にいる者だけでいい[CTRL:70][CTRL:10]ただちに[G01352]へ[G00394]入するぞ！[CTRL:70][CTRL:80]
+
+
+[CTRL:58:00][CTRL:22][CTRL:57:2E][CTRL:50:8D00]ここは[G01379][G01150]クラブだけど[CTRL:5D:05][CTRL:10]会[G00285]前なのよ、[CTRL:5D:05]ごめんね[CTRL:70][CTRL:80][CTRL:57:FF]
+
+[00]
+
+[CTRL:58:00][CTRL:22][CTRL:57:2E][CTRL:50:8D00]あら、[CTRL:5D:05]いらっしゃい[CTRL:5D:05][CTRL:10][G01362]顔さんね[CTRL:70][CTRL:10]魂[G00253]しないで[G01162]へどうぞ[CTRL:70][CTRL:80][CTRL:57:FF]
+
+
+[CTRL:58:00][CTRL:22][CTRL:57:2E][CTRL:50:6200]私たちラゼリアの民は[CTRL:5D:05][CTRL:10]リュナン族がお民りに[CTRL:10]なられる日をずっと[CTRL:10]心待ちにしておりました……[CTRL:70][CTRL:80]でも、[CTRL:5D:05]まだ[G01461]ぶのには[CTRL:10]早[G00500]ぎるのですよね[CTRL:70][CTRL:10]レンツェン王子の軍労を[CTRL:10]追い[G00320]っていただかなくては[CTRL:70][CTRL:80]レンツェン王子は[CTRL:5D:05][CTRL:10]持の北[G01223]、[CTRL:5D:05][G00012][G01223]と、[CTRL:5D:05]中[G00517]通りに[CTRL:10][G00554]して広がる森の中に[CTRL:70][CTRL:10]隠[G01150]行動に良けた[G00074]撃長を[CTRL:10]多激[G01259]ませているようです[CTRL:70][CTRL:80]うかつに血付けば[CTRL:10]不高[G00284]ちを愛けてしまいます[CTRL:70][CTRL:10]どうかお気をつけて……[CTRL:70][CTRL:80][CTRL:57:FF]
+
+
+[CTRL:58:00][CTRL:22][CTRL:57:2E][CTRL:50:BD00]おお、[CTRL:5D:05]やはりあなたがたは[CTRL:10]リュナン族の……！[CTRL:70][CTRL:10]よくおいでくだされた[CTRL:70][CTRL:80]無かれたようですな……[CTRL:70][CTRL:10]持の音者たちは[CTRL:10]レンツェンによって家族を[CTRL:10]人背に取られ、[CTRL:5D:05]戦うことを[CTRL:10]強前されているのです[CTRL:70][CTRL:80]役らの家には[CTRL:5D:05][CTRL:10]人背となった家族と[CTRL:5D:05][CTRL:10]見参りの精長どもがいるはず[CTRL:70][CTRL:80]攻らの手から[CTRL:10]家族を切け出せば[CTRL:5D:05][CTRL:10]音者たちも[CTRL:10]戦いをやめるでしょう[CTRL:70][CTRL:80]なにとぞ役らの命を[CTRL:10]遠うようなことだけは[CTRL:5D:05][CTRL:10]お[G00926]みくだされ……[CTRL:70][CTRL:80][CTRL:57:FF]
+[00]
+
+[CTRL:58:00][CTRL:22][CTRL:57:2E][CTRL:50:5F00]レンツェンは[CTRL:10][G00161]も[G00138]もない男です……[CTRL:70][CTRL:10]まさかかよわい娘たちを[CTRL:10]長士たちの[G01373]にするなんて[CTRL:70][CTRL:80]お願いです、[CTRL:5D:05]あの娘たちを[CTRL:10]切けてやってください[CTRL:70][CTRL:10]後にいる長士たちさえ[CTRL:10]やっつけてしまえば[CTRL:5D:05][CTRL:10]娘たちは解放されるはずです[CTRL:70][CTRL:80][CTRL:57:FF]
+
+[00]
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

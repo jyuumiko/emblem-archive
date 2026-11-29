@@ -1,0 +1,101 @@
+Credits and Acknowledgements
+
+Emblem Saga Research Project
+
+An independent research and preservation initiative dedicated to investigating the development history, unused content, technical structures and original creative direction of Emblem Saga and TearRing Saga.
+
+Research and Development
+
+Emblem Saga Research Contributors
+
+Project direction and research methodology.
+
+Acquisition and examination of prototype resources.
+
+Comparative analysis of Dengeki, Prelude and Final.
+
+Binary investigation and verification.
+
+Manual glyph identification and contextual validation.
+
+Investigation of unused characters, narrative material and game mechanics.
+
+Historical research and documentation.
+
+Testing and refinement of reconstruction utilities.
+
+Original Game Development
+
+Acknowledgement is given to:
+
+Shouzou Kaga — original game design and creative direction.
+
+Tirnanog — original game development.
+
+Enterbrain — original game publication.
+
+MediaWorks and Dengeki PlayStation — historical prototype distribution and preservation context.
+
+The original artists, programmers, writers, composers, designers and other contributors involved in the development of Emblem Saga and TearRing Saga.
+
+This research project is independent and is not affiliated with or endorsed by the original developers or publishers.
+
+Historical Research and Community Resources
+
+Acknowledgement is also given to the researchers, translators and preservation communities whose work contributed to the wider understanding of Emblem Saga, TearRing Saga and Fire Emblem development history.
+
+Relevant community resources include:
+
+Serenes Forest — historical interviews and pre-release development information.
+
+Fire Emblem Wiki — character names, terminology and historical reference material.
+
+The Cutting Room Floor — documentation of unused video game content and preservation research.
+
+PSX-SPX — technical documentation of PlayStation hardware and data formats.
+
+Previously documented discoveries are distinguished from findings independently recovered or verified during this investigation.
+
+Software and Technical Dependencies
+
+Python — primary research and utility development language.
+
+Pillow — image processing, font reconstruction and graphical analysis.
+
+Capstone — MIPS executable disassembly.
+
+Python Standard Library — binary parsing, hashing, archive processing and structured data export.
+
+Git and GitHub — source control, documentation and research distribution.
+
+All third-party software remains subject to its respective licence.
+
+Copyright and Ownership
+
+Emblem Saga, TearRing Saga, Fire Emblem, their respective characters, artwork, music, dialogue, game data and associated intellectual property belong to their respective rights holders.
+
+The MIT License applies only to original project material that the repository contributors have the right to license. It does not grant permission to distribute or reuse third-party game assets.
+
+The project does not claim ownership of the original games or their intellectual property.
+
+Research Integrity
+
+This project distinguishes between:
+
+Confirmed binary evidence.
+
+Independently verified resource locations.
+
+Recovered textual and graphical data.
+
+Contextual linguistic reconstruction.
+
+Historical documentation.
+
+Unconfirmed interpretations and hypotheses.
+
+The objective is to preserve, document and investigate the surviving development history of Emblem Saga while maintaining transparent and reproducible research practices.
+
+Special Thanks
+
+To the video game preservation, reverse-engineering, translation and Fire Emblem communities for their continued efforts to document and preserve otherwise inaccessible aspects of video game history.

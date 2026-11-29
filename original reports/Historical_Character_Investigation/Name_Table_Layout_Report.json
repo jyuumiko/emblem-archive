@@ -1,0 +1,2690 @@
+[
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 24,
+    "records": 1,
+    "candidate_score": 1.0
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 24,
+    "records": 1,
+    "candidate_score": 1.0
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 24,
+    "records": 1,
+    "candidate_score": 1.0
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 12,
+    "records": 35,
+    "candidate_score": 0.971
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 12,
+    "alignment": 0,
+    "records": 64,
+    "candidate_score": 0.953
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 24,
+    "records": 18,
+    "candidate_score": 0.944
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 24,
+    "records": 18,
+    "candidate_score": 0.944
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 20,
+    "alignment": 8,
+    "records": 34,
+    "candidate_score": 0.941
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 20,
+    "alignment": 8,
+    "records": 34,
+    "candidate_score": 0.941
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 0,
+    "records": 29,
+    "candidate_score": 0.931
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 4,
+    "records": 27,
+    "candidate_score": 0.926
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 0,
+    "records": 26,
+    "candidate_score": 0.923
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 0,
+    "records": 26,
+    "candidate_score": 0.923
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 20,
+    "alignment": 16,
+    "records": 36,
+    "candidate_score": 0.917
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 20,
+    "alignment": 16,
+    "records": 36,
+    "candidate_score": 0.917
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 20,
+    "alignment": 8,
+    "records": 36,
+    "candidate_score": 0.917
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 28,
+    "records": 24,
+    "candidate_score": 0.917
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 20,
+    "alignment": 0,
+    "records": 34,
+    "candidate_score": 0.912
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 20,
+    "alignment": 0,
+    "records": 34,
+    "candidate_score": 0.912
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 4,
+    "records": 22,
+    "candidate_score": 0.909
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 4,
+    "records": 22,
+    "candidate_score": 0.909
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 20,
+    "alignment": 16,
+    "records": 33,
+    "candidate_score": 0.909
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 20,
+    "records": 32,
+    "candidate_score": 0.906
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 20,
+    "records": 32,
+    "candidate_score": 0.906
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 8,
+    "alignment": 4,
+    "records": 100,
+    "candidate_score": 0.9
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 16,
+    "alignment": 12,
+    "records": 50,
+    "candidate_score": 0.9
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 16,
+    "records": 20,
+    "candidate_score": 0.9
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 16,
+    "alignment": 4,
+    "records": 49,
+    "candidate_score": 0.898
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 0,
+    "records": 29,
+    "candidate_score": 0.897
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 0,
+    "records": 29,
+    "candidate_score": 0.897
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 12,
+    "alignment": 8,
+    "records": 57,
+    "candidate_score": 0.895
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 16,
+    "alignment": 8,
+    "records": 38,
+    "candidate_score": 0.895
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 12,
+    "alignment": 8,
+    "records": 57,
+    "candidate_score": 0.895
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 16,
+    "alignment": 8,
+    "records": 38,
+    "candidate_score": 0.895
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 28,
+    "records": 18,
+    "candidate_score": 0.889
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 28,
+    "records": 18,
+    "candidate_score": 0.889
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 16,
+    "alignment": 4,
+    "records": 53,
+    "candidate_score": 0.887
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 16,
+    "alignment": 4,
+    "records": 53,
+    "candidate_score": 0.887
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 20,
+    "alignment": 12,
+    "records": 35,
+    "candidate_score": 0.886
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 4,
+    "records": 35,
+    "candidate_score": 0.886
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 16,
+    "records": 26,
+    "candidate_score": 0.885
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 16,
+    "records": 26,
+    "candidate_score": 0.885
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 12,
+    "alignment": 4,
+    "records": 59,
+    "candidate_score": 0.881
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 12,
+    "alignment": 4,
+    "records": 59,
+    "candidate_score": 0.881
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 8,
+    "records": 25,
+    "candidate_score": 0.88
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 8,
+    "records": 25,
+    "candidate_score": 0.88
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 12,
+    "records": 25,
+    "candidate_score": 0.88
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 8,
+    "alignment": 4,
+    "records": 99,
+    "candidate_score": 0.879
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 8,
+    "alignment": 4,
+    "records": 99,
+    "candidate_score": 0.879
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 16,
+    "alignment": 0,
+    "records": 41,
+    "candidate_score": 0.878
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 8,
+    "alignment": 0,
+    "records": 81,
+    "candidate_score": 0.877
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 8,
+    "alignment": 0,
+    "records": 81,
+    "candidate_score": 0.877
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 4,
+    "records": 32,
+    "candidate_score": 0.875
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 4,
+    "records": 32,
+    "candidate_score": 0.875
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 12,
+    "alignment": 4,
+    "records": 64,
+    "candidate_score": 0.875
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 20,
+    "alignment": 4,
+    "records": 38,
+    "candidate_score": 0.868
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 16,
+    "alignment": 12,
+    "records": 45,
+    "candidate_score": 0.867
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 20,
+    "records": 30,
+    "candidate_score": 0.867
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 16,
+    "alignment": 12,
+    "records": 45,
+    "candidate_score": 0.867
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 20,
+    "records": 30,
+    "candidate_score": 0.867
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 8,
+    "alignment": 0,
+    "records": 82,
+    "candidate_score": 0.866
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 20,
+    "records": 22,
+    "candidate_score": 0.864
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 24,
+    "records": 22,
+    "candidate_score": 0.864
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 0,
+    "records": 29,
+    "candidate_score": 0.862
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 0,
+    "records": 29,
+    "candidate_score": 0.862
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 0,
+    "records": 29,
+    "candidate_score": 0.862
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 16,
+    "alignment": 0,
+    "records": 43,
+    "candidate_score": 0.86
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 16,
+    "alignment": 0,
+    "records": 43,
+    "candidate_score": 0.86
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 12,
+    "alignment": 0,
+    "records": 64,
+    "candidate_score": 0.859
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 12,
+    "alignment": 0,
+    "records": 64,
+    "candidate_score": 0.859
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 16,
+    "records": 28,
+    "candidate_score": 0.857
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 0,
+    "records": 21,
+    "candidate_score": 0.857
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 12,
+    "records": 34,
+    "candidate_score": 0.853
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 12,
+    "records": 34,
+    "candidate_score": 0.853
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 12,
+    "records": 27,
+    "candidate_score": 0.852
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 12,
+    "records": 27,
+    "candidate_score": 0.852
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 0,
+    "records": 20,
+    "candidate_score": 0.85
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 0,
+    "records": 20,
+    "candidate_score": 0.85
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 0,
+    "records": 20,
+    "candidate_score": 0.85
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 16,
+    "alignment": 8,
+    "records": 40,
+    "candidate_score": 0.85
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 8,
+    "records": 19,
+    "candidate_score": 0.842
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 8,
+    "records": 19,
+    "candidate_score": 0.842
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 20,
+    "alignment": 0,
+    "records": 38,
+    "candidate_score": 0.842
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 20,
+    "alignment": 12,
+    "records": 36,
+    "candidate_score": 0.833
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 20,
+    "alignment": 12,
+    "records": 36,
+    "candidate_score": 0.833
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 8,
+    "records": 17,
+    "candidate_score": 0.824
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 20,
+    "records": 28,
+    "candidate_score": 0.821
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 16,
+    "alignment": 0,
+    "records": 59,
+    "candidate_score": 0.814
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 16,
+    "alignment": 0,
+    "records": 59,
+    "candidate_score": 0.814
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 12,
+    "alignment": 8,
+    "records": 53,
+    "candidate_score": 0.811
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 24,
+    "alignment": 16,
+    "records": 91,
+    "candidate_score": 0.802
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 16,
+    "records": 20,
+    "candidate_score": 0.8
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 16,
+    "records": 20,
+    "candidate_score": 0.8
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 20,
+    "alignment": 16,
+    "records": 20,
+    "candidate_score": 0.8
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 16,
+    "records": 20,
+    "candidate_score": 0.8
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 16,
+    "alignment": 0,
+    "records": 59,
+    "candidate_score": 0.797
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 8,
+    "alignment": 0,
+    "records": 63,
+    "candidate_score": 0.794
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 8,
+    "alignment": 0,
+    "records": 63,
+    "candidate_score": 0.794
+  },
+  {
+    "build": "Final",
+    "region": "Starlight_Context",
+    "record_size": 24,
+    "alignment": 8,
+    "records": 24,
+    "candidate_score": 0.792
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 20,
+    "alignment": 4,
+    "records": 38,
+    "candidate_score": 0.789
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 20,
+    "alignment": 4,
+    "records": 38,
+    "candidate_score": 0.789
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 32,
+    "alignment": 20,
+    "records": 64,
+    "candidate_score": 0.781
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 32,
+    "alignment": 24,
+    "records": 141,
+    "candidate_score": 0.78
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 32,
+    "alignment": 20,
+    "records": 27,
+    "candidate_score": 0.778
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 8,
+    "alignment": 0,
+    "records": 63,
+    "candidate_score": 0.778
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 4,
+    "records": 13,
+    "candidate_score": 0.769
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 20,
+    "alignment": 12,
+    "records": 17,
+    "candidate_score": 0.765
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 16,
+    "alignment": 4,
+    "records": 55,
+    "candidate_score": 0.764
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 16,
+    "alignment": 8,
+    "records": 282,
+    "candidate_score": 0.762
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 8,
+    "records": 21,
+    "candidate_score": 0.762
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 8,
+    "records": 21,
+    "candidate_score": 0.762
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 16,
+    "records": 29,
+    "candidate_score": 0.759
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 16,
+    "records": 29,
+    "candidate_score": 0.759
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 16,
+    "records": 29,
+    "candidate_score": 0.759
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 16,
+    "records": 29,
+    "candidate_score": 0.759
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 16,
+    "records": 29,
+    "candidate_score": 0.759
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 32,
+    "alignment": 4,
+    "records": 28,
+    "candidate_score": 0.75
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 8,
+    "records": 20,
+    "candidate_score": 0.75
+  },
+  {
+    "build": "Dengeki",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 16,
+    "records": 16,
+    "candidate_score": 0.75
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 8,
+    "records": 20,
+    "candidate_score": 0.75
+  },
+  {
+    "build": "Prelude",
+    "region": "Starlight_Context",
+    "record_size": 32,
+    "alignment": 16,
+    "records": 16,
+    "candidate_score": 0.75
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 32,
+    "alignment": 8,
+    "records": 140,
+    "candidate_score": 0.743
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 8,
+    "alignment": 0,
+    "records": 342,
+    "candidate_score": 0.734
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 12,
+    "alignment": 0,
+    "records": 33,
+    "candidate_score": 0.727
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 12,
+    "alignment": 4,
+    "records": 29,
+    "candidate_score": 0.724
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 24,
+    "alignment": 4,
+    "records": 47,
+    "candidate_score": 0.723
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 20,
+    "alignment": 12,
+    "records": 18,
+    "candidate_score": 0.722
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 20,
+    "alignment": 0,
+    "records": 18,
+    "candidate_score": 0.722
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 12,
+    "alignment": 0,
+    "records": 336,
+    "candidate_score": 0.72
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 16,
+    "alignment": 4,
+    "records": 128,
+    "candidate_score": 0.719
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 20,
+    "alignment": 16,
+    "records": 21,
+    "candidate_score": 0.714
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 20,
+    "alignment": 16,
+    "records": 21,
+    "candidate_score": 0.714
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 8,
+    "records": 21,
+    "candidate_score": 0.714
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 20,
+    "alignment": 12,
+    "records": 114,
+    "candidate_score": 0.711
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 8,
+    "alignment": 4,
+    "records": 153,
+    "candidate_score": 0.706
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 20,
+    "alignment": 8,
+    "records": 17,
+    "candidate_score": 0.706
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 12,
+    "alignment": 0,
+    "records": 34,
+    "candidate_score": 0.706
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 20,
+    "alignment": 8,
+    "records": 17,
+    "candidate_score": 0.706
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 20,
+    "alignment": 8,
+    "records": 17,
+    "candidate_score": 0.706
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 28,
+    "records": 10,
+    "candidate_score": 0.7
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 28,
+    "records": 10,
+    "candidate_score": 0.7
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 12,
+    "alignment": 8,
+    "records": 30,
+    "candidate_score": 0.7
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 20,
+    "alignment": 0,
+    "records": 53,
+    "candidate_score": 0.698
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 16,
+    "alignment": 0,
+    "records": 59,
+    "candidate_score": 0.695
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 16,
+    "alignment": 0,
+    "records": 59,
+    "candidate_score": 0.695
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 20,
+    "alignment": 0,
+    "records": 111,
+    "candidate_score": 0.694
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 8,
+    "alignment": 4,
+    "records": 499,
+    "candidate_score": 0.693
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 24,
+    "alignment": 12,
+    "records": 159,
+    "candidate_score": 0.692
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 24,
+    "alignment": 8,
+    "records": 138,
+    "candidate_score": 0.688
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 12,
+    "alignment": 8,
+    "records": 32,
+    "candidate_score": 0.688
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 12,
+    "alignment": 8,
+    "records": 32,
+    "candidate_score": 0.688
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 12,
+    "alignment": 0,
+    "records": 35,
+    "candidate_score": 0.686
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 8,
+    "alignment": 0,
+    "records": 540,
+    "candidate_score": 0.685
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 20,
+    "alignment": 0,
+    "records": 19,
+    "candidate_score": 0.684
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 20,
+    "alignment": 4,
+    "records": 19,
+    "candidate_score": 0.684
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 20,
+    "alignment": 12,
+    "records": 19,
+    "candidate_score": 0.684
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 20,
+    "alignment": 0,
+    "records": 19,
+    "candidate_score": 0.684
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 20,
+    "alignment": 4,
+    "records": 19,
+    "candidate_score": 0.684
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 20,
+    "alignment": 16,
+    "records": 107,
+    "candidate_score": 0.682
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 20,
+    "alignment": 0,
+    "records": 194,
+    "candidate_score": 0.68
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 24,
+    "alignment": 12,
+    "records": 84,
+    "candidate_score": 0.679
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 16,
+    "records": 31,
+    "candidate_score": 0.677
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 32,
+    "alignment": 8,
+    "records": 49,
+    "candidate_score": 0.673
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 12,
+    "alignment": 8,
+    "records": 217,
+    "candidate_score": 0.673
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 12,
+    "alignment": 4,
+    "records": 30,
+    "candidate_score": 0.667
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 8,
+    "alignment": 0,
+    "records": 75,
+    "candidate_score": 0.667
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 12,
+    "alignment": 4,
+    "records": 30,
+    "candidate_score": 0.667
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 8,
+    "alignment": 0,
+    "records": 75,
+    "candidate_score": 0.667
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 16,
+    "alignment": 4,
+    "records": 24,
+    "candidate_score": 0.667
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 20,
+    "alignment": 4,
+    "records": 18,
+    "candidate_score": 0.667
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 20,
+    "records": 9,
+    "candidate_score": 0.667
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 24,
+    "alignment": 0,
+    "records": 176,
+    "candidate_score": 0.665
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 12,
+    "alignment": 0,
+    "records": 197,
+    "candidate_score": 0.665
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 16,
+    "alignment": 0,
+    "records": 267,
+    "candidate_score": 0.663
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 20,
+    "alignment": 4,
+    "records": 194,
+    "candidate_score": 0.66
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 24,
+    "alignment": 12,
+    "records": 53,
+    "candidate_score": 0.66
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 24,
+    "alignment": 8,
+    "records": 41,
+    "candidate_score": 0.659
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 32,
+    "alignment": 4,
+    "records": 64,
+    "candidate_score": 0.656
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 16,
+    "alignment": 8,
+    "records": 104,
+    "candidate_score": 0.654
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 32,
+    "alignment": 24,
+    "records": 138,
+    "candidate_score": 0.652
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 24,
+    "alignment": 0,
+    "records": 112,
+    "candidate_score": 0.652
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 12,
+    "alignment": 4,
+    "records": 86,
+    "candidate_score": 0.651
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 12,
+    "alignment": 8,
+    "records": 94,
+    "candidate_score": 0.649
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 16,
+    "alignment": 8,
+    "records": 272,
+    "candidate_score": 0.647
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 16,
+    "alignment": 4,
+    "records": 243,
+    "candidate_score": 0.646
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 32,
+    "alignment": 12,
+    "records": 132,
+    "candidate_score": 0.644
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 20,
+    "alignment": 12,
+    "records": 59,
+    "candidate_score": 0.644
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 16,
+    "alignment": 12,
+    "records": 255,
+    "candidate_score": 0.643
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 20,
+    "alignment": 8,
+    "records": 56,
+    "candidate_score": 0.643
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 24,
+    "alignment": 20,
+    "records": 53,
+    "candidate_score": 0.642
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 12,
+    "alignment": 4,
+    "records": 376,
+    "candidate_score": 0.641
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 12,
+    "alignment": 8,
+    "records": 326,
+    "candidate_score": 0.641
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 24,
+    "alignment": 20,
+    "records": 78,
+    "candidate_score": 0.641
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 16,
+    "records": 25,
+    "candidate_score": 0.64
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 20,
+    "alignment": 16,
+    "records": 58,
+    "candidate_score": 0.638
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 16,
+    "alignment": 0,
+    "records": 63,
+    "candidate_score": 0.635
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 20,
+    "alignment": 12,
+    "records": 219,
+    "candidate_score": 0.63
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 32,
+    "alignment": 0,
+    "records": 138,
+    "candidate_score": 0.63
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 32,
+    "alignment": 24,
+    "records": 54,
+    "candidate_score": 0.63
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 20,
+    "alignment": 8,
+    "records": 211,
+    "candidate_score": 0.626
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 20,
+    "alignment": 12,
+    "records": 24,
+    "candidate_score": 0.625
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 4,
+    "records": 8,
+    "candidate_score": 0.625
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 24,
+    "alignment": 16,
+    "records": 197,
+    "candidate_score": 0.624
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 12,
+    "alignment": 4,
+    "records": 133,
+    "candidate_score": 0.624
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 8,
+    "alignment": 0,
+    "records": 130,
+    "candidate_score": 0.623
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 0,
+    "records": 29,
+    "candidate_score": 0.621
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 0,
+    "records": 29,
+    "candidate_score": 0.621
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 12,
+    "alignment": 0,
+    "records": 102,
+    "candidate_score": 0.618
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 32,
+    "alignment": 20,
+    "records": 120,
+    "candidate_score": 0.617
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 24,
+    "alignment": 8,
+    "records": 165,
+    "candidate_score": 0.612
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 16,
+    "alignment": 12,
+    "records": 18,
+    "candidate_score": 0.611
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 16,
+    "alignment": 12,
+    "records": 18,
+    "candidate_score": 0.611
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 20,
+    "alignment": 16,
+    "records": 218,
+    "candidate_score": 0.61
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 8,
+    "alignment": 0,
+    "records": 82,
+    "candidate_score": 0.61
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 12,
+    "alignment": 4,
+    "records": 48,
+    "candidate_score": 0.604
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 32,
+    "alignment": 16,
+    "records": 128,
+    "candidate_score": 0.602
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 20,
+    "alignment": 8,
+    "records": 108,
+    "candidate_score": 0.602
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 24,
+    "alignment": 20,
+    "records": 160,
+    "candidate_score": 0.6
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 20,
+    "records": 10,
+    "candidate_score": 0.6
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 4,
+    "records": 20,
+    "candidate_score": 0.6
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 20,
+    "records": 10,
+    "candidate_score": 0.6
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 8,
+    "alignment": 4,
+    "records": 30,
+    "candidate_score": 0.6
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 20,
+    "records": 10,
+    "candidate_score": 0.6
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 20,
+    "alignment": 4,
+    "records": 106,
+    "candidate_score": 0.594
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 0,
+    "records": 27,
+    "candidate_score": 0.593
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 16,
+    "records": 27,
+    "candidate_score": 0.593
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 0,
+    "records": 27,
+    "candidate_score": 0.593
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 16,
+    "records": 27,
+    "candidate_score": 0.593
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 8,
+    "alignment": 4,
+    "records": 206,
+    "candidate_score": 0.592
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 12,
+    "alignment": 0,
+    "records": 51,
+    "candidate_score": 0.588
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 12,
+    "alignment": 0,
+    "records": 51,
+    "candidate_score": 0.588
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 24,
+    "alignment": 4,
+    "records": 178,
+    "candidate_score": 0.584
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 12,
+    "alignment": 4,
+    "records": 48,
+    "candidate_score": 0.583
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 20,
+    "alignment": 12,
+    "records": 24,
+    "candidate_score": 0.583
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 12,
+    "records": 12,
+    "candidate_score": 0.583
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 32,
+    "alignment": 4,
+    "records": 122,
+    "candidate_score": 0.582
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 0,
+    "records": 31,
+    "candidate_score": 0.581
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 20,
+    "alignment": 16,
+    "records": 26,
+    "candidate_score": 0.577
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 20,
+    "alignment": 16,
+    "records": 26,
+    "candidate_score": 0.577
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 20,
+    "alignment": 4,
+    "records": 56,
+    "candidate_score": 0.571
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 24,
+    "alignment": 0,
+    "records": 49,
+    "candidate_score": 0.571
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 12,
+    "records": 23,
+    "candidate_score": 0.565
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 12,
+    "records": 23,
+    "candidate_score": 0.565
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 24,
+    "alignment": 16,
+    "records": 39,
+    "candidate_score": 0.564
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 32,
+    "alignment": 28,
+    "records": 122,
+    "candidate_score": 0.557
+  },
+  {
+    "build": "Dengeki",
+    "region": "Item_Names",
+    "record_size": 32,
+    "alignment": 8,
+    "records": 133,
+    "candidate_score": 0.556
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 20,
+    "alignment": 0,
+    "records": 29,
+    "candidate_score": 0.552
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 20,
+    "alignment": 0,
+    "records": 29,
+    "candidate_score": 0.552
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 4,
+    "records": 20,
+    "candidate_score": 0.55
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 20,
+    "records": 11,
+    "candidate_score": 0.545
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 20,
+    "records": 11,
+    "candidate_score": 0.545
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 12,
+    "records": 13,
+    "candidate_score": 0.538
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 12,
+    "alignment": 4,
+    "records": 41,
+    "candidate_score": 0.537
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 16,
+    "alignment": 4,
+    "records": 28,
+    "candidate_score": 0.536
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 8,
+    "records": 30,
+    "candidate_score": 0.533
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 4,
+    "records": 17,
+    "candidate_score": 0.529
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 32,
+    "alignment": 12,
+    "records": 78,
+    "candidate_score": 0.526
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 20,
+    "alignment": 4,
+    "records": 27,
+    "candidate_score": 0.519
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 20,
+    "alignment": 8,
+    "records": 27,
+    "candidate_score": 0.519
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 20,
+    "alignment": 4,
+    "records": 27,
+    "candidate_score": 0.519
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 20,
+    "alignment": 8,
+    "records": 27,
+    "candidate_score": 0.519
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 16,
+    "alignment": 4,
+    "records": 29,
+    "candidate_score": 0.517
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 16,
+    "alignment": 12,
+    "records": 150,
+    "candidate_score": 0.507
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 32,
+    "alignment": 12,
+    "records": 14,
+    "candidate_score": 0.5
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 12,
+    "records": 14,
+    "candidate_score": 0.5
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 4,
+    "records": 18,
+    "candidate_score": 0.5
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 28,
+    "records": 2,
+    "candidate_score": 0.5
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 8,
+    "alignment": 4,
+    "records": 60,
+    "candidate_score": 0.5
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 12,
+    "records": 8,
+    "candidate_score": 0.5
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 24,
+    "records": 8,
+    "candidate_score": 0.5
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 8,
+    "alignment": 4,
+    "records": 34,
+    "candidate_score": 0.5
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 28,
+    "records": 2,
+    "candidate_score": 0.5
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 12,
+    "records": 8,
+    "candidate_score": 0.5
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 24,
+    "records": 8,
+    "candidate_score": 0.5
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 28,
+    "records": 2,
+    "candidate_score": 0.5
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 8,
+    "alignment": 4,
+    "records": 35,
+    "candidate_score": 0.486
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 8,
+    "alignment": 4,
+    "records": 60,
+    "candidate_score": 0.483
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 32,
+    "alignment": 28,
+    "records": 71,
+    "candidate_score": 0.479
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 12,
+    "alignment": 8,
+    "records": 36,
+    "candidate_score": 0.472
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 12,
+    "alignment": 8,
+    "records": 36,
+    "candidate_score": 0.472
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 32,
+    "alignment": 0,
+    "records": 26,
+    "candidate_score": 0.462
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 20,
+    "alignment": 4,
+    "records": 29,
+    "candidate_score": 0.448
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 4,
+    "records": 9,
+    "candidate_score": 0.444
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 20,
+    "records": 18,
+    "candidate_score": 0.444
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 24,
+    "alignment": 4,
+    "records": 9,
+    "candidate_score": 0.444
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 20,
+    "records": 18,
+    "candidate_score": 0.444
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 16,
+    "alignment": 0,
+    "records": 59,
+    "candidate_score": 0.441
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 16,
+    "alignment": 12,
+    "records": 25,
+    "candidate_score": 0.44
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 20,
+    "alignment": 8,
+    "records": 25,
+    "candidate_score": 0.44
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 16,
+    "alignment": 8,
+    "records": 16,
+    "candidate_score": 0.438
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 16,
+    "alignment": 8,
+    "records": 16,
+    "candidate_score": 0.438
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 32,
+    "alignment": 16,
+    "records": 33,
+    "candidate_score": 0.424
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 20,
+    "alignment": 0,
+    "records": 31,
+    "candidate_score": 0.419
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 12,
+    "alignment": 8,
+    "records": 51,
+    "candidate_score": 0.412
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 16,
+    "alignment": 12,
+    "records": 5,
+    "candidate_score": 0.4
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 16,
+    "alignment": 12,
+    "records": 5,
+    "candidate_score": 0.4
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 16,
+    "alignment": 12,
+    "records": 5,
+    "candidate_score": 0.4
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 0,
+    "records": 25,
+    "candidate_score": 0.4
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 16,
+    "alignment": 4,
+    "records": 41,
+    "candidate_score": 0.39
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 20,
+    "alignment": 12,
+    "records": 26,
+    "candidate_score": 0.385
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 8,
+    "records": 8,
+    "candidate_score": 0.375
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 8,
+    "records": 8,
+    "candidate_score": 0.375
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 4,
+    "records": 16,
+    "candidate_score": 0.375
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 20,
+    "alignment": 16,
+    "records": 27,
+    "candidate_score": 0.37
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 16,
+    "alignment": 4,
+    "records": 41,
+    "candidate_score": 0.366
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 32,
+    "alignment": 0,
+    "records": 11,
+    "candidate_score": 0.364
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 32,
+    "alignment": 28,
+    "records": 11,
+    "candidate_score": 0.364
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 8,
+    "alignment": 4,
+    "records": 58,
+    "candidate_score": 0.362
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 16,
+    "alignment": 0,
+    "records": 25,
+    "candidate_score": 0.36
+  },
+  {
+    "build": "Dengeki",
+    "region": "Classes",
+    "record_size": 32,
+    "alignment": 16,
+    "records": 14,
+    "candidate_score": 0.357
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 20,
+    "records": 17,
+    "candidate_score": 0.353
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 16,
+    "alignment": 8,
+    "records": 3,
+    "candidate_score": 0.333
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 12,
+    "records": 3,
+    "candidate_score": 0.333
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 16,
+    "alignment": 8,
+    "records": 3,
+    "candidate_score": 0.333
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 12,
+    "records": 3,
+    "candidate_score": 0.333
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 16,
+    "alignment": 8,
+    "records": 3,
+    "candidate_score": 0.333
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 12,
+    "records": 3,
+    "candidate_score": 0.333
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 12,
+    "alignment": 0,
+    "records": 47,
+    "candidate_score": 0.319
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 4,
+    "records": 22,
+    "candidate_score": 0.318
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 16,
+    "alignment": 4,
+    "records": 39,
+    "candidate_score": 0.308
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 4,
+    "records": 22,
+    "candidate_score": 0.273
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 4,
+    "records": 22,
+    "candidate_score": 0.273
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 20,
+    "records": 20,
+    "candidate_score": 0.25
+  },
+  {
+    "build": "Dengeki",
+    "region": "Character_Names",
+    "record_size": 24,
+    "alignment": 4,
+    "records": 42,
+    "candidate_score": 0.238
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 8,
+    "records": 9,
+    "candidate_score": 0.222
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 28,
+    "records": 10,
+    "candidate_score": 0.2
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 12,
+    "records": 21,
+    "candidate_score": 0.19
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 16,
+    "alignment": 8,
+    "records": 18,
+    "candidate_score": 0.167
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 16,
+    "alignment": 12,
+    "records": 19,
+    "candidate_score": 0.158
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 20,
+    "records": 16,
+    "candidate_score": 0.125
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Unit_Context",
+    "record_size": 24,
+    "alignment": 20,
+    "records": 16,
+    "candidate_score": 0.125
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 12,
+    "records": 8,
+    "candidate_score": 0.125
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Unit_Context",
+    "record_size": 32,
+    "alignment": 24,
+    "records": 8,
+    "candidate_score": 0.125
+  },
+  {
+    "build": "Dengeki",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 8,
+    "records": 2,
+    "candidate_score": 0.0
+  },
+  {
+    "build": "Prelude",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 8,
+    "records": 2,
+    "candidate_score": 0.0
+  },
+  {
+    "build": "Final",
+    "region": "Naga_Class_Context",
+    "record_size": 32,
+    "alignment": 8,
+    "records": 2,
+    "candidate_score": 0.0
+  }
+]

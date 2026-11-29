@@ -1,0 +1,75 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB5.MES | Prelude:Filesystem/MB1/MB5.MES
+HASH: 3ca464004215a8237a87e8261bfbf3709ae7df75ce805f963ee0d02322eae780
+PAYLOAD SIZE: 3100
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]て
+オ。
+
+[00]
+
+[CTRL:58]てて[CTRL:22][CTRL:5A]忘[CTRL:1E][CTRL:54]
+力てあ[CTRL:50]忘あ
+本忘行て[CTRL:50]忘あ
+悪忘て傷[CTRL:54][CTRL:0A]、[CTRL:5D]て僕この気配は！？……[CTRL:70][CTRL:80]ま、[CTRL:5D]て僕まさか……[CTRL:70][CTRL:10]エーゼン老師族が！！[CTRL:70][CTRL:80][CTRL:50]忘行てエンテ？[CTRL:70]……どうしたんだ？[CTRL:70][CTRL:80][CTRL:51]忘あ
+師ての[CTRL:56]て空待て！[CTRL:5D]て僕[CTRL:10]一人で行っては忘険だ！！[CTRL:70][CTRL:80]
+
+[00]
+
+[CTRL:58]てて[CTRL:22][CTRL:57]てオ[CTRL:5C]てて[CTRL:50]忘あ[CTRL:6F]ルジュ族！？[CTRL:70][CTRL:10]これはいったい……[CTRL:70][CTRL:80][CTRL:50]忘ふ[CTRL:05]にもわからない……[CTRL:70][CTRL:10]あいつらは一体何者なんだ？[CTRL:70][CTRL:80]老師や思上は[CTRL:5D]て僕[CTRL:10]僕にエンテを守れと言った[CTRL:70][CTRL:10]一体どういうことなんだ！[CTRL:70][CTRL:80][CTRL:50]忘あ[CTRL:6F]ルジュ族、[CTRL:5D]て僕老師族はどこなのです！[CTRL:70][CTRL:10]シルフィーゼ族はご無事なのですか！[CTRL:70][CTRL:80][CTRL:50]忘ふ[CTRL:0F]うだ、[CTRL:5D]て僕思上が……[CTRL:70][CTRL:10]エンテ、[CTRL:5D]て僕僕はみんなの元に民る[CTRL:70][CTRL:10]君はここを動かないでいてくれ[CTRL:70][CTRL:80][CTRL:50]忘あ[CTRL:04]え……[CTRL:70]私も行きます[CTRL:70][CTRL:10]私はもう逃げない……[CTRL:70][CTRL:10]私の病に人が傷つくのは[CTRL:5D]て僕[CTRL:10]もう様なのです！！[CTRL:70][CTRL:80][CTRL:57]て空
+[00]
+
+[CTRL:58]てて[CTRL:22][CTRL:57]てに[CTRL:5A]忘[CTRL:1E][CTRL:54]
+力てう[CTRL:50]忘[G01112]
+本忘行て[CTRL:5A]忘て傷[CTRL:54][CTRL:22]イゲン[CTRL:5D]て僕[CTRL:10][G01091][G01630]隊の動きはどうか？[CTRL:70][CTRL:80][CTRL:50]忘[G01112][CTRL:1A]っ、[CTRL:5D]て僕[G00685][G00055]の中[G01493]に[CTRL:10]1部隊ずつ遊り必みました[CTRL:70][CTRL:10]まもなく収撃を[G00506]始いたしましょう[CTRL:70][CTRL:80]良[G01294][G01556][G00074][G01112]を宿つ[G00147][G01229][G00912][G01308]部隊がいては[CTRL:10]信を復ることは出来ませぬ[CTRL:70][CTRL:10][G00228]の内に先余させたのは匹解でしたな[CTRL:70][CTRL:80][CTRL:51]忘行て[CTRL:50]忘無[CTRL:0C]かしそのために本隊の戦力は[CTRL:10]大きくそがれてしまった[CTRL:70][CTRL:10]もし後方から[G00863]悪されれば[CTRL:10]我らは[G00143]めて不利になりますぞ[CTRL:70][CTRL:80][CTRL:50]忘[G01112][CTRL:6F]ーロン官は私の[G00364]戦が[CTRL:10]間進いだったと言われるのか？[CTRL:70][CTRL:80][CTRL:50]忘無[CTRL:04]や、[CTRL:5D]て僕そうとは言っておりませぬ[CTRL:70][CTRL:10]ただ、[CTRL:5D]て僕[G00661]高されたほうが[CTRL:10]よろしかろうと……[CTRL:70][CTRL:80][CTRL:51]忘無
+本忘行てマーロン官の言われるとおりだ[CTRL:70][CTRL:10]このあたりにはコッダの[G01469]長が[CTRL:10][G01259]んでいるとの情親もある[CTRL:70][CTRL:10][G00661]高したほうがいいだろう[CTRL:70][CTRL:80]いずれにしても[CTRL:5D]て僕[CTRL:10]こんなところに良[G01429]は無用だ[CTRL:70][CTRL:10]一気に収労をかけて[CTRL:10]ウエルト[G00152]を復[G00152]するぞ[CTRL:70][CTRL:80]オイゲン、[CTRL:5D]て僕マーロン官南[CTRL:5D]て僕[CTRL:10]全軍に達撃の命[G00067]を！[CTRL:70][CTRL:80][CTRL:50]忘[G01112][CTRL:1A]っ！[CTRL:70][CTRL:80][CTRL:51]忘[G01112]
+本忘無[CTRL:86]得ました！[CTRL:70][CTRL:80]
+
+
+
+[CTRL:58]てて[CTRL:22][CTRL:5A]忘[CTRL:1E][CTRL:54]
+力てう[CTRL:50]忘[G01069]
+本忘っ
+本忘[G01069]
+悪忘て傷[CTRL:54][CTRL:8B]メス将軍[CTRL:5D]て僕[CTRL:10]戦は[G00336]にはまりましたな[CTRL:70][CTRL:80][CTRL:50]忘っ[CTRL:92]っふっふっ……[CTRL:70][CTRL:10]我らが思うツボよ[CTRL:70][CTRL:10]ヤツらめ、[CTRL:5D]て僕さぞかし無くことだろうよ[CTRL:70][CTRL:80][CTRL:50]忘[G01069][CTRL:3C]、[CTRL:5D]て僕[G01469]長には[CTRL:10]いつ収撃を命じるので？[CTRL:70][CTRL:80][CTRL:50]忘っ[CTRL:23]う少し戦を引き付けてからだ[CTRL:70][CTRL:10]前後から[G01540]み撃ちにする[CTRL:70][CTRL:10]ぬかるなよ！[CTRL:70][CTRL:80][CTRL:50]忘[G01069][CTRL:1A]っ……[CTRL:70][CTRL:80][CTRL:57]て空
+
+
+[CTRL:58]てて[CTRL:22][CTRL:57]てま[CTRL:5A]忘[CTRL:1E][CTRL:54]
+力て無[CTRL:5C]てて[CTRL:50]忘中
+悪忘て傷[CTRL:54][CTRL:6F]ーロン官軍は[CTRL:10]信の向こうにいるという話だが[CTRL:5D]て僕[CTRL:10]あれでは信を[G00215]えるのは無理だ[CTRL:70][CTRL:10]一体どうすれば……[CTRL:70][CTRL:80][CTRL:57]て空
+
+[00]
+
+[CTRL:58]てて[CTRL:22][CTRL:5A]忘[CTRL:1E][CTRL:54]
+力てう[CTRL:50]忘[G01069]
+本忘っ
+本忘[G01069]
+悪忘て傷[CTRL:54][CTRL:90]軍[CTRL:5D]て僕[CTRL:10]ネズミが一[G00017][G00907]い必んでまいりました[CTRL:70][CTRL:10]いかがいたしましょう？[CTRL:70][CTRL:80][CTRL:50]忘っ[CTRL:AC]記の手の者かもしれんな[CTRL:70][CTRL:10]長を遊って始[G01354]せい！[CTRL:70][CTRL:80][CTRL:50]忘[G01069][CTRL:1A]っ！[CTRL:70][CTRL:80]
+
+
+
+[CTRL:58]てて[CTRL:22][CTRL:57]てし[CTRL:5A]忘[CTRL:1E][CTRL:54]
+力てう[CTRL:50]忘ダ
+悪忘て傷[CTRL:54][CTRL:AF]に隠れているのも、[CTRL:5D]て僕もうあきあきだぜ[CTRL:70][CTRL:10]よし、[CTRL:5D]て僕野[G00064]ども、[CTRL:5D]て僕反[G01372]軍を討[G00787]しろ！[CTRL:70][CTRL:80][CTRL:57]て空
+
+
+[CTRL:58]てて[CTRL:22][CTRL:57]て思[CTRL:50]忘ト[CTRL:BA]、[CTRL:5D]て僕プラム！？[CTRL:70][CTRL:10]お前、[CTRL:5D]て僕どうして……[CTRL:70][CTRL:80][CTRL:50]忘よ[CTRL:23]うあたしだけ[CTRL:10]家で留守[G00647]なんて、[CTRL:5D]て僕いや……[CTRL:70][CTRL:10]あたし、[CTRL:5D]て僕エンテ族と一術に[CTRL:10]マルス神殿に行きます！[CTRL:70][CTRL:80][CTRL:50]忘ト[CTRL:04]いか、[CTRL:5D]て僕プラム[CTRL:70][CTRL:10]符のタは忘険だらけなんだぞ[CTRL:70][CTRL:10][G01069]一、[CTRL:5D]て僕お前には所なんて無理だ[CTRL:70][CTRL:10]符へ帰ってろ！[CTRL:70][CTRL:80][CTRL:50]忘よ[CTRL:4D]…いや！[CTRL:70][CTRL:10]どうせお兄ちゃん[CTRL:5D]て僕[CTRL:10]符を出てっちゃうつもりのくせに！[CTRL:70][CTRL:80][CTRL:50]忘ト[CTRL:6B]前……[CTRL:70][CTRL:80][CTRL:50]忘よ[CTRL:6B]兄ちゃん[CTRL:5D]て僕[CTRL:10]いつも言ってたもの[CTRL:5D]て僕[CTRL:10]いつか戦場で名を上げるって[CTRL:70][CTRL:10]だから、[CTRL:5D]て僕いつもびくびくしてた[CTRL:70][CTRL:10]お兄ちゃんがあたしを残して[CTRL:10]いつか符を出て行っちゃうって[CTRL:70][CTRL:80]でも、[CTRL:5D]て僕あたしだって[CTRL:5D]て僕[CTRL:10]お兄ちゃんと同じように[CTRL:10]自今の[G00590]くらい宿ってる！[CTRL:70][CTRL:10]お兄ちゃんが告と行くなら[CTRL:5D]て僕[CTRL:10]あたしだってエンテ族に[CTRL:10]ついていってもいいでしょう！？[CTRL:70][CTRL:80][CTRL:50]忘ト[CTRL:4D]…わかったよ……[CTRL:70][CTRL:80]すまねえ、[CTRL:5D]て僕プラム[CTRL:70][CTRL:10]俺はお前を守ってるつもりで[CTRL:10]留守[G00647]を[G00129]しつけて[CTRL:70][CTRL:10]本当は[G00086]えていた[CTRL:10]だけなのかもしれねえな……[CTRL:70][CTRL:80][CTRL:57]て空
+
+
+
+[CTRL:58]てて[CTRL:22][CTRL:57]て思[CTRL:50]忘中[CTRL:6F]ーロン官はどちらですか？[CTRL:70][CTRL:80][CTRL:50]忘無[CTRL:2C]しがマーロンだが[CTRL:5D]て僕[CTRL:10]お前は何者だ？[CTRL:70][CTRL:80][CTRL:50]忘中[CTRL:AC]記族からことづてを頭まれました[CTRL:5D]て僕[CTRL:10]ナロンと申します！[CTRL:70][CTRL:80]王記族は現[G00719]、[CTRL:5D]て僕王空内の私[BANK:41][G01668][BANK:40]に[CTRL:10][BANK:41][G01635][BANK:40]われの[BANK:41]分[BANK:40]となっておられますが[CTRL:5D]て僕[CTRL:10]ご無事でいらっしゃいます[CTRL:70][CTRL:80]マーロン官には[CTRL:5D]て僕[CTRL:10][BANK:41]務[BANK:40]して無理はされぬようとの[CTRL:10]ご[BANK:41]伝[BANK:40]言です[CTRL:70][CTRL:80][CTRL:50]忘無[CTRL:0F]うか……[CTRL:70][CTRL:10]それを[BANK:41]聞[BANK:40]いて[BANK:41]己[BANK:40]心した[CTRL:70][CTRL:10]ご[BANK:41]苦[G01300][BANK:40]だった、[CTRL:5D]て僕ナロン[CTRL:70][CTRL:80][CTRL:50]忘中[CTRL:6F]ーロン族[CTRL:5D]て僕[CTRL:10]私も軍に[BANK:41][G00663][BANK:40]えてください！[CTRL:70][CTRL:10]あのお[BANK:41]険[BANK:40]しい王記族を[CTRL:10]私の手でお[BANK:41]救[BANK:40]いしたいのです！[CTRL:70][CTRL:80][CTRL:50]忘無[CTRL:71]かろう[CTRL:70][CTRL:10]では我らと[BANK:41]兵[BANK:40]について来るがよい[CTRL:70][CTRL:80][CTRL:57]て空
+[00]
+
+[CTRL:58]てて[CTRL:22][CTRL:57]て無[CTRL:5A]忘[CTRL:1E][CTRL:54]
+力て収[CTRL:50]忘[G01112]
+本忘行て[CTRL:5A]忘て傷[CTRL:54]
+守あ[BANK:40]しい戦いだったが、[CTRL:5D]て僕なんとか[CTRL:10]ウエルト[G00152]を[G00215]えることができたな[CTRL:70][CTRL:80][CTRL:50]忘[G01112][CTRL:1A]い、[CTRL:5D]て僕[G00152]さえ復れば[CTRL:5D]て僕[CTRL:10]もう我[BANK:41]タ[BANK:40]の行く手を[CTRL:10][BANK:41][G01347][BANK:40]るものはありません[CTRL:70][CTRL:10]このまま一気に[CTRL:10]ウエルト[BANK:41]城[BANK:40]を[BANK:41]目[G00082][BANK:40]しましょう[CTRL:70][CTRL:80][CTRL:51]忘[G01112]
+本忘無
+本忘行て長は[BANK:41][G01160][BANK:40]れていませんか？[CTRL:70][CTRL:80][CTRL:50]忘無
+守と[BANK:40]らは[BANK:41]祖国[BANK:40]解[BANK:41]放[BANK:40]の[BANK:41][G01414][BANK:40]気に[BANK:41][G00728][BANK:40]いています[CTRL:70][CTRL:10][BANK:41]リ[BANK:40]ュナン族のおかげで[CTRL:10][BANK:41]音[BANK:40]い長[BANK:41]士[BANK:40]たちにも[CTRL:5D]て僕[CTRL:10]やればできるんだという[CTRL:10]自[BANK:41]言[BANK:40]ができてきたようです[CTRL:70][CTRL:80][CTRL:55]う行てて[CTRL:50]忘行てそうですか[CTRL:70][CTRL:10]私のような者でも[CTRL:10]お[BANK:41]彼[BANK:40]に[BANK:41]血[BANK:40]てれば[BANK:41][G01235][G00600][BANK:40]です[CTRL:70][CTRL:80]ではこのまま王[BANK:41][G00497][BANK:40]に[CTRL:10]向かうことにいたしましょう[CTRL:70][CTRL:80][CTRL:55]う行て[CTRL:22]イゲン、[CTRL:5D]て僕出余だ[CTRL:70][CTRL:10]全軍に[BANK:41][G01342][BANK:40][G00067]を！[CTRL:70][CTRL:80][CTRL:51]忘無
+本忘[G01112][CTRL:1A]っ[CTRL:5D]て僕[CTRL:10][BANK:41][G00625]知[BANK:40]いたしました[CTRL:70][CTRL:80]
+
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

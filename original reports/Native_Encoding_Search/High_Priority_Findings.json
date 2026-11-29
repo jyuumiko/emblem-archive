@@ -1,0 +1,2528 @@
+[
+  {
+    "category": "Legendary_Weapons",
+    "english": "Starlight",
+    "japanese": "スターライト",
+    "pattern_hex": "00 40 5d 60 c8 77 52 64",
+    "character_count": 6,
+    "offset": 693227,
+    "offset_hex": "0xA93EB",
+    "context_offset": 693187,
+    "context_hex": "c8 8d 00 00 00 00 42 59 00 40 5c 79 6c 9d c8 8d 00 00 00 00 00 5b 7e 77 52 64 00 00 00 71 c8 7e 77 52 64 00 00 00 42 59 00 40 5d 60 c8 77 52 64 00 00 00 00 00 00 42 59 00 40 95 7a 78 9a c8 8d 00 00 00 00 00 00 42 59 00 40 55 c8 77 7a 52 7e 00 00 00 00 00 52 8f 79",
+    "decoded_context": "ード |  | ぼケシルフィード |  | <00:5B>ンライト | <00:71>ーンライト | [42:59]スターライト |  |  | ぼケプレリュード |  |  | ぼケオーラレイン |  | <00:52>ビル",
+    "decoded_ratio": 0.977,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 65,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Starlight",
+    "japanese": "スターライト",
+    "pattern_hex": "5d 60 c8 77 52 64",
+    "character_count": 6,
+    "offset": 693229,
+    "offset_hex": "0xA93ED",
+    "context_offset": 693189,
+    "context_hex": "00 00 00 00 42 59 00 40 5c 79 6c 9d c8 8d 00 00 00 00 00 5b 7e 77 52 64 00 00 00 71 c8 7e 77 52 64 00 00 00 42 59 00 40 5d 60 c8 77 52 64 00 00 00 00 00 00 42 59 00 40 95 7a 78 9a c8 8d 00 00 00 00 00 00 42 59 00 40 55 c8 77 7a 52 7e 00 00 00 00 00 52 8f 79",
+    "decoded_context": " |  | ぼケシルフィード |  | <00:5B>ンライト | <00:71>ーンライト | [42:59]スターライト |  |  | ぼケプレリュード |  |  | ぼケオーラレイン |  | <00:52>ビル",
+    "decoded_ratio": 0.976,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 65,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Starlight",
+    "japanese": "スターライト",
+    "pattern_hex": "5d 60 c8 77 52 64",
+    "character_count": 6,
+    "offset": 1229,
+    "offset_hex": "0x4CD",
+    "context_offset": 1189,
+    "context_hex": "58 49 15 02 2c 00 70 00 10 ee 19 62 6a 16 b1 2c 29 b5 19 b6 b7 b8 2d 6c 04 29 19 00 70 00 10 6d 27 cb 00 5d 01 05 61 19 5d 60 c8 77 52 64 39 48 13 4d 4d 00 70 00 80 00 50 02 92 00 b6 b7 b8 2d da 48 13 3d 03 0d 29 ca 00 70 00 10 0f 2e 15 23 19 1a 6c 02 1e 2a",
+    "decoded_context": "クゃないわ<00:70><00:10>[40:EE]のツハに[40:B1]わる[40:B5]の[40:B6][40:B7][40:B8]をフえるの<00:70><00:10>ヘら/<00:5D>あおチのスターライトだって[40:4D][40:4D]<00:70><00:80><00:50>いボ<00:B6>[40:B7][40:B8]を撃ってどうする[40:CA]<00:70><00:10>そんなものはフいほれ",
+    "decoded_ratio": 0.828,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG21.MES",
+    "resource_type": "Message candidate",
+    "sha256": "1363f1c39e3b7b2f1ea098d892618ccb0b0de272aab5135a7d753bd0bc3274ec",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG21.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 65,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Artefacts",
+    "english": "Emblem",
+    "japanese": "エムブレム",
+    "pattern_hex": "54 71 90 7a 71",
+    "character_count": 5,
+    "offset": 640,
+    "offset_hex": "0x280",
+    "context_offset": 600,
+    "context_hex": "6c a0 c8 6f 98 64 0b 2a 13 02 1f 0e 2e 00 00 00 24 00 00 00 0f 00 00 00 00 21 72 73 78 c8 56 c8 8d f7 27 db 00 60 00 10 54 71 90 7a 71 5b c8 7f 19 8c c8 60 2f 03 28 1f 0e 2e 00 00 10 00 00 00 10 00 00 00 00 21 5e c8 90 16 f6 04 0c 1f 0c 10 00 00 00 00 10",
+    "decoded_context": "フ[40:A0]ーマットされていません | <00:24> | <00:0F> |  | むメモリーカード炎ら[40:DB]<00:60><00:10>エムブレムサーガのデータがうりません | た | <00:10> |  | むセーブに弓えしました |  | た",
+    "decoded_ratio": 0.964,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GMSAVE.MES",
+    "resource_type": "Message candidate",
+    "sha256": "e2b5f88af0cc8dad5e85bafc98432857fdb87b194364f9b1ee6edb6059d00a4b",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/MG1/GMSAVE.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 55,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Artefacts",
+    "english": "Emblem",
+    "japanese": "エムブレム",
+    "pattern_hex": "54 71 90 7a 71",
+    "character_count": 5,
+    "offset": 636,
+    "offset_hex": "0x27C",
+    "context_offset": 596,
+    "context_hex": "6c a0 c8 6f 98 64 0b 2a 13 02 1f 0e 2e 00 00 00 28 00 00 00 0f 00 00 00 00 21 72 73 78 c8 56 c8 8d f7 27 db 00 60 00 10 54 71 90 7a 71 5b c8 7f ad 2b 8c c8 60 2f 03 28 1f 0e 2e 00 00 00 00 00 10 00 00 00 10 00 00 00 00 21 5e c8 90 16 f6 04 0c 1f 0c 10 00",
+    "decoded_context": "フ[40:A0]ーマットされていません | <00:28> | <00:0F> |  | むメモリーカード炎ら[40:DB]<00:60><00:10>エムブレムサーガ9ろデータがうりません |  | <00:10> | <00:10> |  | むセーブに弓えしました",
+    "decoded_ratio": 0.963,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GMSAVEC.MES",
+    "resource_type": "Message candidate",
+    "sha256": "72965b4ec7d461892aff441ddbf2f87f22b69bc19106497259a70392f36d5fa0",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/MG1/GMSAVEC.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 55,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Naga",
+    "japanese": "ナーガ",
+    "pattern_hex": "65 c8 7f",
+    "character_count": 3,
+    "offset": 705780,
+    "offset_hex": "0xAC4F4",
+    "context_offset": 705740,
+    "context_hex": "00 00 00 00 00 00 00 00 5d 64 7e 83 c8 7a 71 00 00 00 00 00 00 00 00 00 8d 77 83 7e 88 7e 8f 00 00 00 00 00 00 00 00 00 65 c8 7f 8d 77 83 7e 00 00 00 00 00 00 00 00 00 89 c8 58 8d 77 83 7e 00 00 00 00 00 00 00 00 00 5d 56 52 8d 77 83 7e 00 00 00 00",
+    "decoded_context": " |  |  |  | ストンゴーレム |  |  |  | <00:8D>ラゴンゾンビ |  |  |  | <00:65>ーガドラゴン |  |  |  | <00:89>ークドラゴン |  |  |  | <00:5D>カイドラゴン |  | ",
+    "decoded_ratio": 1.0,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 50,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Naga",
+    "japanese": "ナーガ",
+    "pattern_hex": "65 c8 7f",
+    "character_count": 3,
+    "offset": 711176,
+    "offset_hex": "0xADA08",
+    "context_offset": 711136,
+    "context_hex": "00 00 00 00 00 00 00 00 54 78 51 79 e7 00 00 00 00 00 00 00 00 00 00 00 3d 27 33 2e 38 2e 3f 00 00 00 00 00 00 00 00 00 65 c8 7f 8d 77 83 7e 00 00 00 00 00 00 00 00 00 6f c8 74 00 00 00 00 00 00 00 00 00 00 00 00 00 5e 7a c8 68 00 00 00 00 00 00 00",
+    "decoded_context": " |  |  |  | エリアル[40:E7] |  |  |  |  | <00:3D>らごんぞんび |  |  |  | <00:65>ーガドラゴン |  |  |  | <00:6F>ーヤ |  |  |  |  |  | <00:5E>レーネ |  |  | ",
+    "decoded_ratio": 0.955,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 50,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Aura",
+    "japanese": "オーラ",
+    "pattern_hex": "00 40 55 c8 77",
+    "character_count": 3,
+    "offset": 693259,
+    "offset_hex": "0xA940B",
+    "context_offset": 693219,
+    "context_hex": "77 52 64 00 00 00 42 59 00 40 5d 60 c8 77 52 64 00 00 00 00 00 00 42 59 00 40 95 7a 78 9a c8 8d 00 00 00 00 00 00 42 59 00 40 55 c8 77 7a 52 7e 00 00 00 00 00 52 8f 79 7c c8 71 00 00 85 99 67 c8 77 00 00 00 8c 5d 00 00 00 42 5a 00 40 84 98 6a c8 58 00 00",
+    "decoded_context": "ライト | [42:59]スターライト |  |  | ぼケプレリュード |  |  | ぼケオーラレイン |  | <00:52>ビルワーム | ジ[40:99]ヌーラ | <00:8C>ス | [42:5A]ザッハーク | ",
+    "decoded_ratio": 0.93,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 50,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Aura",
+    "japanese": "オーラ",
+    "pattern_hex": "55 c8 77",
+    "character_count": 3,
+    "offset": 693261,
+    "offset_hex": "0xA940D",
+    "context_offset": 693221,
+    "context_hex": "64 00 00 00 42 59 00 40 5d 60 c8 77 52 64 00 00 00 00 00 00 42 59 00 40 95 7a 78 9a c8 8d 00 00 00 00 00 00 42 59 00 40 55 c8 77 7a 52 7e 00 00 00 00 00 52 8f 79 7c c8 71 00 00 85 99 67 c8 77 00 00 00 8c 5d 00 00 00 42 5a 00 40 84 98 6a c8 58 00 00",
+    "decoded_context": "ト | [42:59]スターライト |  |  | ぼケプレリュード |  |  | ぼケオーラレイン |  | <00:52>ビルワーム | ジ[40:99]ヌーラ | <00:8C>ス | [42:5A]ザッハーク | ",
+    "decoded_ratio": 0.927,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 50,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Master Sword",
+    "japanese": "マスターソード",
+    "pattern_hex": "6f 5d 60 c8 5f c8 8d",
+    "character_count": 7,
+    "offset": 692324,
+    "offset_hex": "0xA9064",
+    "context_offset": 692284,
+    "context_hex": "13 12 19 00 41 4c 00 40 f3 00 00 00 1a 2f 18 19 00 41 4c 00 40 f3 00 00 57 79 90 7a c8 8d 00 00 5c 70 60 c8 00 00 00 00 6f 5d 60 c8 5f c8 8d 00 00 00 00 00 5c c8 79 8d 5f c8 8d 00 00 00 00 00 5b 7e 89 c8 5f c8 8d 00 00 00 00 00 5f c8 8d 90 7a 52 56 c8 00 00 00",
+    "decoded_context": "てつの大剣 | <00:1A>がねの大剣 | キルブレード | シミター |  | マスターソード |  | <00:5C>ールドソード |  | <00:5B>ンダーソード |  | <00:5F>ードブレイカー | ",
+    "decoded_ratio": 1.0,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 50,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Armorslayer",
+    "japanese": "アーマーキラー",
+    "pattern_hex": "51 c8 6f c8 57 77 c8",
+    "character_count": 7,
+    "offset": 692380,
+    "offset_hex": "0xA909C",
+    "context_offset": 692340,
+    "context_hex": "5f c8 8d 00 00 00 00 00 5b 7e 89 c8 5f c8 8d 00 00 00 00 00 5f c8 8d 90 7a 52 56 c8 00 00 00 00 6f 7e 83 c8 5c 9a 00 00 51 c8 6f c8 57 77 c8 00 00 00 00 00 5c c8 6c 5f c8 8d 00 00 5c 99 71 5c c8 79 00 00 6e c8 78 c8 5f c8 8d 00 00 00 00 00 00 42 59 00 40 5c 9a",
+    "decoded_context": "ソード |  | <00:5B>ンダーソード |  | <00:5F>ードブレイカー |  | マンゴーシュ | アーマーキラー |  | <00:5C>ーフソード | シ[40:99]ムシール | ホーリーソード |  |  | ぼケシュ",
+    "decoded_ratio": 0.98,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 50,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Master Sword",
+    "japanese": "マスターソード",
+    "pattern_hex": "6f 5d 60 c8 5f c8 8d",
+    "character_count": 7,
+    "offset": 291,
+    "offset_hex": "0x123",
+    "context_offset": 251,
+    "context_hex": "5a 02 00 1e 00 54 00 00 53 01 56 00 50 02 15 00 00 5a 02 01 1e 00 54 00 09 1a 51 52 63 71 ea 56 39 2f 00 5d 01 05 00 10 6f 5d 60 c8 5f c8 8d 14 00 10 07 2e 06 19 1c 08 2b 2d ae 48 13 08 2a 3e 00 5d 01 05 00 10 25 03 0c 49 19 01 06 0c 16 0c 13 01 32 26 03 00 70",
+    "decoded_context": "コい<00:1E><00:54> | ウあカ<00:50>いな | コいあほ<00:54><00:09>はアイテム[40:EA]カだが<00:5D>あお<00:10>マスターソードと<00:10>きんかのふくろを[40:AE]ってくれば<00:5D>あお<00:10>ゆうしゃのあかしにしてあげよう<00:70>",
+    "decoded_ratio": 0.967,
+    "build": "Dengeki",
+    "resource": "Filesystem/MB1/MB134.MES",
+    "resource_type": "Message candidate",
+    "sha256": "a8b445f6c655cd23307f2271d1a6d638626d1022dfc507b0d32bf18df8475947",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB134.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 50,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Master Sword",
+    "japanese": "マスターソード",
+    "pattern_hex": "6f 5d 60 c8 5f c8 8d",
+    "character_count": 7,
+    "offset": 376,
+    "offset_hex": "0x178",
+    "context_offset": 336,
+    "context_hex": "50 02 69 01 8f 1a 83 05 83 89 14 02 1b 1c 1b 03 19 ae 1d 39 00 70 00 10 1e 19 f5 20 14 0c 03 3b 48 21 00 70 00 10 8f 19 6f 5d 60 c8 5f c8 8d 16 1e 19 05 58 c8 8d 00 70 00 10 0a 19 a6 22 19 ae 24 07 01 2a 3e 00 10 78 9a 25 7e 15 3d 34 2a 29 16 d6 28 30 00 70 00",
+    "decoded_context": "[40:50]いノあビはゴおゴダといひふひうの[40:AE]へだ<00:70><00:10>ほの[40:F5]みとしうづっむ<00:70><00:10>ビのマスターソードにほのおクード<00:70><00:10>この2めの[40:AE]やきあれば<00:10>リュゆンなどざれるに[40:D6]りぎ<00:70>",
+    "decoded_ratio": 0.929,
+    "build": "Dengeki",
+    "resource": "Filesystem/MB1/MB42.MES",
+    "resource_type": "Message candidate",
+    "sha256": "61853eab21e164447fc4bb22564dfcb1ab738fa69c8e45810cdbd4429eff5cc5",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB42.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 50,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Starlight",
+    "japanese": "スターライト",
+    "pattern_hex": "00 40 5d 60 c8 77 52 64",
+    "character_count": 6,
+    "offset": 693463,
+    "offset_hex": "0xA94D7",
+    "context_offset": 693423,
+    "context_hex": "c8 8d 00 00 00 00 42 59 00 40 5c 79 6c 9d c8 8d 00 00 00 00 00 5b 7e 77 52 64 00 00 00 71 c8 7e 77 52 64 00 00 00 42 59 00 40 5d 60 c8 77 52 64 00 00 00 00 00 00 42 59 00 40 95 7a 78 9a c8 8d 00 00 00 00 00 00 42 59 00 40 55 c8 77 7a 52 7e 00 00 00 00 00 52 8f 79",
+    "decoded_context": "ード |  | ぼケシルフィード |  | <00:5B>ンライト | <00:71>ーンライト | [42:59]スターライト |  |  | ぼケプレリュード |  |  | ぼケオーラレイン |  | <00:52>ビル",
+    "decoded_ratio": 0.977,
+    "build": "Prelude",
+    "resource": "Filesystem/SLPM_806.10",
+    "resource_type": "Executable",
+    "sha256": "7c329db8f3445e69d6ae93c722041e3302f44aaec92880acc80c35d955d12381",
+    "builds": [
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/SLPM_806.10"
+    ],
+    "identical_content_builds": [
+      "Prelude"
+    ],
+    "priority_score": 50,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Starlight",
+    "japanese": "スターライト",
+    "pattern_hex": "5d 60 c8 77 52 64",
+    "character_count": 6,
+    "offset": 693465,
+    "offset_hex": "0xA94D9",
+    "context_offset": 693425,
+    "context_hex": "00 00 00 00 42 59 00 40 5c 79 6c 9d c8 8d 00 00 00 00 00 5b 7e 77 52 64 00 00 00 71 c8 7e 77 52 64 00 00 00 42 59 00 40 5d 60 c8 77 52 64 00 00 00 00 00 00 42 59 00 40 95 7a 78 9a c8 8d 00 00 00 00 00 00 42 59 00 40 55 c8 77 7a 52 7e 00 00 00 00 00 52 8f 79",
+    "decoded_context": " |  | ぼケシルフィード |  | <00:5B>ンライト | <00:71>ーンライト | [42:59]スターライト |  |  | ぼケプレリュード |  |  | ぼケオーラレイン |  | <00:52>ビル",
+    "decoded_ratio": 0.976,
+    "build": "Prelude",
+    "resource": "Filesystem/SLPM_806.10",
+    "resource_type": "Executable",
+    "sha256": "7c329db8f3445e69d6ae93c722041e3302f44aaec92880acc80c35d955d12381",
+    "builds": [
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/SLPM_806.10"
+    ],
+    "identical_content_builds": [
+      "Prelude"
+    ],
+    "priority_score": 50,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Master Sword",
+    "japanese": "マスターソード",
+    "pattern_hex": "6f 5d 60 c8 5f c8 8d",
+    "character_count": 7,
+    "offset": 283,
+    "offset_hex": "0x11B",
+    "context_offset": 243,
+    "context_hex": "5a 02 00 1e 00 54 00 00 53 01 56 00 50 02 15 00 00 5a 02 01 1e 00 54 00 09 1a 51 52 63 71 ea 56 39 2f 00 5d 01 05 00 10 6f 5d 60 c8 5f c8 8d 14 00 10 bc 69 19 37 2d ae 48 13 08 2a 3e 00 5d 01 05 00 10 ad 05 19 a3 16 0c 13 01 32 26 03 00 70 00 80 00 00 00 60 00",
+    "decoded_context": "コい<00:1E><00:54> | ウあカ<00:50>いな | コいあほ<00:54><00:09>はアイテム[40:EA]カだが<00:5D>あお<00:10>マスターソードと<00:10>[40:BC]ノのぜを[40:AE]ってくれば<00:5D>あお<00:10>9おの[40:A3]にしてあげよう<00:70><00:80> | <00:60>",
+    "decoded_ratio": 0.926,
+    "build": "Final",
+    "resource": "Filesystem/MB1/MB134.MES",
+    "resource_type": "Message candidate",
+    "sha256": "51d4d4d7c8376e81a2217e40c022320c97ec513685052a2d92ef035c24e83874",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB134.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 50,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Starlight",
+    "japanese": "スターライト",
+    "pattern_hex": "00 40 5d 60 c8 77 52 64",
+    "character_count": 6,
+    "offset": 682547,
+    "offset_hex": "0xA6A33",
+    "context_offset": 682507,
+    "context_hex": "00 40 5c 79 6c 9d c8 8d 00 00 00 00 00 00 42 59 00 40 5b 7e 6c 7a 52 71 00 00 00 00 00 71 c8 7e 77 52 64 00 00 00 42 59 00 40 5d 60 c8 77 52 64 00 00 00 00 00 00 42 59 00 40 95 7a 78 9a c8 8d 00 00 00 00 00 00 42 59 00 40 55 c8 77 7a 52 7e 00 00 00 00 00 52 8f 79",
+    "decoded_context": "シルフィード |  |  | ぼケサンフレイム |  | <00:71>ーンライト | [42:59]スターライト |  |  | ぼケプレリュード |  |  | ぼケオーラレイン |  | <00:52>ビル",
+    "decoded_ratio": 0.977,
+    "build": "Final",
+    "resource": "Filesystem/SLPS_031.77",
+    "resource_type": "Executable",
+    "sha256": "95926fa15a00b57089ca0ef62fdaa6d94eefc6afe692140bea035050fe969e0b",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/SLPS_031.77"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 50,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Starlight",
+    "japanese": "スターライト",
+    "pattern_hex": "5d 60 c8 77 52 64",
+    "character_count": 6,
+    "offset": 682549,
+    "offset_hex": "0xA6A35",
+    "context_offset": 682509,
+    "context_hex": "5c 79 6c 9d c8 8d 00 00 00 00 00 00 42 59 00 40 5b 7e 6c 7a 52 71 00 00 00 00 00 71 c8 7e 77 52 64 00 00 00 42 59 00 40 5d 60 c8 77 52 64 00 00 00 00 00 00 42 59 00 40 95 7a 78 9a c8 8d 00 00 00 00 00 00 42 59 00 40 55 c8 77 7a 52 7e 00 00 00 00 00 52 8f 79",
+    "decoded_context": "シルフィード |  |  | ぼケサンフレイム |  | <00:71>ーンライト | [42:59]スターライト |  |  | ぼケプレリュード |  |  | ぼケオーラレイン |  | <00:52>ビル",
+    "decoded_ratio": 0.977,
+    "build": "Final",
+    "resource": "Filesystem/SLPS_031.77",
+    "resource_type": "Executable",
+    "sha256": "95926fa15a00b57089ca0ef62fdaa6d94eefc6afe692140bea035050fe969e0b",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/SLPS_031.77"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 50,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Lewyn",
+    "japanese": "レヴィン",
+    "pattern_hex": "7a a1 9d 7e",
+    "character_count": 4,
+    "offset": 37,
+    "offset_hex": "0x25",
+    "context_offset": 0,
+    "context_hex": "45 53 4d 44 04 02 00 00 00 00 01 00 00 57 01 24 00 53 03 01 00 00 00 22 00 10 00 10 00 10 a7 a7 a7 3b 3c 3d 07 7a a1 9d 7e 1a 1f 03 a7 a7 a7 cc 00 70 00 10 00 10 1d 19 01 28 0c 0d 06 cb 6c a0 c8 5e 78 51 a7 a7 a7 00 10 02 19 06 23 04 10 cb 2b",
+    "decoded_context": "ぷウ[40:4D]ぴえい |  | あ | キあや<00:53>うあ | <00:22><00:10><00:10><00:10>333づでどきレヴィンはまう333[40:CC]<00:70><00:10><00:10>へのありしすか/フ[40:A0]ーセリア333<00:10>いのかもえた/ろ",
+    "decoded_ratio": 0.945,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GMOP1.MES",
+    "resource_type": "Message candidate",
+    "sha256": "00236d5798a0c904a5e5f97a8f70f0d85e1c305011bec1fc52491d604adb0978",
+    "builds": [
+      "Dengeki",
+      "Final",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GMOP1.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Final",
+      "Prelude"
+    ],
+    "priority_score": 45,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Brave Sword",
+    "japanese": "ゆうしゃの剣",
+    "pattern_hex": "00 40 25 03 0c 49 19 f3",
+    "character_count": 6,
+    "offset": 11,
+    "offset_hex": "0xB",
+    "context_offset": 0,
+    "context_hex": "a6 dd d9 da 2f 3c 07 29 00 42 ff 00 40 25 03 0c 49 19 f3 00 00 00 00 00",
+    "decoded_context": "2[40:DD]攻撃ができる ゆうしゃの剣 |  | ",
+    "decoded_ratio": 0.933,
+    "build": "Dengeki",
+    "resource": "Archives/M/ITEMEXP.AR/11",
+    "resource_type": "Other",
+    "sha256": "d28ce4a2fa1bb50dec63dab22c53dce9438b32e478d6d74be4636d5de8f6232a",
+    "builds": [
+      "Dengeki",
+      "Final",
+      "Prelude"
+    ],
+    "resources": [
+      "Archives/M/ITEMEXP.AR/11"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Final",
+      "Prelude"
+    ],
+    "priority_score": 45,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Brave Sword",
+    "japanese": "ゆうしゃの剣",
+    "pattern_hex": "25 03 0c 49 19 f3",
+    "character_count": 6,
+    "offset": 13,
+    "offset_hex": "0xD",
+    "context_offset": 0,
+    "context_hex": "a6 dd d9 da 2f 3c 07 29 00 42 ff 00 40 25 03 0c 49 19 f3 00 00 00 00 00",
+    "decoded_context": "2[40:DD]攻撃ができる ゆうしゃの剣 |  | ",
+    "decoded_ratio": 0.933,
+    "build": "Dengeki",
+    "resource": "Archives/M/ITEMEXP.AR/11",
+    "resource_type": "Other",
+    "sha256": "d28ce4a2fa1bb50dec63dab22c53dce9438b32e478d6d74be4636d5de8f6232a",
+    "builds": [
+      "Dengeki",
+      "Final",
+      "Prelude"
+    ],
+    "resources": [
+      "Archives/M/ITEMEXP.AR/11"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Final",
+      "Prelude"
+    ],
+    "priority_score": 45,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 680984,
+    "offset_hex": "0xA6418",
+    "context_offset": 680944,
+    "context_hex": "00 00 00 00 00 41 25 00 40 19 00 41 03 6e 00 00 72 c8 72 79 00 41 79 7a 00 00 00 00 55 c8 58 5d 19 00 42 29 00 00 00 00 6f 79 5d 00 41 03 6e 00 00 00 00 00 5f 77 19 00 41 83 6d 00 00 00 00 00 53 54 79 64 e8 00 41 8a 00 00 00 00 53 54 79 64 00 41 4c",
+    "decoded_context": " |  | 火の神[41:6E] | [41:72][41:C8][41:72][41:79][41:79][41:7A] |  | [41:55][41:C8][41:58][41:5D][41:19][42:29] |  | [42:6F][42:79][42:5D]神[41:6E] |  | <00:5F>[41:77][41:19][41:83][41:6D] |  | <00:53>[41:54][41:79][41:64][41:E8][41:8A] |  | [41:53][41:54][41:79][41:64]大",
+    "decoded_ratio": 0.143,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 681684,
+    "offset_hex": "0xA66D4",
+    "context_offset": 681644,
+    "context_hex": "00 41 a6 34 fd 00 00 00 77 87 78 51 00 41 f4 00 00 00 00 00 5b 78 51 19 00 41 2c 00 40 a6 00 00 ab a7 00 41 79 7a 00 00 6f 79 5d 19 00 41 83 00 00 00 00 00 54 78 51 79 00 41 79 7a 8d 00 00 00 6f 79 5d 19 00 41 83 00 40 ff 00 00 52 5d 77 00 42 4f 00",
+    "decoded_context": "[41:A6][41:34][41:FD] | <00:77>[41:87][41:78][41:51][41:F4] |  | <00:5B>[41:78][41:51][41:19][41:2C]2 | 73[41:79][41:7A] | [41:6F][41:79][41:5D][41:19][41:83] |  | <00:54>[41:78][41:51][41:79][41:79][41:7A][41:8D] | <00:6F>[41:79][41:5D][41:19][41:83]  | イスラ[42:4F]",
+    "decoded_ratio": 0.194,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 681708,
+    "offset_hex": "0xA66EC",
+    "context_offset": 681668,
+    "context_hex": "00 41 2c 00 40 a6 00 00 ab a7 00 41 79 7a 00 00 6f 79 5d 19 00 41 83 00 00 00 00 00 54 78 51 79 00 41 79 7a 8d 00 00 00 6f 79 5d 19 00 41 83 00 40 ff 00 00 52 5d 77 00 42 4f 00 40 a6 00 00 00 55 c8 58 5d a6 00 00 00 5f 77 19 00 41 83 00 40 a7 00 00",
+    "decoded_context": "[41:2C]2 | 73[41:79][41:7A] | [41:6F][41:79][41:5D][41:19][41:83] |  | <00:54>[41:78][41:51][41:79][41:79][41:7A][41:8D] | <00:6F>[41:79][41:5D][41:19][41:83]  | イスラ[42:4F]2 | <00:55>ークス2 | <00:5F>ラの[41:83]3 | ",
+    "decoded_ratio": 0.429,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 681800,
+    "offset_hex": "0xA6748",
+    "context_offset": 681760,
+    "context_hex": "40 a6 00 00 64 c8 77 5d 00 41 15 00 40 a6 00 00 53 54 79 64 00 41 fe 00 40 a6 00 00 72 c8 72 79 00 41 15 00 40 a6 00 00 6f 79 5d 00 41 83 00 40 a6 00 00 00 56 65 7e 00 41 6b 00 00 00 41 80 82 00 40 22 02 07 4a 03 00 00 00 00 00 00 41 53 03 00 40 19",
+    "decoded_context": "ぶ2 | トーラス[41:15]2 | ウエルト[41:FE]2 | メーメル[41:15]2 | マルス[41:83]2 | <00:56>ナン[41:6B] | [41:80][41:82]めいきゅう |  |  | べウうの",
+    "decoded_ratio": 0.821,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 706708,
+    "offset_hex": "0xAC894",
+    "context_offset": 706668,
+    "context_hex": "00 00 00 00 6a 79 6c 9c 00 41 0d 00 40 e5 00 00 00 00 00 00 00 00 5a 7e 8d 79 00 41 0d 00 40 e5 00 00 00 00 00 00 00 00 6f 79 5d 00 41 03 04 00 00 00 00 00 00 00 00 00 00 00 14 03 38 08 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 41 4e 4f 00 00 00",
+    "decoded_context": " |  | ハルフ[40:9C][41:0D][40:E5] |  |  |  | コンドル[41:0D][40:E5] |  |  |  | マルス神[41:04] |  |  |  |  | <00:14>神[41:38][41:08] |  |  |  |  |  |  | [41:4E][41:4F] | ",
+    "decoded_ratio": 0.545,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 710024,
+    "offset_hex": "0xAD588",
+    "context_offset": 709984,
+    "context_hex": "00 00 00 00 00 00 00 00 00 42 02 00 40 e9 00 41 0d 00 00 00 00 00 00 00 00 41 02 01 00 40 e7 00 00 00 00 00 00 00 00 00 6f 79 5d 00 41 03 04 00 00 00 00 00 00 00 00 00 09 2e 0c 00 00 00 00 00 00 00 00 00 00 00 00 00 73 7e 5d 60 c8 00 00 00 00 00 00",
+    "decoded_context": " |  |  |  | [42:02][40:E9][41:0D] |  |  |  | [41:41][41:02][41:01][40:E7] |  |  |  | <00:6F>ルス神[41:04] |  |  |  | <00:09>[41:2E][41:0C] |  |  |  |  |  | <00:73>[41:7E][41:5D][41:60][41:C8] |  |  | ",
+    "decoded_ratio": 0.176,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 707737,
+    "offset_hex": "0xACC99",
+    "context_offset": 707697,
+    "context_hex": "00 00 00 00 00 00 00 54 87 57 54 79 00 00 00 00 00 00 00 00 00 00 00 79 56 00 00 00 00 00 00 00 00 00 00 00 00 00 00 77 6c 9d 7e 00 00 00 00 00 00 00 00 00 00 00 00 63 98 95 5d 60 c8 00 00 00 00 00 00 00 00 00 00 5e 68 64 00 00 00 00 00 00 00 00 00",
+    "decoded_context": " |  |  | <00:54>ゼキエル |  |  |  |  | <00:79>カ |  |  |  |  |  |  | ラフィン |  |  |  |  |  | テップスター |  |  |  |  | セネト |  |  |  | ",
+    "decoded_ratio": 1.0,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Artefacts",
+    "english": "Emblem",
+    "japanese": "エムブレム",
+    "pattern_hex": "54 71 90 7a 71",
+    "character_count": 5,
+    "offset": 693691,
+    "offset_hex": "0xA95BB",
+    "context_offset": 693651,
+    "context_hex": "0c 00 00 00 00 14 3f 27 19 56 80 00 00 ca ca 19 56 80 00 00 00 00 42 59 00 40 80 79 8d 19 56 80 00 00 00 00 00 56 65 7e 54 71 90 7a 71 00 00 00 00 78 c8 8e 54 71 90 7a 71 00 00 00 00 5b 78 51 54 71 90 7a 71 00 00 00 00 7a 89 54 71 90 7a 71 00 00 00 00 00",
+    "decoded_context": "し |  | とびらのカギ | [40:CA][40:CA]のカギ |  | ぼケギルドのカギ |  | <00:56>ナンエムブレム |  | リーバエムブレム |  | サリアエムブレム |  | レダエムブレム |  | ",
+    "decoded_ratio": 0.96,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Artefacts",
+    "english": "Emblem",
+    "japanese": "エムブレム",
+    "pattern_hex": "54 71 90 7a 71",
+    "character_count": 5,
+    "offset": 693703,
+    "offset_hex": "0xA95C7",
+    "context_offset": 693663,
+    "context_hex": "00 ca ca 19 56 80 00 00 00 00 42 59 00 40 80 79 8d 19 56 80 00 00 00 00 00 56 65 7e 54 71 90 7a 71 00 00 00 00 78 c8 8e 54 71 90 7a 71 00 00 00 00 5b 78 51 54 71 90 7a 71 00 00 00 00 7a 89 54 71 90 7a 71 00 00 00 00 00 78 7e 81 55 90 56 65 7e 00 00 00 00",
+    "decoded_context": "<00:CA>[40:CA]のカギ |  | ぼケギルドのカギ |  | <00:56>ナンエムブレム |  | リーバエムブレム |  | サリアエムブレム |  | レダエムブレム |  | <00:78>ングオブカナン |  | ",
+    "decoded_ratio": 0.98,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Artefacts",
+    "english": "Emblem",
+    "japanese": "エムブレム",
+    "pattern_hex": "54 71 90 7a 71",
+    "character_count": 5,
+    "offset": 693715,
+    "offset_hex": "0xA95D3",
+    "context_offset": 693675,
+    "context_hex": "00 40 80 79 8d 19 56 80 00 00 00 00 00 56 65 7e 54 71 90 7a 71 00 00 00 00 78 c8 8e 54 71 90 7a 71 00 00 00 00 5b 78 51 54 71 90 7a 71 00 00 00 00 7a 89 54 71 90 7a 71 00 00 00 00 00 78 7e 81 55 90 56 65 7e 00 00 00 00 78 7e 81 55 90 78 c8 a1 00 00 00 00",
+    "decoded_context": "ギルドのカギ |  | <00:56>ナンエムブレム |  | リーバエムブレム |  | サリアエムブレム |  | レダエムブレム |  | <00:78>ングオブカナン |  | リングオブリーヴ |  | ",
+    "decoded_ratio": 1.0,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Artefacts",
+    "english": "Emblem",
+    "japanese": "エムブレム",
+    "pattern_hex": "54 71 90 7a 71",
+    "character_count": 5,
+    "offset": 693726,
+    "offset_hex": "0xA95DE",
+    "context_offset": 693686,
+    "context_hex": "00 00 56 65 7e 54 71 90 7a 71 00 00 00 00 78 c8 8e 54 71 90 7a 71 00 00 00 00 5b 78 51 54 71 90 7a 71 00 00 00 00 7a 89 54 71 90 7a 71 00 00 00 00 00 78 7e 81 55 90 56 65 7e 00 00 00 00 78 7e 81 55 90 78 c8 a1 00 00 00 00 78 7e 81 55 90 5b 78 51 00 00 00",
+    "decoded_context": " | カナンエムブレム |  | リーバエムブレム |  | サリアエムブレム |  | レダエムブレム |  | <00:78>ングオブカナン |  | リングオブリーヴ |  | リングオブサリア | ",
+    "decoded_ratio": 1.0,
+    "build": "Dengeki",
+    "resource": "Filesystem/ES.EXE",
+    "resource_type": "Executable",
+    "sha256": "851eb4852162b2e5984a0c2144c1ea8ed01d4961a671237b906ab0918d917675",
+    "builds": [
+      "Dengeki"
+    ],
+    "resources": [
+      "Filesystem/ES.EXE"
+    ],
+    "identical_content_builds": [
+      "Dengeki"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 162,
+    "offset_hex": "0xA2",
+    "context_offset": 122,
+    "context_hex": "0a 00 10 05 8d 2a 20 10 03 39 15 01 01 00 00 00 00 00 18 00 00 00 05 00 00 00 00 23 06 06 48 01 01 00 5d 01 0a 00 10 77 6c 9d 7e 01 01 c9 00 00 00 00 24 00 00 00 06 00 00 00 00 23 0a 2a 0c 07 19 0a 14 3c 01 01 00 5d 01 0a 00 10 11 2a 29 01 01 00 5d",
+    "decoded_context": "こ<00:10>おドれみたうだなああ |  | <00:18> | <00:05> |  | もかかっああ<00:5D>あこ<00:10>ラフィンああ[40:C9] |  | や | <00:06> |  | もこれしきのことでああ<00:5D>あこ<00:10>ちれるああ<00:5D>",
+    "decoded_ratio": 0.978,
+    "build": "Dengeki",
+    "resource": "Filesystem/MB1/DMESPLH.MES",
+    "resource_type": "Message candidate",
+    "sha256": "1e583620c6f6289ef2a7c12089e8438c829d036145652c069e43b1a5bfd18bef",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MB1/DMESPLH.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 596,
+    "offset_hex": "0x254",
+    "context_offset": 556,
+    "context_hex": "03 0c 11 2e 39 00 70 00 80 00 50 02 4f 01 46 1a 64 7a 7e 63 95 47 66 19 00 10 54 78 5c 99 48 13 02 02 1f 0d 00 70 00 10 6f 79 5d 47 66 16 4a 2f 08 48 13 00 10 53 54 79 64 1f 3c 36 1f 0c 11 2f 00 5d 01 05 00 10 0f 19 a1 88 3c a5 a6 11 41 16 96 33 2a",
+    "decoded_context": "うしちんだ<00:70><00:80><00:50>い[40:4F]あぺはトレンテプぽニの<00:10>エリシ[40:99]っていいます<00:70><00:10>マルスぽニにゅがくって<00:10>ウエルトまでずましちが<00:5D>あお<00:10>そのヴゾで12ちべにペごれ",
+    "decoded_ratio": 0.969,
+    "build": "Dengeki",
+    "resource": "Filesystem/MB1/MB100.MES",
+    "resource_type": "Message candidate",
+    "sha256": "eeb374b5c4f5235139cc19bcfbc13bf45bfd29f99c2f168d6eae59b47f245c0b",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB100.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 544,
+    "offset_hex": "0x220",
+    "context_offset": 504,
+    "context_hex": "c8 87 7e 33 34 1a 00 10 56 65 7e 26 66 19 26 28 39 48 10 19 3c 0d 06 c9 00 70 00 10 3c 23 1c 2a 15 27 00 10 3d 35 0c 13 6f 79 5d 26 66 16 4d 4d 00 70 00 80 00 50 02 e7 00 a5 a8 36 c6 19 80 37 a0 39 00 70 00 10 38 d0 0c 10 51 c8 7a 5d 1f de 14 00 10",
+    "decoded_context": "ーゼンござは<00:10>カナンよニのよりだったのですか[40:C9]<00:70><00:10>でもふれなら<00:10>どじしてマルスよニに[40:4D][40:4D]<00:70><00:80><00:50>い[40:E7]<00:A5>4ず[40:C6]のギぜ[40:A0]だ<00:70><00:10>ぞ[40:D0]したアーレスま[40:DE]と<00:10>",
+    "decoded_ratio": 0.869,
+    "build": "Dengeki",
+    "resource": "Filesystem/MB1/MB11.MES",
+    "resource_type": "Message candidate",
+    "sha256": "f916538a9f6d084c37b0109a858dd47a2bd24deb73ca0830144df1186bf924e0",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB11.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 760,
+    "offset_hex": "0x2F8",
+    "context_offset": 720,
+    "context_hex": "16 f3 2a 13 00 10 56 65 7e 06 27 5a 5c 0b 2a 10 00 70 00 80 1c 2a 2d 8e 48 10 7b 6c 9c c8 79 2f 00 5d 01 05 00 10 60 2d 6f 79 5d 26 66 16 eb 59 90 2a 10 19 39 00 70 00 80 00 50 02 f2 01 1c 62 15 80 37 a0 2f 01 48 10 19 3c 0d 06 4d 4d 00 70 00 80 1c",
+    "decoded_context": "に剣れて<00:10>カナンからコシされた<00:70><00:80>ふれをバったロフ[40:9C]ールが<00:5D>あお<00:10>タをマルスよニに[40:EB]ケブれたのだ<00:70><00:80><00:50>い[40:F2]あふツなギぜ[40:A0]があったのですか[40:4D][40:4D]<00:70><00:80>ふ",
+    "decoded_ratio": 0.905,
+    "build": "Dengeki",
+    "resource": "Filesystem/MB1/MB11.MES",
+    "resource_type": "Message candidate",
+    "sha256": "f916538a9f6d084c37b0109a858dd47a2bd24deb73ca0830144df1186bf924e0",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB11.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Karel",
+    "japanese": "カレル",
+    "pattern_hex": "56 7a 79",
+    "character_count": 3,
+    "offset": 395,
+    "offset_hex": "0x18B",
+    "context_offset": 355,
+    "context_hex": "00 00 58 01 01 00 22 81 81 81 4d 4d 00 70 00 10 1d 66 ab c3 56 53 4c 56 22 8d 73 76 00 70 00 10 04 7f 30 78 69 5c 66 a4 56 7a 79 7f 76 52 7c 00 70 00 80 00 00 8c 00 00 00 03 00 00 00 00 58 01 01 00 22 00 57 01 4c 58 98 58 98 58 4d 4d 00 70 04 6a ac",
+    "decoded_context": " | クああ<00:22>グググ[40:4D][40:4D]<00:70><00:10>へニ7[40:C3]カウ[40:4C]カめドモヨ<00:70><00:10>えガぎリノシニ0カレルガヨイワ<00:70><00:80> | デ | <00:03> |  | クああ<00:22><00:57>あ[40:4C]クックック[40:4D][40:4D]<00:70>えハ8",
+    "decoded_ratio": 0.863,
+    "build": "Dengeki",
+    "resource": "Filesystem/MB1/MB59.MES",
+    "resource_type": "Message candidate",
+    "sha256": "fc0e4c6916bfc6218f393f7056b3a35bc8c30f45e566e480cccecfb9d13b06ad",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB59.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 658,
+    "offset_hex": "0x292",
+    "context_offset": 618,
+    "context_hex": "19 3f 23 28 39 2f 00 5d 01 05 00 10 01 36 1a 0a 19 40 77 71 19 45 2d 00 10 46 ab 1c 15 3a 32 3e 15 27 15 04 00 70 00 10 6f 79 5d 47 66 16 f2 0b 19 1a 00 10 23 03 50 1c 49 16 15 29 14 4b 03 2f 4d 4d 00 70 00 80 00 50 02 56 01 15 27 3e cb 00 5d 01 05",
+    "decoded_context": "のびもりだが<00:5D>あお<00:10>あずはこのぶラムのぷを<00:10>ぺ7ふなぢげばならなえ<00:70><00:10>マルスぽニに[40:F2]さのは<00:10>もう[40:50]ふゃになるとょうが[40:4D][40:4D]<00:70><00:80><00:50>いカあならば/<00:5D>あお",
+    "decoded_ratio": 0.937,
+    "build": "Dengeki",
+    "resource": "Filesystem/MB1/MB7.MES",
+    "resource_type": "Message candidate",
+    "sha256": "0d79d8a2730efe1bad40690267bcf32f57b1b8fd3e9a879aa3b3b34153689e17",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB7.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 124,
+    "offset_hex": "0x7C",
+    "context_offset": 84,
+    "context_hex": "01 00 5a 02 01 1e 00 54 00 5b c8 5c 99 1f a8 00 5d 01 05 00 10 05 9b 11 0c 13 02 01 0c 10 00 70 00 80 00 50 02 f8 01 77 6c 9d 7e c9 c9 00 70 00 10 3d 03 0c 13 eb 04 16 36 13 08 2a 15 06 48 10 19 00 70 00 10 77 6c 9d 7e 2f eb 04 16 36 13 08 2a 29 14",
+    "decoded_context": "あ<00:5A>いあほ<00:54><00:5B>ーシ[40:99]ま4<00:5D>あお<00:10>お[40:9B]ちしていあした<00:70><00:80><00:50>い風あラフィン[40:C9][40:C9]<00:70><00:10>どうして[40:EB]えにずてくれなかったの<00:70><00:10>ラフィンが[40:EB]えにずてくれると",
+    "decoded_ratio": 0.898,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG01.MES",
+    "resource_type": "Message candidate",
+    "sha256": "dcef64e83168fda9f2a8e385e58403a551c9b0a608f441fa2c8537cb4e485271",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG01.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 154,
+    "offset_hex": "0x9A",
+    "context_offset": 114,
+    "context_hex": "00 70 00 80 00 50 02 f8 01 77 6c 9d 7e c9 c9 00 70 00 10 3d 03 0c 13 eb 04 16 36 13 08 2a 15 06 48 10 19 00 70 00 10 77 6c 9d 7e 2f eb 04 16 36 13 08 2a 29 14 7a 35 13 00 10 a3 80 0c 10 19 16 07 48 13 05 08 15 2e 13 09 02 c9 00 70 00 80 00 50 02 71",
+    "decoded_context": "<00:70><00:80><00:50>い風あラフィン[40:C9][40:C9]<00:70><00:10>どうして[40:EB]えにずてくれなかったの<00:70><00:10>ラフィンが[40:EB]えにずてくれるとレじて<00:10>[40:A3]ギしたのにきっておくなんてけい[40:C9]<00:70><00:80><00:50>いム",
+    "decoded_ratio": 0.902,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG01.MES",
+    "resource_type": "Message candidate",
+    "sha256": "dcef64e83168fda9f2a8e385e58403a551c9b0a608f441fa2c8537cb4e485271",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG01.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 267,
+    "offset_hex": "0x10B",
+    "context_offset": 227,
+    "context_hex": "70 00 10 0d 15 0f 14 25 04 12 17 16 b0 18 31 28 00 5d 01 05 00 10 80 9e 2f e3 2a 01 0c 10 00 70 00 80 00 50 02 f8 01 77 6c 9d 7e 1a 1b 19 0f 14 15 2e 13 00 10 3d 03 3c 23 02 02 19 1c 00 70 00 10 7a 35 13 02 10 19 16 09 02 4d 4d 00 70 00 80 00 50 02",
+    "decoded_context": "ミ<00:10>すなそとゆえつぬに[40:B0]ねぐり<00:5D>あお<00:10>ギ[40:9E]が[40:E3]れあした<00:70><00:80><00:50>い風あラフィンはひのそとなんて<00:10>どうでもいいのふ<00:70><00:10>レじていたのにけい[40:4D][40:4D]<00:70><00:80><00:50>い",
+    "decoded_ratio": 0.915,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG01.MES",
+    "resource_type": "Message candidate",
+    "sha256": "dcef64e83168fda9f2a8e385e58403a551c9b0a608f441fa2c8537cb4e485271",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG01.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 404,
+    "offset_hex": "0x194",
+    "context_offset": 364,
+    "context_hex": "21 00 70 00 80 00 50 02 71 01 4d 4d 00 70 00 80 00 50 02 4b 01 0a cb 00 5d 01 05 67 48 10 19 ca 00 70 00 10 39 48 13 77 6c 9d 7e 1a 02 22 23 00 10 74 65 15 2e 39 23 19 00 70 00 10 c4 13 29 24 de 2f 2b 10 06 48 10 19 00 70 00 80 3c 23 cb 00 5d 01 05",
+    "decoded_context": "む<00:70><00:80><00:50>いムあ[40:4D][40:4D]<00:70><00:80><00:50>いょあこ/<00:5D>あおヌったの[40:CA]<00:70><00:10>だってラフィンはいめも<00:10>ヤナなんだもの<00:70><00:10>[40:C4]てるや[40:DE]がろたかったの<00:70><00:80>でも/<00:5D>あお",
+    "decoded_ratio": 0.906,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG01.MES",
+    "resource_type": "Message candidate",
+    "sha256": "dcef64e83168fda9f2a8e385e58403a551c9b0a608f441fa2c8537cb4e485271",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG01.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 575,
+    "offset_hex": "0x23F",
+    "context_offset": 535,
+    "context_hex": "00 70 00 10 0f 19 e8 1a 4d 4d 00 70 00 80 00 50 02 71 01 a1 9f 79 85 9f 19 34 d1 6f c8 7b 7e 19 de 00 5d 01 05 00 10 77 6c 9d 7e 3c 2c 00 70 00 80 05 37 38 3a 03 c6 16 00 5d 01 05 00 10 01 3f 1a 40 16 05 90 28 08 39 30 02 00 70 00 10 41 dd 23 05 9b",
+    "decoded_context": "<00:70><00:10>その[40:E8]は[40:4D][40:4D]<00:70><00:80><00:50>いムあヴェルジェのざ[40:D1]マーロンの[40:DE]<00:5D>あお<00:10>ラフィンでわ<00:70><00:80>おぜぞぢう[40:C6]に<00:5D>あお<00:10>あびはぶにおブりくだぎい<00:70><00:10>べ[40:DD]もお[40:9B]",
+    "decoded_ratio": 0.86,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG01.MES",
+    "resource_type": "Message candidate",
+    "sha256": "dcef64e83168fda9f2a8e385e58403a551c9b0a608f441fa2c8537cb4e485271",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG01.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 1967,
+    "offset_hex": "0x7AF",
+    "context_offset": 1927,
+    "context_hex": "00 10 00 41 14 00 40 bd 14 ee 16 c7 79 6e 4f 80 d8 0c 00 5d 01 05 00 10 c5 81 48 13 02 29 19 1a cb 00 5d 01 05 5e bd 77 6c 9d 7e 00 41 15 16 00 40 19 00 10 52 3f 06 15 50 5d 39 21 15 19 3c 2c 00 70 00 80 1e 19 dd 00 5d 01 05 00 10 75 27 2f 00 41 17",
+    "decoded_context": "<00:10>[41:14][40:BD]と[40:EE]に[40:C7]ルホ[40:4F]ギ[40:D8]し<00:5D>あお<00:10>[40:C5]グっているのは/<00:5D>あおセ[40:BD]ラフィン[41:15][41:16]の<00:10>イびかな[40:50]スだむなのでわ<00:70><00:80>ほの[40:DD]<00:5D>あお<00:10>ユらが[41:17]",
+    "decoded_ratio": 0.764,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG01.MES",
+    "resource_type": "Message candidate",
+    "sha256": "dcef64e83168fda9f2a8e385e58403a551c9b0a608f441fa2c8537cb4e485271",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG01.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 2378,
+    "offset_hex": "0x94A",
+    "context_offset": 2338,
+    "context_hex": "00 70 00 80 00 50 02 f2 01 1a 02 cb 00 5d 01 05 05 00 41 2e 00 40 0e 08 39 30 02 c9 00 70 00 80 00 50 02 99 00 3c 1a 77 6c 9d 7e 00 5d 01 05 00 10 05 c6 23 00 41 2f 00 40 08 2f 26 02 00 70 00 10 77 87 78 53 19 e8 10 11 39 21 3c 1a 00 10 4e 00 41 30",
+    "decoded_context": "<00:70><00:80><00:50>い[40:F2]あはい/<00:5D>あおお[41:2E]せくだぎい[40:C9]<00:70><00:80><00:50>い[40:99]<00:3C>はラフィン<00:5D>あお<00:10>お[40:C6]も[41:2F]くがよい<00:70><00:10>ラゼリウの[40:E8]たちだむでは<00:10>[40:4E][41:30]",
+    "decoded_ratio": 0.809,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG01.MES",
+    "resource_type": "Message candidate",
+    "sha256": "dcef64e83168fda9f2a8e385e58403a551c9b0a608f441fa2c8537cb4e485271",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG01.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 196,
+    "offset_hex": "0xC4",
+    "context_offset": 156,
+    "context_hex": "26 22 16 08 02 b7 93 3c 0d 00 70 00 10 2b 02 1a d2 0c 02 23 19 14 15 28 1f 0c 4b 03 00 70 00 80 05 22 13 cb 00 5d 01 05 6f 79 5d 1d 66 19 07 1d d8 00 10 54 c8 87 7e 8e 98 6a 55 56 19 09 0a 0b 2f 00 10 11 27 2a 2a 3e 12 17 48 10 19 3c 0d 2f 4d 4d 00",
+    "decoded_context": "よめにくい[40:B7]パです<00:70><00:10>ろいは[40:D2]しいものとなりましょう<00:70><00:80>おめて/<00:5D>あおマルスへニのきへ[40:D8]<00:10>エーゼンバッハオカのけこさが<00:10>ちられればつぬったのですが[40:4D][40:4D]",
+    "decoded_ratio": 0.926,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG02.MES",
+    "resource_type": "Message candidate",
+    "sha256": "d3d2e34dc7a98ddc03cd8ac22fed37f88d2790ae4e3f2e2869dc4ec699ac3628",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG02.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 247,
+    "offset_hex": "0xF7",
+    "context_offset": 207,
+    "context_hex": "54 c8 87 7e 8e 98 6a 55 56 19 09 0a 0b 2f 00 10 11 27 2a 2a 3e 12 17 48 10 19 3c 0d 2f 4d 4d 00 70 00 80 00 50 02 f2 01 6f 79 5d 1d 66 4d 4d ca 00 70 00 80 00 50 02 99 00 78 9a 65 7e 18 1a 09 62 1b 1c 28 1f 05 1e 17 00 70 00 10 81 77 71 12 28 20 27",
+    "decoded_context": "エーゼンバッハオカのけこさが<00:10>ちられればつぬったのですが[40:4D][40:4D]<00:70><00:80><00:50>い[40:F2]あマルスへニ[40:4D][40:4D][40:CA]<00:70><00:80><00:50>い[40:99]<00:78>ュナンねはけツひふりまおほぬ<00:70><00:10>グラムつりみら",
+    "decoded_ratio": 0.889,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG02.MES",
+    "resource_type": "Message candidate",
+    "sha256": "d3d2e34dc7a98ddc03cd8ac22fed37f88d2790ae4e3f2e2869dc4ec699ac3628",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG02.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 515,
+    "offset_hex": "0x203",
+    "context_offset": 475,
+    "context_hex": "05 00 10 0f 2a 1a 44 45 46 4a 4b 4c 17 00 70 00 80 6f c8 7b 7e e2 1a 4e 4f 19 50 58 39 0c 00 5d 01 05 00 10 d7 de 19 51 6c 9d 7e 23 69 4c 8f 39 00 70 00 10 88 68 52 53 3c a9 d4 17 55 48 10 2f 00 10 43 d4 39 48 13 ee 48 10 10 22 0c 1a 4b 4c 00 70 00",
+    "decoded_context": "お<00:10>それはぴぷぺゅょ[40:4C]ぬ<00:70><00:80>マーロン力は[40:4E][40:4F]の[40:50]クだし<00:5D>あお<00:10>[40:D7][40:DE]のアフィンもノ[40:4C]ビだ<00:70><00:10>ゾネイウで5杖ぬオったが<00:10>ぱ杖だって[40:EE]ったためしはょ[40:4C]<00:70>",
+    "decoded_ratio": 0.859,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG07.MES",
+    "resource_type": "Message candidate",
+    "sha256": "41c8bd1c732b21c627e833243e811b64b04a69855a9d7dee294f1f5305749efe",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG07.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 913,
+    "offset_hex": "0x391",
+    "context_offset": 873,
+    "context_hex": "3f 27 19 63 67 2d 57 02 8e 28 1f 11 10 00 70 00 80 00 51 02 f2 01 00 50 02 84 00 0b 26 16 3c 1c 15 00 70 00 10 68 17 77 6c 9d 7e 66 19 49 ea 1a 1c 3e 27 11 02 00 70 00 10 1f 29 3c 6a 0c 9f 19 0e 2d 00 10 07 01 02 29 13 3c 18 28 1f 11 10 38 00 70 00",
+    "decoded_context": "びらのテヌをキいバりまちた<00:70><00:80><00:51>い[40:F2]あ<00:50>いザ<00:0B>よにでふな<00:70><00:10>ネぬラフィンニのゃ[40:EA]はふばらちい<00:70><00:10>まるでハしェのせを<00:10>きあいるてでねりまちたぞ<00:70>",
+    "decoded_ratio": 0.967,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG10.MES",
+    "resource_type": "Message candidate",
+    "sha256": "3f9930d8ce8e40dc773a880f4f1c4220fff39b5ef25b902012c4142ddd036beb",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG10.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 1010,
+    "offset_hex": "0x3F2",
+    "context_offset": 970,
+    "context_hex": "1a 00 5d 01 05 00 10 e2 e3 23 0a 69 02 25 14 3c 33 34 02 1f 1c 15 00 70 00 80 00 50 02 99 00 02 24 4d 4d 00 70 00 10 77 6c 9d 7e 1a 0e 19 6b de 3c 1a 15 02 19 3c 1c 00 70 00 80 00 50 02 84 00 1a ca 00 70 00 10 14 cb 00 5d 01 05 aa 0b 2a 1f 1c 14 ca",
+    "decoded_context": "は<00:5D>あお<00:10>力[40:E3]もこノいゆとでございまふな<00:70><00:80><00:50>い[40:99]<00:02>や[40:4D][40:4D]<00:70><00:10>ラフィンはせのヒ[40:DE]ではないのでふ<00:70><00:80><00:50>いザ<00:1A>[40:CA]<00:70><00:10>と/<00:5D>あお6されまふと[40:CA]",
+    "decoded_ratio": 0.868,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG10.MES",
+    "resource_type": "Message candidate",
+    "sha256": "3f9930d8ce8e40dc773a880f4f1c4220fff39b5ef25b902012c4142ddd036beb",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG10.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 1063,
+    "offset_hex": "0x427",
+    "context_offset": 1023,
+    "context_hex": "3c 1c 00 70 00 80 00 50 02 84 00 1a ca 00 70 00 10 14 cb 00 5d 01 05 aa 0b 2a 1f 1c 14 ca 00 70 00 80 00 50 02 99 00 77 6c 9d 7e 1a 6d 6e 11 10 b9 19 de 3c 1c 00 70 00 80 b9 1a 70 65 7e a9 21 d0 19 2e 71 00 10 73 c8 85 5f 19 21 74 17 76 02 39 19 3c",
+    "decoded_context": "でふ<00:70><00:80><00:50>いザ<00:1A>[40:CA]<00:70><00:10>と/<00:5D>あお6されまふと[40:CA]<00:70><00:80><00:50>い[40:99]<00:77>フィンはヘホちた[40:B9]の[40:DE]でふ<00:70><00:80>[40:B9]はミナン5む[40:D0]のんム<00:10>モージソのむヤぬヨいだので",
+    "decoded_ratio": 0.873,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG10.MES",
+    "resource_type": "Message candidate",
+    "sha256": "3f9930d8ce8e40dc773a880f4f1c4220fff39b5ef25b902012c4142ddd036beb",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG10.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 1137,
+    "offset_hex": "0x471",
+    "context_offset": 1097,
+    "context_hex": "19 21 74 17 76 02 39 19 3c 1c 2f 00 5d 01 05 00 10 7f c8 87 61 19 d1 7a 17 26 48 01 ac 7c 11 00 5d 01 05 00 10 dd 02 77 6c 9d 7e 2d 7d 2a 01 9e 48 01 0c 1f 11 10 00 70 00 80 11 06 11 12 19 0a f6 06 27 06 cb 00 5d 01 05 81 23 15 08 6d 6e 11 00 5d 01",
+    "decoded_context": "のむヤぬヨいだのでふが<00:5D>あお<00:10>ガーゼチの[40:D1]レぬよっあ8ワち<00:5D>あお<00:10>[40:DD]いラフィンをヲれあ[40:9E]っあしまちた<00:70><00:80>ちかちつのこ弓からか/<00:5D>あおグもなくヘホち<00:5D>あ",
+    "decoded_ratio": 0.955,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG10.MES",
+    "resource_type": "Message candidate",
+    "sha256": "3f9930d8ce8e40dc773a880f4f1c4220fff39b5ef25b902012c4142ddd036beb",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG10.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 119,
+    "offset_hex": "0x77",
+    "context_offset": 79,
+    "context_hex": "35 36 2f 42 02 1f 0c 10 00 70 00 10 0a 2a 26 28 80 9e 02 10 0c 1f 0d 00 70 00 80 00 50 02 99 00 1f 13 cb 00 5d 01 05 77 6c 9d 7e 00 70 00 10 5f 77 19 d6 06 27 1c e0 2f 90 48 10 00 70 00 10 5b c8 5c 99 01 a8 1a 37 a0 00 10 0a 11 27 16 c3 06 48 13 05",
+    "decoded_context": "じずがぼいました<00:70><00:10>これよりギ[40:9E]いたします<00:70><00:80><00:50>い[40:99]<00:1F>て/<00:5D>あおラフィン<00:70><00:10>ソラの[40:D6]からふ器がブった<00:70><00:10>サーシ[40:99]あ4はぜ[40:A0]<00:10>こちらに[40:C3]かってお",
+    "decoded_ratio": 0.898,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG18.MES",
+    "resource_type": "Message candidate",
+    "sha256": "4e49ef388ef541dbf1c47c47a6a6f2618dae1d7422a9e57a6ac1f04049978311",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG18.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 946,
+    "offset_hex": "0x3B2",
+    "context_offset": 906,
+    "context_hex": "cb 00 5d 01 05 0f 19 d9 09 10 11 2f 82 6d 3c 18 48 13 53 00 10 01 a8 84 80 19 85 1a 60 3a 7a 3e 15 27 69 00 70 00 80 77 6c 9d 7e cb 00 5d 01 05 05 c6 1a 86 ea 16 80 13 00 10 88 27 2d eb 23 90 2a 26 00 70 00 10 61 e8 19 85 8a 1a 8b 8c 8e 8f 4d 4d 00",
+    "decoded_context": "/<00:5D>あおその攻けたちがゲヘでねってウ<00:10>あ4ザギのジはタぢレばならノ<00:70><00:80>ラフィン/<00:5D>あおお[40:C6]はズ[40:EA]にギて<00:10>ゾらを[40:EB]もブれよ<00:70><00:10>チ[40:E8]のジヂはヅデバビ[40:4D][40:4D]",
+    "decoded_ratio": 0.909,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG18.MES",
+    "resource_type": "Message candidate",
+    "sha256": "4e49ef388ef541dbf1c47c47a6a6f2618dae1d7422a9e57a6ac1f04049978311",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG18.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 1517,
+    "offset_hex": "0x5ED",
+    "context_offset": 1477,
+    "context_hex": "00 51 02 0a 00 00 56 01 1a 00 56 01 ff 00 50 02 71 01 9b 13 ef 00 70 00 10 56 a3 a6 79 ef 00 70 00 80 00 50 02 99 00 77 6c 9d 7e 00 5d 01 05 00 10 05 c6 1a 56 a3 a6 79 2d f2 24 06 0c 0d f4 29 00 70 00 10 f8 39 14 1a 02 23 cb 00 5d 01 05 f9 1a fb 2f",
+    "decoded_context": "<00:51>いこ | カあは<00:56>あ <00:50>いムあ[40:9B]て[40:EF]<00:70><00:10>カ[40:A3]2ル[40:EF]<00:70><00:80><00:50>い[40:99]<00:77>フィン<00:5D>あお<00:10>お[40:C6]はカ[40:A3]2ルを[40:F2]やかしす[40:F4]る<00:70><00:10>風だとはいも/<00:5D>あお光は雷が",
+    "decoded_ratio": 0.83,
+    "build": "Dengeki",
+    "resource": "Filesystem/MG1/GEVMSG18.MES",
+    "resource_type": "Message candidate",
+    "sha256": "4e49ef388ef541dbf1c47c47a6a6f2618dae1d7422a9e57a6ac1f04049978311",
+    "builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG18.MES"
+    ],
+    "identical_content_builds": [
+      "Dengeki",
+      "Prelude"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": true
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 591,
+    "offset_hex": "0x24F",
+    "context_offset": 551,
+    "context_hex": "0c 11 2e 39 ca 00 70 00 80 00 50 02 4f 01 46 1a 64 7a 7e 63 95 47 66 19 00 10 54 78 5c 99 48 13 02 02 1f 0d 00 70 00 10 6f 79 5d 47 66 16 4a 2f 08 48 13 00 5d 01 05 00 10 0f 19 4b 28 16 a5 a6 11 41 16 4c 33 2a 11 19 00 70 00 80 00 50 02 04 01 1e c8",
+    "decoded_context": "しちんだ[40:CA]<00:70><00:80><00:50>い[40:4F]あぺはトレンテプぽニの<00:10>エリシ[40:99]っていいます<00:70><00:10>マルスぽニにゅがくって<00:5D>あお<00:10>そのょりに12ちべに[40:4C]ごれちの<00:70><00:80><00:50>いえあほー",
+    "decoded_ratio": 0.934,
+    "build": "Final",
+    "resource": "Filesystem/MB1/MB100.MES",
+    "resource_type": "Message candidate",
+    "sha256": "49eabafdf5a2389b959da46011f3f03e8d2eed39f074a1aa8292643224aa8f8c",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB100.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 2132,
+    "offset_hex": "0x854",
+    "context_offset": 2092,
+    "context_hex": "00 00 00 00 b4 02 00 00 08 00 00 00 00 58 01 01 00 22 00 51 02 9e 01 00 5c 01 01 00 50 02 92 00 54 78 5c 99 00 70 00 10 6f 79 5d 47 66 16 bd 19 4a 2f 08 48 11 2e 39 ca 00 70 00 80 00 50 02 4f 01 08 15 11 1a ca 4d 4d 00 70 00 80 00 50 02 92 00 e1 1a",
+    "decoded_context": " |  | [40:B4]い | く |  | クああ<00:22><00:51>い[40:9E]あ<00:5C>ああ<00:50>いボ<00:54>リシ[40:99]<00:70><00:10>マルスぽニに[40:BD]のゅがくっちんだ[40:CA]<00:70><00:80><00:50>い[40:4F]あくなちは[40:CA][40:4D][40:4D]<00:70><00:80><00:50>いボ<00:E1>は",
+    "decoded_ratio": 0.8,
+    "build": "Final",
+    "resource": "Filesystem/MB1/MB100.MES",
+    "resource_type": "Message candidate",
+    "sha256": "49eabafdf5a2389b959da46011f3f03e8d2eed39f074a1aa8292643224aa8f8c",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB100.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 2333,
+    "offset_hex": "0x91D",
+    "context_offset": 2293,
+    "context_hex": "5a 06 27 04 02 11 19 26 00 70 00 10 46 1a 64 7a 7e 63 95 47 66 16 42 07 13 02 13 00 5d 01 05 00 10 e7 e8 5a 19 eb 4a 3c 6f 79 5d 47 66 16 d8 48 11 39 0a 00 70 00 10 0f 2e 15 16 20 0c 11 a0 3c 1a 15 02 33 00 70 00 80 00 50 02 92 00 3c 23 4d 4d 00 70",
+    "decoded_context": "コからえいちのよ<00:70><00:10>ぺはトレンテプぽニにぼきていて<00:5D>あお<00:10>[40:E7][40:E8]コの[40:EB]ゅでマルスぽニに[40:D8]っちだこ<00:70><00:10>そんなにみしち[40:A0]ではないご<00:70><00:80><00:50>いボ<00:3C>も[40:4D][40:4D]<00:70>",
+    "decoded_ratio": 0.885,
+    "build": "Final",
+    "resource": "Filesystem/MB1/MB100.MES",
+    "resource_type": "Message candidate",
+    "sha256": "49eabafdf5a2389b959da46011f3f03e8d2eed39f074a1aa8292643224aa8f8c",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB100.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 2832,
+    "offset_hex": "0xB10",
+    "context_offset": 2792,
+    "context_hex": "00 00 00 00 b0 02 00 00 09 00 01 00 00 58 01 01 00 22 00 51 02 9e 01 00 5c 01 01 00 50 02 92 00 54 78 5c 99 00 70 00 10 6f 79 5d 47 66 16 bd 19 4a 2f 08 48 11 2e 39 ca 00 70 00 80 00 50 02 4f 01 08 15 11 1a ca 4d 4d 00 70 00 80 00 50 02 92 00 e1 1a",
+    "decoded_context": " |  | [40:B0]い | け<00:01> | クああ<00:22><00:51>い[40:9E]あ<00:5C>ああ<00:50>いボ<00:54>リシ[40:99]<00:70><00:10>マルスぽニに[40:BD]のゅがくっちんだ[40:CA]<00:70><00:80><00:50>い[40:4F]あくなちは[40:CA][40:4D][40:4D]<00:70><00:80><00:50>いボ<00:E1>は",
+    "decoded_ratio": 0.8,
+    "build": "Final",
+    "resource": "Filesystem/MB1/MB100.MES",
+    "resource_type": "Message candidate",
+    "sha256": "49eabafdf5a2389b959da46011f3f03e8d2eed39f074a1aa8292643224aa8f8c",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB100.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 3030,
+    "offset_hex": "0xBD6",
+    "context_offset": 2990,
+    "context_hex": "67 06 27 04 02 11 19 26 00 70 00 10 46 1a 64 7a 7e 63 95 47 66 16 42 07 13 02 13 00 5d 01 05 00 10 e7 e8 5a 19 eb 4a 3c 6f 79 5d 47 66 16 d8 48 11 39 0a 00 70 00 10 0f 2e 15 16 20 0c 11 a0 3c 1a 15 02 33 00 70 00 80 00 50 02 92 00 3c 23 4d 4d 00 70",
+    "decoded_context": "ヌからえいちのよ<00:70><00:10>ぺはトレンテプぽニにぼきていて<00:5D>あお<00:10>[40:E7][40:E8]コの[40:EB]ゅでマルスぽニに[40:D8]っちだこ<00:70><00:10>そんなにみしち[40:A0]ではないご<00:70><00:80><00:50>いボ<00:3C>も[40:4D][40:4D]<00:70>",
+    "decoded_ratio": 0.885,
+    "build": "Final",
+    "resource": "Filesystem/MB1/MB100.MES",
+    "resource_type": "Message candidate",
+    "sha256": "49eabafdf5a2389b959da46011f3f03e8d2eed39f074a1aa8292643224aa8f8c",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB100.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 1028,
+    "offset_hex": "0x404",
+    "context_offset": 988,
+    "context_hex": "01 22 00 5c 01 01 00 50 02 71 01 15 16 48 c9 ca 00 70 00 10 7a 5c 54 50 a8 15 19 06 4d 4d 00 70 00 80 00 50 02 57 01 77 6c 9d 7e c9 ca 4d 4d 00 70 00 10 dc 0c 52 28 18 4d 4d 00 70 0a 2e 15 14 0a 2b 3c 00 10 9c 04 29 14 1a 1d 34 15 06 48 10 4d 4d 00",
+    "decoded_context": "あめ<00:5C>ああ<00:50>いムあなにっ[40:C9][40:CA]<00:70><00:10>レシエ[40:50]4なのか[40:4D][40:4D]<00:70><00:80><00:50>いキあラフィン[40:C9][40:CA][40:4D][40:4D]<00:70><00:10>[40:DC]しイりね[40:4D][40:4D]<00:70>こんなところで<00:10>[40:9C]えるとはへざなかった[40:4D][40:4D]",
+    "decoded_ratio": 0.75,
+    "build": "Final",
+    "resource": "Filesystem/MB1/MB140.MES",
+    "resource_type": "Message candidate",
+    "sha256": "00f297971331395c47379f44eb15dbd7902625cf75d23f939e90c8bd209e6de0",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB140.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 1138,
+    "offset_hex": "0x472",
+    "context_offset": 1098,
+    "context_hex": "26 03 14 1a 15 4d 4d 00 70 00 80 00 50 02 57 01 33 22 2e 15 0b 02 cb 00 5d 01 05 58 2d aa 02 3c 02 29 19 00 70 00 10 77 6c 9d 7e cb 00 5d 01 05 5f 15 15 02 3c 4d 4d 00 70 00 10 02 4f 06 1f 10 4d 4d 00 70 9c 02 1f 0c 4b 03 4d 4d 00 70 00 80 00 00 38",
+    "decoded_context": "ようとはな[40:4D][40:4D]<00:70><00:80><00:50>いキあごめんなさい/<00:5D>あおクを6いでいるの<00:70><00:10>ラフィン/<00:5D>あおソなないで[40:4D][40:4D]<00:70><00:10>い[40:4F]かまた[40:4D][40:4D]<00:70>[40:9C]いましょう[40:4D][40:4D]<00:70><00:80> | ぞ",
+    "decoded_ratio": 0.825,
+    "build": "Final",
+    "resource": "Filesystem/MB1/MB140.MES",
+    "resource_type": "Message candidate",
+    "sha256": "00f297971331395c47379f44eb15dbd7902625cf75d23f939e90c8bd209e6de0",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB140.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Karel",
+    "japanese": "カレル",
+    "pattern_hex": "56 7a 79",
+    "character_count": 3,
+    "offset": 395,
+    "offset_hex": "0x18B",
+    "context_offset": 355,
+    "context_hex": "00 00 58 01 01 00 22 81 81 81 4d 4d 00 70 00 10 1d 66 ab c3 56 53 4c 56 22 8d 73 76 00 70 00 10 04 7f 30 78 69 5c 66 a4 56 7a 79 7f 76 52 7c 00 70 00 80 00 00 8c 00 00 00 03 00 00 00 00 58 01 01 00 22 00 57 01 4c 58 98 58 98 58 4d 4d 00 70 04 6a ac",
+    "decoded_context": " | クああ<00:22>グググ[40:4D][40:4D]<00:70><00:10>へニ7[40:C3]カウ[40:4C]カめドモヨ<00:70><00:10>えガぎリノシニ0カレルガヨイワ<00:70><00:80> | デ | <00:03> |  | クああ<00:22><00:57>あ[40:4C]クックック[40:4D][40:4D]<00:70>えハ8",
+    "decoded_ratio": 0.863,
+    "build": "Final",
+    "resource": "Filesystem/MB1/MB59.MES",
+    "resource_type": "Message candidate",
+    "sha256": "4d5d2fc9ca1f785fca56576b413341a87da0384add80088deb5928e9fa648bdb",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB59.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 103,
+    "offset_hex": "0x67",
+    "context_offset": 63,
+    "context_hex": "99 7b 7e 00 70 00 10 1f 0b 06 14 1a 11 48 10 2f 00 5d 01 05 00 10 24 1a 28 09 39 48 10 06 00 70 00 80 00 50 02 5c 01 77 6c 9d 7e 4d 4d 00 70 00 10 0a 2e 15 14 0a 2b 3c 00 10 9c 04 29 14 1a 11 2c 15 06 48 10 2c 00 70 00 80 00 50 02 71 01 56 65 7e 19",
+    "decoded_context": "[40:99]ロン<00:70><00:10>まさかとはちったが<00:5D>あお<00:10>やはりけだったか<00:70><00:80><00:50>いシあラフィン[40:4D][40:4D]<00:70><00:10>こんなところで<00:10>[40:9C]えるとはちわなかったわ<00:70><00:80><00:50>いムあカナンの",
+    "decoded_ratio": 0.93,
+    "build": "Final",
+    "resource": "Filesystem/MB1/MB66.MES",
+    "resource_type": "Message candidate",
+    "sha256": "622422548ff3cd7e00584eb00c867667b6cb59583df841c7a030bd392d7ef8ab",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB66.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 934,
+    "offset_hex": "0x3A6",
+    "context_offset": 894,
+    "context_hex": "00 5d 01 05 5a 27 1a 5b cf 02 19 5d 85 44 26 00 70 00 10 5e 10 41 23 46 2c 28 1f 0c 52 03 00 70 00 80 00 50 02 8b 01 77 6c 9d 7e 2f c9 ca 4d 4d 00 70 00 10 1a 48 cb 00 5d 01 05 5f 61 62 14 01 2a 64 4d 4d 00 70 00 80 00 57 01 ff 00 00 58 00 00 00 03",
+    "decoded_context": "<00:5D>あおコらはサ法いのスジぴよ<00:70><00:10>セたべもぺわりましイう<00:70><00:80><00:50>いヅあラフィンが[40:C9][40:CA][40:4D][40:4D]<00:70><00:10>はっ/<00:5D>あおソチツとあれト[40:4D][40:4D]<00:70><00:80><00:57>あ  | ク | <00:03>",
+    "decoded_ratio": 0.887,
+    "build": "Final",
+    "resource": "Filesystem/MB1/MB66.MES",
+    "resource_type": "Message candidate",
+    "sha256": "622422548ff3cd7e00584eb00c867667b6cb59583df841c7a030bd392d7ef8ab",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MB1/MB66.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 123,
+    "offset_hex": "0x7B",
+    "context_offset": 83,
+    "context_hex": "71 01 00 5a 02 01 1e 00 54 00 5b c8 5c 99 1f a8 cb 00 5d 01 05 05 9b 11 0c 13 02 01 0c 10 00 70 00 80 00 50 02 f8 01 77 6c 9d 7e c9 c9 00 70 00 10 3d 03 0c 13 eb 04 16 36 13 08 2a 15 06 48 10 19 00 70 00 10 77 6c 9d 7e 2f eb 04 16 36 13 08 2a 29 14",
+    "decoded_context": "ムあ<00:5A>いあほ<00:54><00:5B>ーシ[40:99]ま4/<00:5D>あおお[40:9B]ちしていあした<00:70><00:80><00:50>い風あラフィン[40:C9][40:C9]<00:70><00:10>どうして[40:EB]えにずてくれなかったの<00:70><00:10>ラフィンが[40:EB]えにずてくれると",
+    "decoded_ratio": 0.902,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG01.MES",
+    "resource_type": "Message candidate",
+    "sha256": "69f2f4a9c13850a4308b418a191b025a8be352bbc5a4ea92cc1d7d9d0b0094fb",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG01.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 153,
+    "offset_hex": "0x99",
+    "context_offset": 113,
+    "context_hex": "00 70 00 80 00 50 02 f8 01 77 6c 9d 7e c9 c9 00 70 00 10 3d 03 0c 13 eb 04 16 36 13 08 2a 15 06 48 10 19 00 70 00 10 77 6c 9d 7e 2f eb 04 16 36 13 08 2a 29 14 7a 35 13 00 10 a3 80 0c 10 19 16 cb 00 5d 01 05 07 48 13 05 08 15 2e 13 09 02 c9 00 70 00",
+    "decoded_context": "<00:70><00:80><00:50>い風あラフィン[40:C9][40:C9]<00:70><00:10>どうして[40:EB]えにずてくれなかったの<00:70><00:10>ラフィンが[40:EB]えにずてくれるとレじて<00:10>[40:A3]ギしたのに/<00:5D>あおきっておくなんてけい[40:C9]<00:70>",
+    "decoded_ratio": 0.903,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG01.MES",
+    "resource_type": "Message candidate",
+    "sha256": "69f2f4a9c13850a4308b418a191b025a8be352bbc5a4ea92cc1d7d9d0b0094fb",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG01.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 271,
+    "offset_hex": "0x10F",
+    "context_offset": 231,
+    "context_hex": "70 00 10 0d 15 0f 14 25 04 12 17 16 b0 18 31 28 00 5d 01 05 00 10 80 9e 2f e3 2a 01 0c 10 00 70 00 80 00 50 02 f8 01 77 6c 9d 7e 1a 1b 19 0f 14 15 2e 13 00 10 3d 03 3c 23 02 02 19 1c 00 70 00 10 7a 35 13 02 10 19 16 09 02 4d 4d 00 70 00 80 00 50 02",
+    "decoded_context": "ミ<00:10>すなそとゆえつぬに[40:B0]ねぐり<00:5D>あお<00:10>ギ[40:9E]が[40:E3]れあした<00:70><00:80><00:50>い風あラフィンはひのそとなんて<00:10>どうでもいいのふ<00:70><00:10>レじていたのにけい[40:4D][40:4D]<00:70><00:80><00:50>い",
+    "decoded_ratio": 0.915,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG01.MES",
+    "resource_type": "Message candidate",
+    "sha256": "69f2f4a9c13850a4308b418a191b025a8be352bbc5a4ea92cc1d7d9d0b0094fb",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG01.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 356,
+    "offset_hex": "0x164",
+    "context_offset": 316,
+    "context_hex": "aa 0c d5 0a 28 01 0e 2e 4d 4d 00 70 00 80 00 51 02 f8 01 00 50 02 4b 01 1d 1d 48 00 70 00 10 03 1e 26 cb 00 5d 01 05 77 6c 9d 7e 00 70 00 10 11 4b 48 14 06 27 06 48 13 20 10 39 21 00 70 00 80 00 50 02 71 01 4d 4d 00 70 00 80 00 50 02 4b 01 0a cb 00",
+    "decoded_context": "6し[40:D5]こりあせん[40:4D][40:4D]<00:70><00:80><00:51>い風あ<00:50>いょあへへっ<00:70><00:10>うほよ/<00:5D>あおラフィン<00:70><00:10>ちょっとからかってみただむ<00:70><00:80><00:50>いムあ[40:4D][40:4D]<00:70><00:80><00:50>いょあこ/",
+    "decoded_ratio": 0.904,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG01.MES",
+    "resource_type": "Message candidate",
+    "sha256": "69f2f4a9c13850a4308b418a191b025a8be352bbc5a4ea92cc1d7d9d0b0094fb",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG01.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 415,
+    "offset_hex": "0x19F",
+    "context_offset": 375,
+    "context_hex": "21 00 70 00 80 00 50 02 71 01 4d 4d 00 70 00 80 00 50 02 4b 01 0a cb 00 5d 01 05 67 48 10 19 ca 00 70 00 10 39 48 13 77 6c 9d 7e 1a 02 22 23 74 65 15 2e 39 23 19 00 70 00 10 c4 13 29 24 de 2f 2b 10 06 48 10 19 00 70 00 80 3c 23 cb 00 5d 01 05 67 48",
+    "decoded_context": "む<00:70><00:80><00:50>いムあ[40:4D][40:4D]<00:70><00:80><00:50>いょあこ/<00:5D>あおヌったの[40:CA]<00:70><00:10>だってラフィンはいめもヤナなんだもの<00:70><00:10>[40:C4]てるや[40:DE]がろたかったの<00:70><00:80>でも/<00:5D>あおヌっ",
+    "decoded_ratio": 0.909,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG01.MES",
+    "resource_type": "Message candidate",
+    "sha256": "69f2f4a9c13850a4308b418a191b025a8be352bbc5a4ea92cc1d7d9d0b0094fb",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG01.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 582,
+    "offset_hex": "0x246",
+    "context_offset": 542,
+    "context_hex": "00 70 00 10 0f 19 e8 1a 4d 4d 00 70 00 80 00 50 02 71 01 a1 9f 79 85 9f 19 34 d1 6f c8 7b 7e 19 de 00 5d 01 05 00 10 77 6c 9d 7e 3c 2c 00 70 00 80 05 37 38 3a 03 c6 16 00 5d 01 05 00 10 01 3f 1a 40 16 05 90 28 08 39 30 02 00 70 00 10 41 dd 23 05 9b",
+    "decoded_context": "<00:70><00:10>その[40:E8]は[40:4D][40:4D]<00:70><00:80><00:50>いムあヴェルジェのざ[40:D1]マーロンの[40:DE]<00:5D>あお<00:10>ラフィンでわ<00:70><00:80>おぜぞぢう[40:C6]に<00:5D>あお<00:10>あびはぶにおブりくだぎい<00:70><00:10>べ[40:DD]もお[40:9B]",
+    "decoded_ratio": 0.86,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG01.MES",
+    "resource_type": "Message candidate",
+    "sha256": "69f2f4a9c13850a4308b418a191b025a8be352bbc5a4ea92cc1d7d9d0b0094fb",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG01.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 1972,
+    "offset_hex": "0x7B4",
+    "context_offset": 1932,
+    "context_hex": "00 10 00 41 14 00 40 bd 14 ee 16 c7 79 6e 4f 80 d8 0c 00 5d 01 05 00 10 c5 81 48 13 02 29 19 1a cb 00 5d 01 05 5e bd 77 6c 9d 7e 00 41 15 16 00 40 19 00 10 52 3f 06 15 50 5d 39 21 15 19 3c 2c 00 70 00 80 1e 19 dd 00 5d 01 05 00 10 75 27 2f 00 41 17",
+    "decoded_context": "<00:10>[41:14][40:BD]と[40:EE]に[40:C7]ルホ[40:4F]ギ[40:D8]し<00:5D>あお<00:10>[40:C5]グっているのは/<00:5D>あおセ[40:BD]ラフィン[41:15][41:16]の<00:10>イびかな[40:50]スだむなのでわ<00:70><00:80>ほの[40:DD]<00:5D>あお<00:10>ユらが[41:17]",
+    "decoded_ratio": 0.764,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG01.MES",
+    "resource_type": "Message candidate",
+    "sha256": "69f2f4a9c13850a4308b418a191b025a8be352bbc5a4ea92cc1d7d9d0b0094fb",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG01.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 2383,
+    "offset_hex": "0x94F",
+    "context_offset": 2343,
+    "context_hex": "00 70 00 80 00 50 02 f2 01 1a 02 cb 00 5d 01 05 05 00 41 2e 00 40 0e 08 39 30 02 c9 00 70 00 80 00 50 02 99 00 3c 1a 77 6c 9d 7e cb 00 5d 01 05 05 c6 23 00 41 2f 00 40 08 2f 26 02 00 70 00 10 77 87 78 53 19 e8 10 11 39 21 3c 1a 00 10 4e 00 41 30 00",
+    "decoded_context": "<00:70><00:80><00:50>い[40:F2]あはい/<00:5D>あおお[41:2E]せくだぎい[40:C9]<00:70><00:80><00:50>い[40:99]<00:3C>はラフィン/<00:5D>あおお[40:C6]も[41:2F]くがよい<00:70><00:10>ラゼリウの[40:E8]たちだむでは<00:10>[40:4E][41:30]",
+    "decoded_ratio": 0.812,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG01.MES",
+    "resource_type": "Message candidate",
+    "sha256": "69f2f4a9c13850a4308b418a191b025a8be352bbc5a4ea92cc1d7d9d0b0094fb",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG01.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 196,
+    "offset_hex": "0xC4",
+    "context_offset": 156,
+    "context_hex": "26 22 16 08 02 b7 93 3c 0d 00 70 00 10 2b 02 1a d2 0c 02 23 19 14 15 28 1f 0c 4b 03 00 70 00 80 05 22 13 cb 00 5d 01 05 6f 79 5d 1d 66 19 07 1d d8 00 10 54 c8 87 7e 8e 98 6a 55 56 19 09 0a 0b 2f 00 10 11 27 2a 2a 3e 12 17 48 10 19 3c 0d 2f 4d 4d 00",
+    "decoded_context": "よめにくい[40:B7]パです<00:70><00:10>ろいは[40:D2]しいものとなりましょう<00:70><00:80>おめて/<00:5D>あおマルスへニのきへ[40:D8]<00:10>エーゼンバッハオカのけこさが<00:10>ちられればつぬったのですが[40:4D][40:4D]",
+    "decoded_ratio": 0.926,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG02.MES",
+    "resource_type": "Message candidate",
+    "sha256": "cc85781a4544f2b5204ebc638a8e50cb208977cdcc50ff2dfb09f5cb8073ab05",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG02.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 247,
+    "offset_hex": "0xF7",
+    "context_offset": 207,
+    "context_hex": "54 c8 87 7e 8e 98 6a 55 56 19 09 0a 0b 2f 00 10 11 27 2a 2a 3e 12 17 48 10 19 3c 0d 2f 4d 4d 00 70 00 80 00 50 02 f2 01 6f 79 5d 1d 66 4d 4d ca 00 70 00 80 00 50 02 99 00 78 9a 65 7e 66 1a 09 62 18 1b 28 1f 05 1c 17 00 70 00 10 81 77 71 12 28 1e 27",
+    "decoded_context": "エーゼンバッハオカのけこさが<00:10>ちられればつぬったのですが[40:4D][40:4D]<00:70><00:80><00:50>い[40:F2]あマルスへニ[40:4D][40:4D][40:CA]<00:70><00:80><00:50>い[40:99]<00:78>ュナンニはけツねひりまおふぬ<00:70><00:10>グラムつりほら",
+    "decoded_ratio": 0.889,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG02.MES",
+    "resource_type": "Message candidate",
+    "sha256": "cc85781a4544f2b5204ebc638a8e50cb208977cdcc50ff2dfb09f5cb8073ab05",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG02.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 511,
+    "offset_hex": "0x1FF",
+    "context_offset": 471,
+    "context_hex": "5d 01 05 0f 2a 1a 44 45 46 4a 4b 07 18 00 70 00 80 6f c8 7b 7e e2 1a 4c 4e 19 4f 58 39 0c 00 5d 01 05 00 10 d7 de 19 50 6c 9d 7e 23 69 07 8f 39 00 70 00 10 88 68 51 52 3c a9 d4 18 53 48 10 2f 00 10 43 d4 39 48 13 ee 48 10 10 22 0c 1a 4b 07 00 70 00",
+    "decoded_context": "スあおそれはぴぷぺゅょきね<00:70><00:80>マーロン力は[40:4C][40:4E]の[40:4F]クだし<00:5D>あお<00:10>[40:D7][40:DE]の[40:50]フィンもノきビだ<00:70><00:10>ゾネアイで5杖ねウったが<00:10>ぱ杖だって[40:EE]ったためしはょき<00:70>",
+    "decoded_ratio": 0.894,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG07.MES",
+    "resource_type": "Message candidate",
+    "sha256": "b4747afb02321cab2b36dc1549527af7a39b08987ecb65041a0e76e927ad2470",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG07.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 884,
+    "offset_hex": "0x374",
+    "context_offset": 844,
+    "context_hex": "3f 27 19 63 67 2d 57 02 8e 28 1f 11 10 00 70 00 80 00 51 02 f2 01 00 50 02 84 00 0b 26 16 3c 1c 15 00 70 00 10 68 17 77 6c 9d 7e 66 19 49 ea 1a 1c 3e 27 11 02 00 70 00 10 1f 29 3c 6a 0c 9f 19 0e 2d 00 10 07 01 02 29 13 3c 18 28 1f 11 10 38 00 70 00",
+    "decoded_context": "びらのテヌをキいバりまちた<00:70><00:80><00:51>い[40:F2]あ<00:50>いザ<00:0B>よにでふな<00:70><00:10>ネぬラフィンニのゃ[40:EA]はふばらちい<00:70><00:10>まるでハしェのせを<00:10>きあいるてでねりまちたぞ<00:70>",
+    "decoded_ratio": 0.967,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG10.MES",
+    "resource_type": "Message candidate",
+    "sha256": "31f54e3f459dbf1a51817437e6257bb121c1d0a8d19e85388781f0f26c5d7910",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG10.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 977,
+    "offset_hex": "0x3D1",
+    "context_offset": 937,
+    "context_hex": "05 ae 1d 14 1a 00 5d 01 05 00 10 e2 e3 23 0a 69 02 25 14 3c 1c 15 00 70 00 80 00 50 02 99 00 02 24 4d 4d 00 70 00 10 77 6c 9d 7e 1a 0e 19 6b de 3c 1a 15 02 19 3c 1c 00 70 00 80 00 50 02 84 00 1a ca 00 70 00 10 14 cb 00 5d 01 05 aa 0b 2a 1f 1c 14 ca",
+    "decoded_context": "お[40:AE]へとは<00:5D>あお<00:10>力[40:E3]もこノいゆとでふな<00:70><00:80><00:50>い[40:99]<00:02>や[40:4D][40:4D]<00:70><00:10>ラフィンはせのヒ[40:DE]ではないのでふ<00:70><00:80><00:50>いザ<00:1A>[40:CA]<00:70><00:10>と/<00:5D>あお6されまふと[40:CA]",
+    "decoded_ratio": 0.849,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG10.MES",
+    "resource_type": "Message candidate",
+    "sha256": "31f54e3f459dbf1a51817437e6257bb121c1d0a8d19e85388781f0f26c5d7910",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG10.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 119,
+    "offset_hex": "0x77",
+    "context_offset": 79,
+    "context_hex": "35 36 2f 42 02 1f 0c 10 00 70 00 10 0a 2a 26 28 80 9e 02 10 0c 1f 0d 00 70 00 80 00 50 02 99 00 1f 13 cb 00 5d 01 05 77 6c 9d 7e 00 70 00 10 5f 77 19 d6 06 27 1c e0 2f 90 48 10 00 70 00 10 5b c8 5c 99 01 a8 1a 37 a0 00 10 0a 11 27 16 c3 06 48 13 05",
+    "decoded_context": "じずがぼいました<00:70><00:10>これよりギ[40:9E]いたします<00:70><00:80><00:50>い[40:99]<00:1F>て/<00:5D>あおラフィン<00:70><00:10>ソラの[40:D6]からふ器がブった<00:70><00:10>サーシ[40:99]あ4はぜ[40:A0]<00:10>こちらに[40:C3]かってお",
+    "decoded_ratio": 0.898,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG18.MES",
+    "resource_type": "Message candidate",
+    "sha256": "cf87fa3fd96ac565fc3b05c27bb66793cf93bef43b70610393fcb0acf850d787",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG18.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 946,
+    "offset_hex": "0x3B2",
+    "context_offset": 906,
+    "context_hex": "cb 00 5d 01 05 0f 19 d9 09 10 11 2f 82 6d 3c 18 48 13 53 00 10 01 a8 84 80 19 85 1a 60 3a 7a 3e 15 27 69 00 70 00 80 77 6c 9d 7e cb 00 5d 01 05 05 c6 1a 86 ea 16 80 13 00 10 88 27 2d eb 23 90 2a 26 00 70 00 10 61 e8 19 85 8a 1a 8b 8c 8e 8f 4d 4d 00",
+    "decoded_context": "/<00:5D>あおその攻けたちがゲヘでねってウ<00:10>あ4ザギのジはタぢレばならノ<00:70><00:80>ラフィン/<00:5D>あおお[40:C6]はズ[40:EA]にギて<00:10>ゾらを[40:EB]もブれよ<00:70><00:10>チ[40:E8]のジヂはヅデバビ[40:4D][40:4D]",
+    "decoded_ratio": 0.909,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG18.MES",
+    "resource_type": "Message candidate",
+    "sha256": "cf87fa3fd96ac565fc3b05c27bb66793cf93bef43b70610393fcb0acf850d787",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG18.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 1514,
+    "offset_hex": "0x5EA",
+    "context_offset": 1474,
+    "context_hex": "80 00 51 02 0a 00 00 56 01 1a 00 56 01 ff 00 50 02 71 01 9b 13 ef 00 70 f2 56 a3 a6 79 ef 00 70 00 80 00 50 02 99 00 77 6c 9d 7e 00 5d 01 05 00 10 05 c6 1a 56 a3 a6 79 2d f4 24 06 0c 0d f8 29 00 70 00 10 f9 39 14 1a 02 23 cb 00 5d 01 05 fb 1a fc 2f",
+    "decoded_context": "ギ<00:51>いこ | カあは<00:56>あ <00:50>いムあ[40:9B]て[40:EF]<00:70>[40:F2]カ[40:A3]2ル[40:EF]<00:70><00:80><00:50>い[40:99]<00:77>フィン<00:5D>あお<00:10>お[40:C6]はカ[40:A3]2ルを[40:F4]やかしす風る<00:70><00:10>光だとはいも/<00:5D>あお雷は[40:FC]が",
+    "decoded_ratio": 0.818,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG18.MES",
+    "resource_type": "Message candidate",
+    "sha256": "cf87fa3fd96ac565fc3b05c27bb66793cf93bef43b70610393fcb0acf850d787",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG18.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 108,
+    "offset_hex": "0x6C",
+    "context_offset": 68,
+    "context_hex": "99 7b 7e 05 8d 13 00 70 00 10 cd 02 2f 63 48 01 00 10 26 2b 0c 4a 03 33 34 02 1f 0c 10 15 00 70 00 80 0a 2a 06 27 1a 77 6c 9d 7e 66 2f 00 10 05 8d 13 2d 41 48 01 08 2a 1f 0c 4b 03 00 70 00 10 09 23 04 19 59 2f fe 28 10 14 02 03 23 19 3c 0d 00 70 00",
+    "decoded_context": "[40:99]ロンおドて<00:70><00:10>[40:CD]いがテっあ<00:10>よろしゅうございましたな<00:70><00:80>これからはラフィンニが<00:10>おドてをべっあくれましょう<00:70><00:10>けもえのケが[40:FE]りたというものです<00:70>",
+    "decoded_ratio": 0.953,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG32.MES",
+    "resource_type": "Message candidate",
+    "sha256": "be88ea0582b8e5fea05470d9c86aaeb57ceda9e6f2599a22ce921e5cab611ddd",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG32.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 533,
+    "offset_hex": "0x215",
+    "context_offset": 493,
+    "context_hex": "06 0f 05 2a 15 06 48 10 4d 4d 00 70 00 80 00 50 02 17 00 ae 0b 26 3e 15 05 30 32 14 ca 4d 4d 00 70 00 80 00 50 02 85 01 6f 79 5d 1d 66 16 9e 28 00 5d 01 0a 00 10 5c 79 6c 9d c8 87 16 52 43 26 3e 15 05 30 00 70 00 10 45 a8 16 44 0c 2d b4 2c 15 0f 2a",
+    "decoded_context": "かそおれなかった[40:4D][40:4D]<00:70><00:80><00:50>いぬ<00:AE>さよばなおぎげと[40:CA][40:4D][40:4D]<00:70><00:80><00:50>いジあマルスへニに[40:9E]り<00:5D>あこ<00:10>シルフィーゼにイぱよばなおぎ<00:70><00:10>ぷ4にぴしを[40:B4]わなそれ",
+    "decoded_ratio": 0.885,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG37.MES",
+    "resource_type": "Message candidate",
+    "sha256": "b9a89124dff05d9750edc7c2943f807a2978a44973785a389200cf8549dafb13",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG37.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 884,
+    "offset_hex": "0x374",
+    "context_offset": 844,
+    "context_hex": "2b 5f 0b 2a 10 19 3c 1a 00 10 15 06 48 10 19 3c 0d 06 c9 00 70 00 80 00 51 02 92 00 00 5c 01 01 00 50 02 17 00 a0 f0 1a 6f 79 5d 16 9e 48 01 06 05 00 5d 01 0a 00 10 38 48 21 28 14 4e 02 1f 0c 4f 07 4d 4d 00 70 00 10 09 10 4b 50 28 23 0a 08 13 19 e8",
+    "decoded_context": "ろソされたのでは<00:10>なかったのですか[40:C9]<00:70><00:80><00:51>いボ | シああ<00:50>いぬ<00:A0>[40:F0]はマルスに[40:9E]っあかお<00:5D>あこ<00:10>ぞっむりと[40:4E]いまし[40:4F]き[40:4D][40:4D]<00:70><00:10>けたょ[40:50]りもこくての[40:E8]",
+    "decoded_ratio": 0.852,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG37.MES",
+    "resource_type": "Message candidate",
+    "sha256": "b9a89124dff05d9750edc7c2943f807a2978a44973785a389200cf8549dafb13",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG37.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 1734,
+    "offset_hex": "0x6C6",
+    "context_offset": 1694,
+    "context_hex": "0a b0 13 16 4d 4d 00 70 34 2e 15 32 14 2f 4d 4d 00 70 00 10 3c 23 4d 4d 00 70 34 2a 15 05 3d 07 0c 01 00 5d 01 0a 00 10 6f 79 5d 1d 66 16 c7 cd 2d 21 2a 15 06 48 10 19 ca 00 70 00 80 00 50 02 4f 01 45 16 1a 58 18 2f 33 48 10 19 3c 0c 4f 07 00 70 00",
+    "decoded_context": "こ[40:B0]てに[40:4D][40:4D]<00:70>ざんなげとが[40:4D][40:4D]<00:70><00:10>でも[40:4D][40:4D]<00:70>ざれなおどきしあ<00:5D>あこ<00:10>マルスへニに[40:C7][40:CD]をむれなかったの[40:CA]<00:70><00:80><00:50>い[40:4F]あぷにはクねがごったのでし[40:4F]き<00:70>",
+    "decoded_ratio": 0.806,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG37.MES",
+    "resource_type": "Message candidate",
+    "sha256": "b9a89124dff05d9750edc7c2943f807a2978a44973785a389200cf8549dafb13",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG37.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 2385,
+    "offset_hex": "0x951",
+    "context_offset": 2345,
+    "context_hex": "23 00 10 0a ff 00 41 01 00 40 16 15 28 10 06 48 10 00 70 00 80 00 50 02 17 00 57 78 5c 99 00 5d 01 0a 00 10 33 15 10 23 6f 79 5d 16 00 41 02 00 40 01 c9 00 70 00 10 09 10 4b 14 61 a3 16 eb 05 0c 1f 0c 4f 07 c9 00 70 00 80 00 50 02 4f 01 07 07 2e cb",
+    "decoded_context": "も<00:10>こ [41:01]になりたかった<00:70><00:80><00:50>いぬ<00:57>リシ[40:99]<00:5D>あこ<00:10>ごなたもマルスに[41:02]あ[40:C9]<00:70><00:10>けたょとチ[40:A3]に[40:EB]おしまし[40:4F]き[40:C9]<00:70><00:80><00:50>い[40:4F]あききん/",
+    "decoded_ratio": 0.824,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG37.MES",
+    "resource_type": "Message candidate",
+    "sha256": "b9a89124dff05d9750edc7c2943f807a2978a44973785a389200cf8549dafb13",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG37.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3,
+    "offset": 90,
+    "offset_hex": "0x5A",
+    "context_offset": 50,
+    "context_hex": "01 01 00 22 00 57 01 0c 00 5a 02 00 1e 00 54 00 00 53 01 21 00 50 02 7e 00 00 5a 02 01 1e 00 54 00 26 0c cb 00 5d 01 05 6f 79 5d d6 19 51 85 64 6d 00 10 06 07 dd 32 29 37 c9 00 70 00 80 00 00 00 00 50 03 00 00 64 00 00 00 00 58 01 01 00 22 00 57 01",
+    "decoded_context": "ああ<00:22><00:57>あし<00:5A>い<00:1E><00:54> | ウあむ<00:50>いン | コいあほ<00:54><00:26>し/<00:5D>あおマルス[40:D6]のアジトヘ<00:10>かき[40:DD]げるぜ[40:C9]<00:70><00:80> |  | [40:50]う | ト |  | クああ<00:22><00:57>あ",
+    "decoded_ratio": 0.902,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG50.MES",
+    "resource_type": "Message candidate",
+    "sha256": "8dc4c3b21ef78c711a94ee44fe8c6201be35f0b24ea6cfd538b7ae270f6e9c81",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG50.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3,
+    "offset": 522,
+    "offset_hex": "0x20A",
+    "context_offset": 482,
+    "context_hex": "02 71 01 18 47 2b 30 1b cb 00 5d 01 05 77 52 68 79 00 70 00 10 45 27 1a b1 a6 3c 1a 1b 02 00 70 00 80 00 50 02 f4 00 77 6c 9d 7e c9 ca 4d 4d 00 70 00 10 9e 48 03 31 05 19 06 ca 00 70 00 10 29 48 cb 00 5d 01 05 a9 2d 32 48 03 2e 39 06 4d 4d 00 70 00",
+    "decoded_context": "いムあねぽろぎひ/<00:5D>あおライネル<00:70><00:10>ぷらは[40:B1]2ではひい<00:70><00:80><00:50>い[40:F4]<00:77>フィン[40:C9][40:CA][40:4D][40:4D]<00:70><00:10>[40:9E]っうぐおのか[40:CA]<00:70><00:10>るっ/<00:5D>あお5をげっうんだか[40:4D][40:4D]<00:70>",
+    "decoded_ratio": 0.821,
+    "build": "Final",
+    "resource": "Filesystem/MG1/GEVMSG53.MES",
+    "resource_type": "Message candidate",
+    "sha256": "01b67cc72b96baf20ae0ef100da4b44c8ce9382f6587f69b1b9506bec14860fb",
+    "builds": [
+      "Final"
+    ],
+    "resources": [
+      "Filesystem/MG1/GEVMSG53.MES"
+    ],
+    "identical_content_builds": [
+      "Final"
+    ],
+    "priority_score": 40,
+    "prototype_only_binary": false
+  }
+]

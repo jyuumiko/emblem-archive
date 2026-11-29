@@ -1,0 +1,16 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB216.MES | Prelude:Filesystem/MB1/MB216.MES
+HASH: b37762f89269655ca9e08936bc2b1864179926373ca9f1a0082c0169f4a8e831
+PAYLOAD SIZE: 300
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58:00][CTRL:22]。
+
+[00]
+
+[CTRL:58:00][CTRL:22][CTRL:50:C000]よくきたな、ここは関様場だ[CTRL:70][CTRL:10]ここのルールの誇明をするからよく聞きな[CTRL:70][CTRL:80]まず、[G01190]方から5人の代志者を出してもらう[CTRL:70][CTRL:10]その5人が一対一で戦い、勝ち被く方[G00258]だ[CTRL:70][CTRL:10]早い話が先に5人側したほうが勝ちって[G00249]法だ[CTRL:70][CTRL:10]ただし、10ターン以内に勝白がつかなかった場合は引き今けだ[CTRL:70]そういう[G00635]被けはとっとと引き下がってもらうぜ[CTRL:70][CTRL:80]あ、そうそう[CTRL:70][CTRL:10]ここではちんけな回[G01568][G00900]や[G00169]は使用できないからな、[CTRL:70]そこんとこよろしくな[CTRL:70][CTRL:80]それじゃあ始めるぜ、運備はいいな？[CTRL:70][CTRL:10]先[G01313]は前に出てもらおう[CTRL:70]
+
+
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

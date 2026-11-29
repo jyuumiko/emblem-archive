@@ -1,0 +1,12 @@
+Offset_0024_16x12 | Bitmap 256x387 | Glyphs: 512
+Offset_0024_16x14 | Bitmap 256x387 | Glyphs: 432
+Offset_0024_16x16 | Bitmap 256x387 | Glyphs: 384
+Offset_0026_16x12 | Bitmap 256x387 | Glyphs: 512
+Offset_0026_16x14 | Bitmap 256x387 | Glyphs: 432
+Offset_0026_16x16 | Bitmap 256x387 | Glyphs: 384
+Offset_0028_16x12 | Bitmap 256x387 | Glyphs: 512
+Offset_0028_16x14 | Bitmap 256x387 | Glyphs: 432
+Offset_0028_16x16 | Bitmap 256x387 | Glyphs: 384
+Offset_00A8_16x12 | Bitmap 256x386 | Glyphs: 512
+Offset_00A8_16x14 | Bitmap 256x386 | Glyphs: 432
+Offset_00A8_16x16 | Bitmap 256x386 | Glyphs: 384

@@ -1,0 +1,48 @@
+Running the decoder
+To decode all supported graphics:
+python image_decoder.py
+
+
+To exclusively reconstruct the original title and promotional screens:
+python image_decoder.py --screens-only
+
+
+To run the decoder from anywhere:
+python "D:\Emblem-Saga\Image_Decoder\image_decoder.py"
+
+
+To use a different input directory without moving your game files:
+python image_decoder.py --input "D:\GameFiles"
+
+
+If the reconstructed colours or pixels appear incorrectly arranged, you can test alternative storage arrangements without modifying the original resources.
+python image_decoder.py --screens-only --tile-layout packed --output output_packed
+
+
+python image_decoder.py --screens-only --palette-order column --output output_column
+
+
+python image_decoder.py --screens-only --tile-layout packed --palette-order column --output output_packed_column
+
+
+Exact colour-recovery formulas
+For an individual palette:
+palette_offset = 0x14 + palette_id * 0x20
+
+
+
+For an individual colour within that palette:
+colour_offset = (    0x14    + palette_id * 32    + colour_index * 2)
+
+
+
+For extracting the native RGB555 components:
+red = value & 0x1Fgreen = (value >> 5) & 0x1Fblue = (value >> 10) & 0x1Fstp = (value >> 15) & 1
+
+
+
+For converting the 5-bit channels to 8-bit colour:
+red = (red << 3) | (red >> 2)green = (green << 3) | (green >> 2)blue = (blue << 3) | (blue >> 2)
+
+
+The STP bit is preserved in the exported native palette values. Actual PlayStation semi-transparency blending depends on rendering state and is not simulated by this decoder.

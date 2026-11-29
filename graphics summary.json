@@ -1,0 +1,22 @@
+{
+  "resource_groups": 16507,
+  "included_resources": 3783,
+  "included_variants": 3783,
+  "decoding_errors": 123,
+  "statistics": {
+    "Dengeki_resources": 13996,
+    "Prelude_resources": 13996,
+    "Final_resources": 16209,
+    "excluded_identical_binary": 9869,
+    "Pixels_and_Palette_Changed": 3257,
+    "excluded_final_only": 2511,
+    "excluded_missing_final": 298,
+    "Pixels_Changed": 197,
+    "excluded_unchanged_variant": 46,
+    "Palette_Changed": 288,
+    "Undecoded_Changes": 41
+  },
+  "include_final_only": false,
+  "include_removed": false,
+  "include_binary_only": false
+}

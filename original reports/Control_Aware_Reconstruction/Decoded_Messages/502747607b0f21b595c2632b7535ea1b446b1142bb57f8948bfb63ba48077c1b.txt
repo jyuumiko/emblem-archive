@@ -1,0 +1,42 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB104.MES | Prelude:Filesystem/MB1/MB104.MES
+HASH: 502747607b0f21b595c2632b7535ea1b446b1142bb57f8948bfb63ba48077c1b
+PAYLOAD SIZE: 932
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58:00][CTRL:22]。
+
+[00]
+
+[CTRL:58:01][CTRL:25][CTRL:57:00][CTRL:56]残まグ・ググググ・・・[CTRL:70][CTRL:10]聖剣ノチカラトハ[CTRL:70][CTRL:10]コレホドノモノダッタカ[CTRL:70][CTRL:10]・・・・・・・・・・・・[CTRL:70][CTRL:80][CTRL:22]クックック・・・[CTRL:70][CTRL:80][CTRL:57:59]ダガ、タリヌ！タリヌゾ！！[CTRL:70][CTRL:10]ワレヲホロボスニハ！！[CTRL:70][CTRL:10]
+
+
+
+[CTRL:58:01][CTRL:25]コノテイドノチカラデ[CTRL:70][CTRL:10]ワレヲ、ホロボスコトガデキルナド[CTRL:70][CTRL:10]ホントウニ、オモッテイルノカ？[CTRL:70][CTRL:80][CTRL:22]コノ！[CTRL:10]オロカモノドモメ！！！[CTRL:70]
+
+[00]
+
+[CTRL:58:01][CTRL:23][CTRL:5C]残残[CTRL:50:B001]なんてこった・・・[CTRL:70][CTRL:10]攻は不死分なのか？[CTRL:70][CTRL:80][CTRL:51]い手残[CTRL:5C]残残[CTRL:50:D000]これほどの収撃を[G00663]えても[CTRL:70][CTRL:10]だめだというの？[CTRL:70][CTRL:80][CTRL:51]い[40:D0]
+シ残残[CTRL:50:D300]僕[G01098]に残された力はあとわずか・・・・[CTRL:70][CTRL:10]何か、何か手はないのか！[CTRL:70][CTRL:80][CTRL:51]い[40:D3]
+シ残残[CTRL:50:F201][G01467]気になるな！！[CTRL:70][CTRL:10]それこそ、攻の思うつぼだぞ！！[CTRL:70][CTRL:80][CTRL:51]い[40:F2]残[CTRL:5C]残残[CTRL:50:B001][G01317][G00478]は神になんぞ[CTRL:70][CTRL:10][G00805]ったことのない俺だが・・・・[CTRL:70][CTRL:10]タだけは[G00805]りたい気今だぜ・・・[CTRL:70][CTRL:80][CTRL:51]い手残[CTRL:5C]残残[CTRL:50:D000]そうね・・・タ一夏・・・[CTRL:70][CTRL:10][G00805]りましょう、かつてのユトナの[G00863][G01330]を・・・[CTRL:70][CTRL:80][CTRL:51]い[40:D0]
+シ残残[CTRL:50:D300]・・・・・[CTRL:70][CTRL:10]・・・・・[CTRL:70][CTRL:10]ん？・・・・剣が[G01235]り[G00435]いて・・・[CTRL:70][CTRL:80][CTRL:51]い[40:D3]
+シ残残[CTRL:50:F201]これは・・・[CTRL:70][CTRL:10]聖剣がお[G01036]いに兵[G01024]しているのか？[CTRL:70]
+[00]
+
+[CTRL:58:01][CTRL:25]ククククク・・・・[CTRL:70][CTRL:10]神ニ[G00864]ラウオロカサヲ、サトリオッタカ[CTRL:70][CTRL:10]ツイニアキラメタトミエル[CTRL:70][CTRL:80]ヨカロウ・・・・[CTRL:70][CTRL:10]セメテ苦シマセズニ殺シテヤロウ！！！[CTRL:70]
+[00]
+
+[CTRL:58:01][CTRL:25][CTRL:57:44]
+
+
+[CTRL:58:01][CTRL:23][CTRL:5C]残残[CTRL:50:B001]こ・これは・・・[CTRL:70][CTRL:80][CTRL:51]い手残[CTRL:5C]残残[CTRL:50:D000]力が・・・力が・・・あふれてくるわ！[CTRL:70][CTRL:80][CTRL:51]い[40:D0]
+シ残残[CTRL:50:D300]これなら・・ガーゼルを側せる！！[CTRL:70][CTRL:80][CTRL:51]い[40:D3]
+シ残残[CTRL:50:F201]タこそ、良かった戦いに終止[G00704]を！！[CTRL:70][CTRL:80]
+
+
+
+[CTRL:58:01][CTRL:25]
+
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

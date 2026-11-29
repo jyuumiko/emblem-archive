@@ -1,0 +1,191 @@
+[
+  {
+    "target": "Lewyn",
+    "japanese": "れゔぃん",
+    "missing": [
+      "ぃ",
+      "ゔ"
+    ]
+  },
+  {
+    "target": "Lewyn",
+    "japanese": "フォルセティ",
+    "missing": [
+      "ォ"
+    ]
+  },
+  {
+    "target": "Lewyn",
+    "japanese": "吟遊詩人",
+    "missing": [
+      "人",
+      "吟",
+      "詩",
+      "遊"
+    ]
+  },
+  {
+    "target": "Xane",
+    "japanese": "変身",
+    "missing": [
+      "変",
+      "身"
+    ]
+  },
+  {
+    "target": "Naga",
+    "japanese": "母竜",
+    "missing": [
+      "母"
+    ]
+  },
+  {
+    "target": "Naga",
+    "japanese": "母なる竜",
+    "missing": [
+      "母"
+    ]
+  },
+  {
+    "target": "Naga",
+    "japanese": "竜族",
+    "missing": [
+      "族"
+    ]
+  },
+  {
+    "target": "Marth",
+    "japanese": "マルスの港",
+    "missing": [
+      "港"
+    ]
+  },
+  {
+    "target": "Marth",
+    "japanese": "マルス神殿",
+    "missing": [
+      "殿"
+    ]
+  },
+  {
+    "target": "Marth",
+    "japanese": "マルスの神殿",
+    "missing": [
+      "殿"
+    ]
+  },
+  {
+    "target": "Marth",
+    "japanese": "マルス王",
+    "missing": [
+      "王"
+    ]
+  },
+  {
+    "target": "Marth",
+    "japanese": "マルスの像",
+    "missing": [
+      "像"
+    ]
+  },
+  {
+    "target": "Marth",
+    "japanese": "英雄王",
+    "missing": [
+      "王",
+      "英",
+      "雄"
+    ]
+  },
+  {
+    "target": "Starlight",
+    "japanese": "スターライトの書",
+    "missing": [
+      "書"
+    ]
+  },
+  {
+    "target": "Emblem",
+    "japanese": "紋章",
+    "missing": [
+      "章",
+      "紋"
+    ]
+  },
+  {
+    "target": "Emblem",
+    "japanese": "ファイアーエムブレム",
+    "missing": [
+      "ァ"
+    ]
+  },
+  {
+    "target": "Emblem",
+    "japanese": "友情",
+    "missing": [
+      "友",
+      "情"
+    ]
+  },
+  {
+    "target": "Emblem",
+    "japanese": "恋愛",
+    "missing": [
+      "恋",
+      "愛"
+    ]
+  },
+  {
+    "target": "Historical_Lore",
+    "japanese": "フォーセリア",
+    "missing": [
+      "ォ"
+    ]
+  },
+  {
+    "target": "Historical_Lore",
+    "japanese": "フォルセリア",
+    "missing": [
+      "ォ"
+    ]
+  },
+  {
+    "target": "Historical_Lore",
+    "japanese": "フォルセリア大陸",
+    "missing": [
+      "ォ",
+      "陸"
+    ]
+  },
+  {
+    "target": "Historical_Lore",
+    "japanese": "暗黒の巫女",
+    "missing": [
+      "女",
+      "巫",
+      "暗",
+      "黒"
+    ]
+  },
+  {
+    "target": "Historical_Lore",
+    "japanese": "ファルシオン",
+    "missing": [
+      "ァ"
+    ]
+  },
+  {
+    "target": "Historical_Lore",
+    "japanese": "バヌトゥ",
+    "missing": [
+      "ゥ"
+    ]
+  },
+  {
+    "target": "Historical_Lore",
+    "japanese": "ネイファ",
+    "missing": [
+      "ァ"
+    ]
+  }
+]

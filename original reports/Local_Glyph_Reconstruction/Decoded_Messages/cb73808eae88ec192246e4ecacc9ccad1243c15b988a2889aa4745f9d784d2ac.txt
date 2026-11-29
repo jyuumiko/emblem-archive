@@ -1,0 +1,50 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB55.MES | Prelude:Filesystem/MB1/MB55.MES
+HASH: cb73808eae88ec192246e4ecacc9ccad1243c15b988a2889aa4745f9d784d2ac
+PAYLOAD SIZE: 2232
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]族
+め。
+
+[00]
+
+[CTRL:58]族族[CTRL:22][CTRL:57]族心[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウ族ち[CTRL:5C]族族[CTRL:50]い員
+オう員[CTRL:01][CTRL:50]い伝
+聞い族ほ[CTRL:54][CTRL:1E]っほっほ……[CTRL:70][CTRL:10]シェラ、[CTRL:5D]族側まだ生きていたのかい[CTRL:70][CTRL:10]なかなかしぶといねえ[CTRL:70][CTRL:80][CTRL:50]い員[CTRL:4D]…[CTRL:70][CTRL:80]
+
+
+
+[CTRL:58]族族[CTRL:22][CTRL:57]族心[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウ族ち[CTRL:50]い伝
+ーいよ
+聞い族ほ[CTRL:54][CTRL:56]ルラ族[CTRL:5D]族側[CTRL:10]戦が[G00027]入してまいりました[CTRL:70][CTRL:10]いかがいたしましょうか[CTRL:70][CTRL:80][CTRL:50]い伝[CTRL:11]……[CTRL:70][CTRL:10]ボウヤたちは[CTRL:10]まだうろついているのかい[CTRL:70][CTRL:80]仕方がないねえ[CTRL:70][CTRL:10][G00103][G00258]の邪魔をされては[G00554]側だ[CTRL:70][CTRL:10]あたしが始[G01354]をしてやろう[CTRL:70][CTRL:80]
+[00]
+
+[CTRL:58]族族[CTRL:22][CTRL:5A]い[CTRL:1E][CTRL:54]
+ウ族ち[CTRL:5C]族族[CTRL:50]い行族[CTRL:50]いザ
+聞い族ほ[CTRL:54][CTRL:78]ュナン族、[CTRL:5D]族側[G01235]が見えてきました[CTRL:70][CTRL:10]どうやらここが終[G01565]点のようです[CTRL:70][CTRL:80][CTRL:50]い行族地下道に入ってから[CTRL:10]もう[G00944]日も[G00934]き[G01293]めだからな[CTRL:70][CTRL:10]部下たちは告無事なのか？[CTRL:70][CTRL:80][CTRL:50]いザ[CTRL:17]下[G00907]空を調べるために[CTRL:10]今[G00397]いたしましたが[CTRL:5D]族側[CTRL:10]そのうち合[G00839]できるでしょう[CTRL:70][CTRL:80][CTRL:50]い行族オイゲン、[CTRL:5D]族側エンテが心配だ[CTRL:70][CTRL:10]僕たちだけでも先を員ごう[CTRL:70][CTRL:80][CTRL:50]いザ[CTRL:1A]っ、[CTRL:5D]族側[G00625]知いたしました！[CTRL:70][CTRL:80][CTRL:57]族以
+
+[00]
+
+[CTRL:58]族族[CTRL:22][CTRL:57]族メ[CTRL:5C]族族[CTRL:50]いぞ族シェラお術さま！[CTRL:70][CTRL:80][CTRL:50]い員
+オう員[CTRL:01]メリエル……[CTRL:70][CTRL:10]来てくれたのね……[CTRL:70][CTRL:80][CTRL:50]いぞ族お術さま！[CTRL:70]……ああ……[CTRL:70][CTRL:10]私を切けるために……[CTRL:70][CTRL:10]お術さまはこんな[G00045]い目に……[CTRL:70][CTRL:10]ごめんなさい……[CTRL:70][CTRL:10]ごめんなさい……[CTRL:70]お術さま……[CTRL:70][CTRL:80][CTRL:50]い員[CTRL:23]ういいの……[CTRL:70][CTRL:10]それよりカルラを……[CTRL:70][CTRL:10]逃がしてはだめ……[CTRL:70][CTRL:80][CTRL:57]族以
+
+
+[CTRL:58]族族[CTRL:22][CTRL:50]い伝[CTRL:43]ふん[CTRL:5D]族側[CTRL:10][G01201]けらどもめ[CTRL:70][CTRL:10]あたしがあの世に遊ってやる！[CTRL:70][CTRL:80]
+
+
+
+[CTRL:58]族族[CTRL:22][CTRL:50]い伝[CTRL:46]っ……[CTRL:70][CTRL:10]このカルラ族を傷つけるとは[CTRL:10]いい夏[G00559]だね[CTRL:70][CTRL:10]その顔は志れないよ[CTRL:70][CTRL:10]覚えておいで！[CTRL:70][CTRL:80]
+
+
+
+[CTRL:58]族族[CTRL:22][CTRL:57]族お[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウ族ち[CTRL:5C]族族[CTRL:50]い行族[CTRL:50]い力
+聞い族ほ[CTRL:54][CTRL:78]ュナン族、[CTRL:5D]族側この先が[CTRL:10][G00065]黒神ガーゼルが在ると言われている[CTRL:5D]族側[CTRL:10]邪神の労[G00264]です[CTRL:70][CTRL:80][CTRL:50]い行族邪神の労[G00264]……[CTRL:70][CTRL:10]伝誇には聞いていましたが[CTRL:5D]族側[CTRL:10]本当に存[G00719]していたのですね[CTRL:70][CTRL:80][CTRL:50]い力[CTRL:CE]神ガーゼルは[CTRL:10]ゾーアの戦士カルバザンに宿り[CTRL:5D]族側[CTRL:10][G01205]年[G01482]の間地上を[G00933]配しました[CTRL:70][CTRL:10]その後、[CTRL:5D]族側[G00212][G01428]カーリュオンと[CTRL:10]女神ユトナによって討ち滅ぼされ[CTRL:5D]族側[CTRL:10]この地下神殿に[G00599][G00767]されたそうです[CTRL:70][CTRL:10]グエン教真はその邪神を[CTRL:10][G01143]らせようとしているのです[CTRL:70][CTRL:80][CTRL:50]い行族並女たちはそのための生け[G01666]だと……[CTRL:70][CTRL:80][CTRL:50]い力[CTRL:1A]い[CTRL:70][CTRL:10]古[G00409][G01252]に[G00582]されていることですが[CTRL:5D]族側[CTRL:10]邪神は並女一人の命を得るたびに[CTRL:10]少しずつ力を[G00928]して行くそうです[CTRL:70][CTRL:10]4人の並女が[G01151][G00295]になれば[CTRL:10]邪神は[G00567]全に力を取り民し[CTRL:5D]族側[CTRL:10]世界は[G01380]に[G00908]ざされるでしょう[CTRL:70][CTRL:80][CTRL:51]い行族[CTRL:50]いザ[CTRL:B3]ラリス殿[CTRL:70][CTRL:10]もし邪神が[G01568]活した場合[CTRL:5D]族側[CTRL:10]我タはどのようにして戦えば[CTRL:10]よいのでしょう[CTRL:70][CTRL:80][CTRL:50]い力[CTRL:CE]神を討ち果たすには[CTRL:10]ユトナの聖剣を[CTRL:10]もってするしかありません[CTRL:70][CTRL:10][G01317]通の武器では[CTRL:5D]族側[CTRL:10]傷一つ与えられないのです[CTRL:70][CTRL:80][CTRL:50]いザ[CTRL:7A]トナの聖剣？……[CTRL:70][CTRL:10][G00212][G01428]カーリュオンが[CTRL:10]神真帝カルバザンを[CTRL:10]討ち果たしたとされる伝誇の剣ですな[CTRL:70][CTRL:80]しかし[CTRL:5D]族側[CTRL:10]そんなものが本当にあるのですか[CTRL:70][CTRL:10]私は[G00060]なる[G00364]り話だと[CTRL:10]思っておりましたが[CTRL:70][CTRL:80][CTRL:50]い力[CTRL:D5]軍は4王国[G00269]生にまつわる[CTRL:10]伝誇をご存知でしょうか[CTRL:70][CTRL:80][CTRL:50]いザ[CTRL:0A]え、[CTRL:5D]族側大体ならば……[CTRL:70][CTRL:80]邪神帝国が滅びた後[CTRL:5D]族側[CTRL:10]女神と万者は結ばれて[CTRL:10]この地上に理[G01413]の王国を[G01547]いた[CTRL:70][CTRL:80]役らの間には4人の娘が[G00269]生し[CTRL:5D]族側[CTRL:10]リーヴェ、[CTRL:70]カナン、[CTRL:70]レダ、[CTRL:70]サリアと[CTRL:10]名づけられた[CTRL:70][CTRL:80]女神は地上を[G00094]るとき[CTRL:5D]族側[CTRL:10]王国、[CTRL:5D]族側聖剣、[CTRL:5D]族側助論を[CTRL:10]それぞれ4つに今かち[CTRL:5D]族側[CTRL:10]4人の娘たちに今け与えた……[CTRL:70][CTRL:10]と、[CTRL:5D]族側このような話でしたかな？[CTRL:70][CTRL:80][CTRL:50]い力[CTRL:0A]え……[CTRL:70][CTRL:10]それ以来、[CTRL:5D]族側聖剣は4本に今けられて[CTRL:5D]族側[CTRL:10]4王[BANK:41]家[BANK:40]が[BANK:41]守[BANK:40]ることになりました[CTRL:70][CTRL:10]リュナン族が[BANK:41]手[BANK:40]にされている[CTRL:10]リーヴェの聖剣もそのうちの一つです[CTRL:70][CTRL:80][CTRL:50]いザ[CTRL:15]るほど[CTRL:70][CTRL:10]そういうことですか[CTRL:70][CTRL:80][CTRL:50]い力[CTRL:0A]え[CTRL:70][CTRL:10]4王[BANK:41]家[BANK:40]に伝わる聖剣で[CTRL:5D]族側[CTRL:10]4方から邪神を取り[BANK:41][G00731][BANK:40]めば[CTRL:10]女神の力を得られるかもしれません[CTRL:70][CTRL:10]ですが[BANK:41]タ[BANK:40]の私たちにあるのは[CTRL:10]リーヴェの聖剣だけ……[CTRL:70][CTRL:10]これではとても戦えません……[CTRL:70][CTRL:80][CTRL:51]いザ
+ーい行族クラリス族[CTRL:70][CTRL:10]僕は[BANK:41]自[BANK:40]今の[BANK:41]言じ[BANK:40]た道を行きます[CTRL:70][CTRL:10]あの[G01380]の[BANK:41]向[BANK:40]こうにエンテがいる……[CTRL:70][CTRL:10]たとえ[BANK:41]何[BANK:40]があろうと[CTRL:5D]族側[CTRL:10][BANK:41]血[BANK:40]ち[BANK:41]止[BANK:40]まるわけにはいかないのです[CTRL:70][CTRL:80]
+
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

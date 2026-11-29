@@ -1,0 +1,37 @@
+{
+  "build": "Prelude",
+  "file_count": 6073,
+  "directory_count": 23,
+  "executable_count": 1,
+  "keyword_match_count": 88906,
+  "raw_keyword_match_count": 90187,
+  "asset_signature_count": 27160,
+  "keyword_categories": {
+    "Development": 46984,
+    "Fire_Emblem_64": 36,
+    "Later_Chapters": 454,
+    "Fire_Emblem": 41432
+  },
+  "extensions": {
+    ".BIN": 7,
+    ".AR": 3220,
+    ".TIM": 1190,
+    ".ARS": 607,
+    ".ART": 607,
+    ".DAT": 222,
+    ".FAT": 1,
+    ".MES": 158,
+    ".STR": 4,
+    ".000": 4,
+    ".001": 3,
+    ".002": 3,
+    ".VB": 4,
+    ".VH": 4,
+    ".003": 1,
+    ".XA": 35,
+    ".10": 1,
+    ".CNF": 1,
+    ".CTI": 1
+  },
+  "files_with_errors": []
+}

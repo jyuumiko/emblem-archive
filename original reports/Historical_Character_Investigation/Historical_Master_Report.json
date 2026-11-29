@@ -1,0 +1,27 @@
+{
+  "mapping": "C:\\Users\\azaya\\Downloads\\PS1-Datamine\\Bank_Mapping_Expanded.json",
+  "patterns": 114,
+  "unencodable_terms": 25,
+  "priority_messages_extracted": 26,
+  "executable_regions_extracted": 15,
+  "candidate_name_layouts": 336,
+  "historical_matches": 1368,
+  "findings_by_target": {
+    "Xane": 174,
+    "Historical_Lore": 793,
+    "Removed_Characters": 106,
+    "Naga": 189,
+    "Marth": 34,
+    "Starlight": 50,
+    "Lewyn": 3,
+    "Emblem": 18,
+    "Jake": 1
+  },
+  "supporting_resources": 752,
+  "errors": [
+    "Missing message: Dengeki/MG1/GEVMSG21.MES",
+    "Missing message: Dengeki/MG1/GEVMSG62.MES",
+    "Missing message: Prelude/MG1/GEVMSG21.MES",
+    "Missing message: Prelude/MG1/GEVMSG62.MES"
+  ]
+}

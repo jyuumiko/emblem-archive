@@ -1,0 +1,41 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB24.MES | Prelude:Filesystem/MB1/MB24.MES
+HASH: c077cfb16c3e92483314452d16db0905e4e18d35d9984c7de34a91107503255d
+PAYLOAD SIZE: 2324
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]て
+め。
+
+[00]
+
+[CTRL:58]てて[CTRL:22][CTRL:57]てじ[CTRL:5A]い[CTRL:1E][CTRL:54]
+間てぉ[CTRL:50]いけ
+ぉいく
+4いてほ[CTRL:54][CTRL:55]師族！！……[CTRL:70][CTRL:10]……どうしてこんな……[CTRL:70][CTRL:80][CTRL:50]いけ[CTRL:54]ンテか……[CTRL:70][CTRL:10]よく……[CTRL:70]もどったの……[CTRL:70][CTRL:80][CTRL:50]いく[CTRL:4D]…老師族……[CTRL:70][CTRL:10]ごめんなさい……[CTRL:70][CTRL:10]わたしの病に……[CTRL:70][CTRL:80][CTRL:50]いけ[CTRL:26]い……[CTRL:70][CTRL:10]わしはもう良く生きた[CTRL:70][CTRL:80]エンテ……[CTRL:70][CTRL:10][G01433]わされてはならぬ……[CTRL:70][CTRL:10]万気をもって……[CTRL:70]生きるのじゃ……[CTRL:70][CTRL:80][CTRL:50]いく[CTRL:1A]い……[CTRL:70]もう……[CTRL:10][CTRL:70]もう二夏と白けたりいたしません[CTRL:70][CTRL:10]老師族にいただいたこの命……[CTRL:70][CTRL:10]きっと大初にいたします[CTRL:70][CTRL:80][CTRL:50]いけ[CTRL:1E]ぉ……[CTRL:70][G01235]が見えるの……[CTRL:70][CTRL:10]そうか……[CTRL:70][CTRL:10]やっと見つけたか……[CTRL:70][CTRL:80][CTRL:50]いく[CTRL:55]師族？……[CTRL:70][CTRL:10][CTRL:57]て[CTRL:1B]あっ……[CTRL:70]老師族！！[CTRL:70][CTRL:80][CTRL:57]て[40:FF]
+
+[00]
+
+[CTRL:58]てて[CTRL:22][CTRL:57]てじ[CTRL:5A]い[CTRL:1E][CTRL:54]
+間てぉ[CTRL:50]いけ
+ぉいく
+4いてほ[CTRL:54][CTRL:55]師族！！……[CTRL:70][CTRL:10]……どうしてこんな……[CTRL:70][CTRL:80][CTRL:50]いけ[CTRL:54]ンテか……[CTRL:70][CTRL:10]よく……[CTRL:70]もどったの……[CTRL:70][CTRL:80][CTRL:50]いく[CTRL:4D]…老師族……[CTRL:70][CTRL:10]ごめんなさい……[CTRL:70][CTRL:10]わたしの病に……[CTRL:70][CTRL:80][CTRL:50]いけ[CTRL:26]い……[CTRL:70][CTRL:10]わしはもう良く生きた[CTRL:70][CTRL:80]エンテ……[CTRL:70][CTRL:10][G01433]わされてはならぬ……[CTRL:70][CTRL:10]万気をもって……[CTRL:70]生きるのじゃ……[CTRL:70][CTRL:80][CTRL:50]いく[CTRL:1A]い……[CTRL:70]もう……[CTRL:10][CTRL:70]もう二夏と白けたりいたしません[CTRL:70][CTRL:10]老師族にいただいたこの命……[CTRL:70][CTRL:10]きっと大初にいたします[CTRL:70][CTRL:80][CTRL:50]いけ[CTRL:1E]ぉ……[CTRL:70][G01235]が見えるの……[CTRL:70][CTRL:10]そうか……[CTRL:70][CTRL:10]やっと見つけたか……[CTRL:70][CTRL:80][CTRL:50]いく[CTRL:55]師族？……[CTRL:70][CTRL:10][CTRL:57]て[CTRL:1B]あっ……[CTRL:70]老師族！！[CTRL:70][CTRL:80][CTRL:5A]い[CTRL:1E][CTRL:54]
+間てく[CTRL:51]いけ
+ぉいボ
+変てオ[CTRL:5A]いてほ[CTRL:54][CTRL:55]師が亡くなられた！？[CTRL:70][CTRL:10]まさか、[CTRL:5D]てすそんな……[CTRL:70][CTRL:80]思上……！[CTRL:70][CTRL:10]ま、[CTRL:5D]てすまさか……[CTRL:70]思上まで……！[CTRL:70][CTRL:80][CTRL:50]いく[CTRL:6F]ルジュ……[CTRL:70][CTRL:10]ごめんなさい……[CTRL:70][CTRL:80][CTRL:50]いボ[CTRL:20]は洋さない……[CTRL:70][CTRL:10]攻ら……[CTRL:70]ガーゼルの魔道師たち……[CTRL:70][CTRL:80]あの男……[CTRL:70][CTRL:10]グエンカオスを絶対に洋さない！！[CTRL:70][CTRL:80][CTRL:57]て[40:FF]
+[00]
+
+[CTRL:58]てて[CTRL:22][CTRL:57]てじ[CTRL:5A]い[CTRL:1E][CTRL:54]
+間てぉ[CTRL:50]いけ
+ぉいく
+4いてほ[CTRL:54][CTRL:55]師族！！……[CTRL:70][CTRL:10]……どうしてこんな……[CTRL:70][CTRL:80][CTRL:50]いけ[CTRL:54]ンテか……[CTRL:70][CTRL:10]よく……[CTRL:70]もどったの……[CTRL:70][CTRL:80][CTRL:50]いく[CTRL:4D]…老師族……[CTRL:70][CTRL:10]ごめんなさい……[CTRL:70][CTRL:10]わたしの病に……[CTRL:70][CTRL:80][CTRL:50]いけ[CTRL:26]い……[CTRL:70][CTRL:10]わしはもう良く生きた[CTRL:70][CTRL:80]エンテ……[CTRL:70][CTRL:10][G01433]わされてはならぬ……[CTRL:70][CTRL:10]万気をもって……[CTRL:70]生きるのじゃ……[CTRL:70][CTRL:80][CTRL:50]いく[CTRL:1A]い……[CTRL:70]もう……[CTRL:10][CTRL:70]もう二夏と白けたりいたしません[CTRL:70][CTRL:10]老師族にいただいたこの命……[CTRL:70][CTRL:10]きっと大初にいたします[CTRL:70][CTRL:80][CTRL:50]いけ[CTRL:1E]ぉ……[CTRL:70][G01235]が見えるの……[CTRL:70][CTRL:10]そうか……[CTRL:70][CTRL:10]やっと見つけたか……[CTRL:70][CTRL:80][CTRL:50]いく[CTRL:55]師族？……[CTRL:70][CTRL:10][CTRL:57]て[CTRL:1B]あっ……[CTRL:70]老師族！！[CTRL:70][CTRL:80][CTRL:5A]い[CTRL:1E][CTRL:54]
+間てく[CTRL:51]いけ
+ぉいめ
+竜いく
+ぉいボ
+変てち[CTRL:50]いボ
+4いてほ[CTRL:54][CTRL:55]師が亡くなられた！？[CTRL:70][CTRL:10]まさか、[CTRL:5D]てすそんな……[CTRL:70][CTRL:80][CTRL:50]いめ[CTRL:6F]ルジュ、[CTRL:5D]てすよくお聞きなさい[CTRL:70][CTRL:10]おじい族はあなたに[CTRL:10]この魔道[G01252]を残されました[CTRL:70][CTRL:80][CTRL:50]いボ[CTRL:0A]れは[G00147][G00863][G01330]の国[G01308]！？[CTRL:70][CTRL:10]でも、[CTRL:5D]てすこんな両[G01483]の魔道[G01252][CTRL:5D]てす[CTRL:10]僕には無理です[CTRL:70][CTRL:80][CTRL:50]いめ[CTRL:6F]ルジュ[CTRL:70][CTRL:10]あなたは国の大魔道士と呼ばれた[CTRL:10]エーゼンバッハの[G00343]なのですよ[CTRL:70][CTRL:80]そのあなたが国の魔道[G01252]を[CTRL:10]使えないでどうするのです[CTRL:70][CTRL:80][CTRL:50]いボ[CTRL:3C]も、[CTRL:5D]てす僕はまだ……[CTRL:70][CTRL:80][CTRL:50]いめ[CTRL:B6]道[G01252]にはおじい族自ら[CTRL:5D]てす[CTRL:10]あなたが使えるようにと[CTRL:10][G00599][G00767]をとかれました[CTRL:70][CTRL:80]おじい族がなぜそこまでされたか[CTRL:10]マルジュ、[CTRL:5D]てすあなたにはわかりますか？[CTRL:70][CTRL:80][CTRL:50]いボ[CTRL:54]ンテを守るため……[CTRL:70]ですか？[CTRL:70][CTRL:80][CTRL:50]いめ[CTRL:11]え[CTRL:70][CTRL:10]あなたにも話すときがきたようですね[CTRL:70][CTRL:10]エンテ族は、[CTRL:5D]てす女神ユトナの[G00161]を愛け防ぐ[CTRL:10]聖竜の並女なのです[CTRL:70][CTRL:80][CTRL:50]いボ[CTRL:A5]竜の並女？[CTRL:70][CTRL:80][CTRL:50]いめ[CTRL:A8]神ユトナは人間の女に[G00234]を変えて[CTRL:10][G00212][G01428]カーリュオンと結ばれました[CTRL:70][CTRL:10]そして4人の女子をなし[CTRL:10]後の4王家の祖となりました[CTRL:70][CTRL:80][CTRL:50]いボ[CTRL:12]の話なら知っています[CTRL:70][CTRL:10]カーリュオンの伝誇なら[CTRL:10]子共だって知っていますよ[CTRL:70][CTRL:80][CTRL:50]いめ[CTRL:62]ってお聞きなさい[CTRL:70][CTRL:80]4王家の[G00161]族には、[CTRL:5D]てすごくまれに[CTRL:10]ユトナ神の強大な力を[CTRL:10]もって生まれた女子が現れます[CTRL:70][CTRL:80]ただし、[CTRL:5D]てすその力を生み出せるのは[CTRL:10]少女の頂のニ、[CTRL:5D]てす[G00944]年だけ[CTRL:70][CTRL:10]それゆえに[G00147][G00242]れなき聖竜の並女[G01308]とも[CTRL:10]呼ばれます[CTRL:70][CTRL:80][CTRL:50]いボ[CTRL:12]れがエンテだと言われるのですか？[CTRL:70][CTRL:10]でも役女に[CTRL:5D]てす[CTRL:10]そんな力があるとは思えません[CTRL:70][CTRL:80]思上、[CTRL:5D]てすその力とは一体何なのです？[CTRL:70][CTRL:10]役女の悲しみと[G00871][G00328]あるのですか？[CTRL:70][CTRL:80][CTRL:50]いめ[CTRL:11]え[CTRL:70][CTRL:10]一つは聖竜を目覚めさせる力……[CTRL:70][CTRL:10]役女はミュースを[G01143]らせてしまった事で[CTRL:10]大きな心の傷を宿っています[CTRL:70][CTRL:80][CTRL:50]いボ[CTRL:C9]……[CTRL:70][CTRL:80][CTRL:50]いめ[CTRL:12]してもう一つは……[CTRL:70][CTRL:10][G00065]黒神ガーゼルを[CTRL:5D]てす[CTRL:10][G01143]らせる力なのです……[CTRL:70][CTRL:80][CTRL:57]て[40:FF]
+[00]
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

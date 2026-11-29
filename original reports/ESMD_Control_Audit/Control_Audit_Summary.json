@@ -1,0 +1,28 @@
+{
+  "resources_found": 177,
+  "resources_processed": 177,
+  "affected_resources": 175,
+  "resources_with_false_bank_switches": 13,
+  "commands_recognised": 12895,
+  "commands_by_opcode": {
+    "57": 1079,
+    "58": 1126,
+    "50": 4169,
+    "5D": 4292,
+    "5A": 891,
+    "54": 902,
+    "53": 436
+  },
+  "parameter_lengths": {
+    "57:1": 1079,
+    "58:1": 1126,
+    "50:2": 4169,
+    "5D:1": 4292,
+    "5A:2": 891,
+    "54:0": 902,
+    "53:1": 436
+  },
+  "suspected_false_bank_switches": 23,
+  "changed_token_positions": 31724,
+  "errors": []
+}

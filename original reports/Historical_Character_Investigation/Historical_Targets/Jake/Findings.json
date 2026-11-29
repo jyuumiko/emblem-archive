@@ -1,0 +1,17 @@
+[
+  {
+    "build": "Dengeki",
+    "resource": "ES.EXE/Classes",
+    "target": "Jake",
+    "japanese": "シューター",
+    "offset": 704631,
+    "offset_hex": "0xAC077",
+    "context_offset": 704535,
+    "pattern": "5c 9a c8 60 c8",
+    "context_hex": "5e 5d 00 00 00 00 00 00 00 00 00 00 00 51 c8 6f c8 65 52 64 00 00 00 00 00 00 00 00 00 85 9f 68 77 79 00 00 00 00 00 00 00 00 00 00 00 c8 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 8c 9a c8 58 00 00 00 00 00 00 00 00 00 00 00 00 54 7e 96 77 c8 00 00 00 00 00 00 00 00 00 00 00 53 98 8d 5c 9a c8 60 c8 00 00 00 00 00 00 00 00 5f 79 85 99 c8 00 00 00 00 00 00 00 00 00 00 00 51 c8 61 99 c8 00 00 00 00 00 00 00 00 00 00 00 c8 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 89 c8 58 5f 79 85 99 c8 00 00 00 00 00 00 00 00 58 52 7e 58 7a 52 7e 00 00 00 00 00 00 00 00 00 5d 64 c8 7e 6d 98 85 00",
+    "decoded_japanese": "セス\n\n\n\n\n<CTRL:51>ーマーナイト\n\n\n\n<CTRL:85>ェネラル\n\n\n\n\n<CTRL:C8>\n\n\n\n\n\n\n<CTRL:8C>ューク\n\n\n\n\n\nエンペラー\n\n\n\n\n<CTRL:53>ッドシューター\n\n\n\nソルジ[40:99]ー\n\n\n\n\n<CTRL:51>ーチ[40:99]ー\n\n\n\n\n<CTRL:C8>\n\n\n\n\n\n\n<CTRL:89>ークソルジ[40:99]ー\n\n\n\nクインクレイン\n\n\n\n<CTRL:5D>トーンヘッジ",
+    "mapped_ratio": 0.946,
+    "english_translation": "",
+    "assessment": "Unverified"
+  }
+]

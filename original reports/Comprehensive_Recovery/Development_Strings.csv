@@ -1,0 +1,129 @@
+﻿build,resource,offset,text
+Dengeki,Filesystem/B.BIN,0x44,tbmain.c
+Dengeki,Filesystem/BRIDGE.EXE,0x908,"$Id: sys.c,v 1.129 1996/12/25 03:36:20 noda Exp $"
+Dengeki,Filesystem/BRIDGE.EXE,0x988,"SetGraphDebug:level:%d,type:%d reverse:%d"
+Dengeki,Filesystem/BRIDGE.EXE,0xD54,"$Id: bios.c,v 1.86 1997/03/28 07:42:42 makoto Exp $"
+Dengeki,Filesystem/BRIDGE.EXE,0xE00,"$Id: intr.c,v 1.76 1997/02/12 12:45:05 makoto Exp $"
+Dengeki,Filesystem/E.BIN,0x2C,temain.c
+Dengeki,Filesystem/E.BIN,0x74,LOVER
+Dengeki,Filesystem/E.BIN,0x7C,FRIEND
+Dengeki,Filesystem/E.BIN,0x1C8,teBattle.c
+Dengeki,Filesystem/ES.EXE,0x1084,tcdtask.c
+Dengeki,Filesystem/ES.EXE,0x3854,EMBLEMS.003
+Dengeki,Filesystem/ES.EXE,0x3860,EMBLEMS.002
+Dengeki,Filesystem/ES.EXE,0x386C,EMBLEMS.001
+Dengeki,Filesystem/ES.EXE,0x3878,EMBLEMS.000
+Dengeki,Filesystem/ES.EXE,0x3884,EMBLEMS.VH
+Dengeki,Filesystem/ES.EXE,0x3890,EMBLEMS.VB
+Dengeki,Filesystem/ES.EXE,0x3F24,EMBLEM.FAT
+Dengeki,Filesystem/ES.EXE,0x3F4C,\EMBLEM.FAT;1
+Dengeki,Filesystem/ES.EXE,0x3FB4,tdconfig.c
+Dengeki,Filesystem/ES.EXE,0x3FC0,tdConfigDump data size=%d
+Dengeki,Filesystem/ES.EXE,0x3FF4,tdgame.c
+Dengeki,Filesystem/ES.EXE,0x4000,tdGameDumpImpl event flag size=%d
+Dengeki,Filesystem/ES.EXE,0x4024,tdGameDumpImpl dump size = %d
+Dengeki,Filesystem/ES.EXE,0x46C4,tdgmap.c
+Dengeki,Filesystem/ES.EXE,0x477C,tdGMapDump dump size = %d
+Dengeki,Filesystem/ES.EXE,0x4798,tdGMapDumpForCompe dump size = %d
+Dengeki,Filesystem/ES.EXE,0x4BF8,tdunit.c
+Dengeki,Filesystem/ES.EXE,0x4C28,tdUnitDumpPlayer_ dump size = %d
+Dengeki,Filesystem/ES.EXE,0x4C4C,DumpContainer: unit num=%d
+Dengeki,Filesystem/ES.EXE,0x542C,tsTask.c
+Dengeki,Filesystem/ES.EXE,0x54D0,\EMBLEMS
+Dengeki,Filesystem/ES.EXE,0x5998,tmshader.c
+Dengeki,Filesystem/ES.EXE,0x5DDC,tmcamp.c
+Dengeki,Filesystem/ES.EXE,0x70D8,txcard.c
+Dengeki,Filesystem/ES.EXE,0x71AC,txmalloc.c
+Dengeki,Filesystem/ES.EXE,0x7248,txpad.c: illegal pad id = %d
+Dengeki,Filesystem/ES.EXE,0x7268,txpad.c: not active pad id = %d
+Dengeki,Filesystem/ES.EXE,0x72B0,txproc.c
+Dengeki,Filesystem/ES.EXE,0x72C8,txrand.c
+Dengeki,Filesystem/ES.EXE,0x7E20,twtask.c
+Dengeki,Filesystem/ES.EXE,0x8584,"$Id: intr.c,v 1.75 1997/02/07 09:00:36 makoto Exp $"
+Dengeki,Filesystem/ES.EXE,0x8A4C,"$Id: bios.c,v 1.86 1997/03/28 07:42:42 makoto Exp yos $"
+Dengeki,Filesystem/ES.EXE,0x8B04,"$Id: sys.c,v 1.140 1998/01/12 07:52:27 noda Exp yos $"
+Dengeki,Filesystem/ES.EXE,0x8B70,"SetGraphDebug:level:%d,type:%d reverse:%d"
+Dengeki,Filesystem/ES.EXE,0xCEACC,tot.c
+Dengeki,Filesystem/ES.EXE,0xCEAE8,tob.c
+Dengeki,Filesystem/ES.EXE,0xCEC10,toe.c
+Dengeki,Filesystem/ES.EXE,0xCEC1C,tog.c
+Dengeki,Filesystem/ES.EXE,0xCEC34,toh.c
+Dengeki,Filesystem/ES.EXE,0xCEC3C,toj.c
+Dengeki,Filesystem/G.BIN,0xC,tgbattle.c
+Dengeki,Filesystem/G.BIN,0x1D0,tgevent.c
+Dengeki,Filesystem/G.BIN,0x6C8,tgsubmv.c
+Dengeki,Filesystem/G.BIN,0x73F, tgsubbtl.c
+Dengeki,Filesystem/G.BIN,0x74B,}tgsubcp.c
+Dengeki,Filesystem/G.BIN,0x756,"4,tgsubtsk.c"
+Dengeki,Filesystem/G.BIN,0x770,error tgMainDump
+Dengeki,Filesystem/H.BIN,0x130,thMalloc.c
+Dengeki,Filesystem/KERNEL.EXE,0x2350,"$Id: intr.c,v 1.75 1997/02/07 09:00:36 makoto Exp $"
+Dengeki,Filesystem/KERNEL.EXE,0x2608,"$Id: bios.c,v 1.86 1997/03/28 07:42:42 makoto Exp yos $"
+Dengeki,Filesystem/KERNEL.EXE,0x2750,"$Id: sys.c,v 1.140 1998/01/12 07:52:27 noda Exp yos $"
+Dengeki,Filesystem/KERNEL.EXE,0x27BC,"SetGraphDebug:level:%d,type:%d reverse:%d"
+Dengeki,Filesystem/KERNEL.EXE,0x1ED1F,"A.S"""""
+Dengeki,Filesystem/KERNEL.EXE,0x3D527,*I.C<O
+Dengeki,Filesystem/KERNEL.EXE,0x5301E,D/H.H/
+Dengeki,Filesystem/KERNEL.EXE,0x59A23,<.H-@
+Dengeki,Filesystem/KERNEL.EXE,0x8812B,".S#D""+"
+Dengeki,Filesystem/SLPM_806.12,0x914,"$Id: intr.c,v 1.75 1997/02/07 09:00:36 makoto Exp $"
+Dengeki,Filesystem/SLPM_806.12,0xBDC,"$Id: bios.c,v 1.86 1997/03/28 07:42:42 makoto Exp yos $"
+Dengeki,Filesystem/SLPM_806.12,0xEA4,"$Id: sys.c,v 1.140 1998/01/12 07:52:27 noda Exp yos $"
+Dengeki,Filesystem/SLPM_806.12,0xF10,"SetGraphDebug:level:%d,type:%d reverse:%d"
+Dengeki,Filesystem/SLPM_806.12,0x2DC17,".S#D""+"
+Dengeki,Filesystem/T.BIN,0x130,ttmain.c
+Prelude,Filesystem/B.BIN,0x44,tbmain.c
+Prelude,Filesystem/E.BIN,0x2C,temain.c
+Prelude,Filesystem/E.BIN,0x74,LOVER
+Prelude,Filesystem/E.BIN,0x7C,FRIEND
+Prelude,Filesystem/E.BIN,0x1C8,teBattle.c
+Prelude,Filesystem/G.BIN,0xC,tgbattle.c
+Prelude,Filesystem/G.BIN,0x1D0,tgevent.c
+Prelude,Filesystem/G.BIN,0x6C8,tgsubmv.c
+Prelude,Filesystem/G.BIN,0x740,tgsubbtl.c
+Prelude,Filesystem/G.BIN,0x74C,tgsubcp.c
+Prelude,Filesystem/G.BIN,0x757,Etgsubtsk.c
+Prelude,Filesystem/G.BIN,0x770,error tgMainDump
+Prelude,Filesystem/H.BIN,0x130,thMalloc.c
+Prelude,Filesystem/SLPM_806.10,0x1084,tcdtask.c
+Prelude,Filesystem/SLPM_806.10,0x11C8,EMBLEMS.003
+Prelude,Filesystem/SLPM_806.10,0x11D4,EMBLEMS.002
+Prelude,Filesystem/SLPM_806.10,0x11E0,EMBLEMS.001
+Prelude,Filesystem/SLPM_806.10,0x11EC,EMBLEMS.000
+Prelude,Filesystem/SLPM_806.10,0x11F8,EMBLEMS.VH
+Prelude,Filesystem/SLPM_806.10,0x1204,EMBLEMS.VB
+Prelude,Filesystem/SLPM_806.10,0x3ECC,EMBLEM.FAT
+Prelude,Filesystem/SLPM_806.10,0x3EF4,\EMBLEM.FAT;1
+Prelude,Filesystem/SLPM_806.10,0x3F5C,tdconfig.c
+Prelude,Filesystem/SLPM_806.10,0x3F68,tdConfigDump data size=%d
+Prelude,Filesystem/SLPM_806.10,0x3F9C,tdgame.c
+Prelude,Filesystem/SLPM_806.10,0x3FA8,tdGameDumpImpl event flag size=%d
+Prelude,Filesystem/SLPM_806.10,0x3FCC,tdGameDumpImpl dump size = %d
+Prelude,Filesystem/SLPM_806.10,0x466C,tdgmap.c
+Prelude,Filesystem/SLPM_806.10,0x4724,tdGMapDump dump size = %d
+Prelude,Filesystem/SLPM_806.10,0x4740,tdGMapDumpForCompe dump size = %d
+Prelude,Filesystem/SLPM_806.10,0x4BA0,tdunit.c
+Prelude,Filesystem/SLPM_806.10,0x4BD0,tdUnitDumpPlayer_ dump size = %d
+Prelude,Filesystem/SLPM_806.10,0x4BF4,DumpContainer: unit num=%d
+Prelude,Filesystem/SLPM_806.10,0x53D4,tsTask.c
+Prelude,Filesystem/SLPM_806.10,0x5478,\EMBLEMS
+Prelude,Filesystem/SLPM_806.10,0x5940,tmshader.c
+Prelude,Filesystem/SLPM_806.10,0x5D84,tmcamp.c
+Prelude,Filesystem/SLPM_806.10,0x7080,txcard.c
+Prelude,Filesystem/SLPM_806.10,0x7154,txmalloc.c
+Prelude,Filesystem/SLPM_806.10,0x71F0,txpad.c: illegal pad id = %d
+Prelude,Filesystem/SLPM_806.10,0x7210,txpad.c: not active pad id = %d
+Prelude,Filesystem/SLPM_806.10,0x7258,txproc.c
+Prelude,Filesystem/SLPM_806.10,0x7270,txrand.c
+Prelude,Filesystem/SLPM_806.10,0x7DC8,twtask.c
+Prelude,Filesystem/SLPM_806.10,0x852C,"$Id: intr.c,v 1.75 1997/02/07 09:00:36 makoto Exp $"
+Prelude,Filesystem/SLPM_806.10,0x89F4,"$Id: bios.c,v 1.86 1997/03/28 07:42:42 makoto Exp yos $"
+Prelude,Filesystem/SLPM_806.10,0x8AAC,"$Id: sys.c,v 1.140 1998/01/12 07:52:27 noda Exp yos $"
+Prelude,Filesystem/SLPM_806.10,0x8B18,"SetGraphDebug:level:%d,type:%d reverse:%d"
+Prelude,Filesystem/SLPM_806.10,0xCEB98,tot.c
+Prelude,Filesystem/SLPM_806.10,0xCEBB4,tob.c
+Prelude,Filesystem/SLPM_806.10,0xCECDC,toe.c
+Prelude,Filesystem/SLPM_806.10,0xCECE8,tog.c
+Prelude,Filesystem/SLPM_806.10,0xCED00,toh.c
+Prelude,Filesystem/SLPM_806.10,0xCED08,toj.c
+Prelude,Filesystem/T.BIN,0x130,ttmain.c

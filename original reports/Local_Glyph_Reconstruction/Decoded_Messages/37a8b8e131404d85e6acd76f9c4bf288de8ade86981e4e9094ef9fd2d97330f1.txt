@@ -1,0 +1,39 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB45.MES | Prelude:Filesystem/MB1/MB45.MES
+HASH: 37a8b8e131404d85e6acd76f9c4bf288de8ade86981e4e9094ef9fd2d97330f1
+PAYLOAD SIZE: 2884
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]え
+長。
+
+[00]
+
+[CTRL:58]ええ[CTRL:22][CTRL:57]えま[CTRL:5A]使[CTRL:1E][CTRL:54]
+待えま[CTRL:50]使平
+[G01325]使行え[CTRL:50]使平
+げ使え歩[CTRL:54][CTRL:78]ュナン族[CTRL:70][CTRL:10]西の[G01200]にペガサスが見えます[CTRL:70][CTRL:10]こちらに来るようですぞ[CTRL:70][CTRL:80][CTRL:55]う行ええ[CTRL:50]使行えペガサスならサリアの騎士か[CTRL:70][CTRL:10]クラリス族の使者かもしれないな[CTRL:70][CTRL:10]こちらに通してくれ[CTRL:70][CTRL:80]
+
+
+[CTRL:58]ええ[CTRL:22][CTRL:5A]使[CTRL:1E][CTRL:54]
+待えま[CTRL:50]使前え[CTRL:50]使行え[CTRL:50]使前え[CTRL:5A]使え歩[CTRL:54][CTRL:78]ュナン族ですね[CTRL:70][CTRL:10]よかった、[CTRL:5D]えいやっとお会いできました[CTRL:70][CTRL:80][CTRL:50]使行え君は？……[CTRL:70][CTRL:80][CTRL:50]使前え私はヴェーヌと申します[CTRL:70][CTRL:80][CTRL:50]使行えヴェーヌ？……[CTRL:70][CTRL:10]ではやはりクラリス族の……[CTRL:70][CTRL:80][CTRL:50]使前えはい、[CTRL:5D]えいクラリスは私の思です[CTRL:70][CTRL:10]ですがタ日は、[CTRL:5D]えい自由カナン軍の[CTRL:10]使者として歩りました[CTRL:70][CTRL:80][CTRL:50]使行え自由カナン軍？……[CTRL:70][CTRL:80][CTRL:50]使前えはい[CTRL:70][CTRL:10]セネト王子を盟主とする[CTRL:10]反帝国[G01445]の軍隊です[CTRL:70][CTRL:10]カナンの将長や市民と[G00729]力し、[CTRL:5D]えいすでに[CTRL:10]ゾーアの北部一[G00490]は前圧いたしました[CTRL:70][CTRL:80][CTRL:50]使行え待ってくれ[CTRL:70][CTRL:10]セネト王子とは誰のことだ？[CTRL:70][CTRL:10]カナン王国には[CTRL:5D]えい[CTRL:10]アーレス、[CTRL:5D]えいバルカ、[CTRL:5D]えいジュリアスの[CTRL:10]3王子しかいないはずだが……[CTRL:70][CTRL:80][CTRL:50]使前えセネト族は[CTRL:10]そのアーレス殿下のお子です[CTRL:70][CTRL:10]本来ならカナン直[G00294]の王子として[CTRL:10][G01069]一王[G01483]防[G00625]者になられる方です[CTRL:70][CTRL:80][CTRL:51]使前え[CTRL:50]使平[CTRL:51]ーレス殿下には[CTRL:10]二人のお子がおられましたが[CTRL:5D]えい[CTRL:10]下の王女が生まれて間もない頂[CTRL:5D]えい[CTRL:10]何者かに悪われ記殿下が殺されました[CTRL:70][CTRL:10]その時以来二人のお子も[CTRL:10]行方知れずと聞いておりましたが[CTRL:5D]えい[CTRL:10]まさか生きておられたとは無きですな[CTRL:70][CTRL:80][CTRL:51]使平
+[G01325]使前え訳あって自由[G00497]市エリアルに[CTRL:10]隠れておいででした[CTRL:70][CTRL:10]私の祖父オクトバスや[CTRL:5D]えい[CTRL:10]エーゼン老師などが[CTRL:10][G01150]かに見守っていたのです[CTRL:70][CTRL:80][CTRL:50]使行えそうだったのか……[CTRL:70][CTRL:10]それで祖国へ民ってきたのか……[CTRL:70][CTRL:80][CTRL:51]使前え[CTRL:50]使平[CTRL:51]ーレス王子はカナン国民に[CTRL:10]圧側[G01325]な人気がありましたからな[CTRL:70][CTRL:10]待に悲[G01014]な死を[G00108]げられてからは[CTRL:10]神君カーリュオンにも[G00017]戦する[CTRL:10][G00212][G01428]として、[CTRL:5D]えいカナン人の心に[CTRL:10][G00448]く[G00956]まれております[CTRL:70][CTRL:10]その子が解放者として[CTRL:10]民ってきたとなれば、[CTRL:5D]えいカナン国民の[CTRL:10][G01414][G01526]は[G00608]り知れぬでしょう[CTRL:70][CTRL:80][CTRL:50]使行えそうだろうな……[CTRL:70][CTRL:80][CTRL:51]使平
+[G01325]使前え[CTRL:50]使行え事情はだいたいわかった[CTRL:70][CTRL:10]それで私への話とは何だ？[CTRL:70][CTRL:80][CTRL:50]使前えセネト族はリーヴェ王国との[CTRL:10]和平を望んでおられます[CTRL:70][CTRL:10]タ一夏、[CTRL:5D]えいノルゼリアでの和約を[CTRL:10]果たしたいとのお考えなのです[CTRL:70][CTRL:80][CTRL:50]使行えノルゼリアの和約……[CTRL:70][CTRL:80][CTRL:50]使前えはい[CTRL:70][CTRL:10]もう2年も前のことになりますが[CTRL:5D]えい[CTRL:10]グラムド大王とアーレス王子は[CTRL:10]ノルゼリアの持で[CTRL:10]和平[G00024][G01086]をなさいました[CTRL:70][CTRL:10]その後の経[G01571]については[CTRL:10]リュナン族もご存知でしょう[CTRL:70][CTRL:80][CTRL:50]使行え無[G01593]だ……[CTRL:70][CTRL:80][CTRL:50]使前えセネト族はお父族の[G00750][G00197]を防ぎ[CTRL:5D]えい[CTRL:10]リュナン族と二人で[CTRL:10]ノルゼリアの和約を[CTRL:10]成し[G00108]げたいとお望みです[CTRL:70][CTRL:80][CTRL:50]使行えセネト王子がそんなことを……[CTRL:70][CTRL:10]むろん私にも[G00453]存は無いが[CTRL:5D]えい[CTRL:10][G00279][G00020]は真帝と二人の王子だ[CTRL:70][CTRL:10]役らに和平の高思がなければ[CTRL:10]この戦争は終わらない[CTRL:70][CTRL:80][CTRL:50]使前えすでに手は[G00284]ってありますが[CTRL:5D]えい[CTRL:10]まだ[G00155]えは出ていないようです[CTRL:70][CTRL:10]レシエ王女の悲しみを思うと[CTRL:10]私も心が[G00301]みます[CTRL:70][CTRL:80][CTRL:50]使行えレシエ王女？……[CTRL:70][CTRL:80][CTRL:50]使前えいえ……[CTRL:70][CTRL:10]何でもありません[CTRL:70][CTRL:80][CTRL:50]使行えセネト王子がカナン王城に民るには[CTRL:10]後どれくらいの期間が必要なんだ[CTRL:70][CTRL:80][CTRL:50]使前えタの労いからすればそう良くは[CTRL:10]かからないと思います[CTRL:70][CTRL:80]リュナン族、[CTRL:5D]えい城下での戦いは[CTRL:10][G01190]方に多大な[G00492][G00741]がでます[CTRL:70][CTRL:10]セネト族がカナン王城に[G01098]するまで[CTRL:10]達撃を留まっていただけませんか[CTRL:70][CTRL:80][CTRL:51]使行え[CTRL:50]使平[CTRL:A1]ェーヌ殿、[CTRL:5D]えいそれは無理ですぞ[CTRL:70][CTRL:10]役らが[G00213]戦を求めるなら[CTRL:10]まずリーヴェ王空から[CTRL:10][G01411]退するのが[G01089]でしょう[CTRL:70][CTRL:80]人の[BANK:41]家[BANK:40]に[BANK:41]勝[BANK:40]手に[BANK:41][G00129][BANK:40]し[BANK:41]入[BANK:40]っておいて[CTRL:5D]えい[CTRL:10]タは[BANK:41][G01644][BANK:40]しいから後で来いでは[CTRL:10][BANK:41]我[BANK:40]らリーヴェ人は[BANK:41][G00337]得[BANK:40]できません[CTRL:70][CTRL:10]リュナン族が[BANK:41][G00675][BANK:40]められても[CTRL:10][BANK:41]他[BANK:40]の[BANK:41][G01178][G00766][BANK:40]や長士たちは[CTRL:10][G00625]知いたしませぬぞ[CTRL:70][CTRL:80][CTRL:51]使平
+[G01325]使行えそうだな……[CTRL:70][CTRL:10]タ一夏、[CTRL:5D]えい戦の[BANK:41][G00082]運己[BANK:40]に使者を[BANK:41]遊[BANK:40]り[CTRL:10]王空を[BANK:41]明[BANK:40]け[BANK:41]復[BANK:40]すよう[BANK:41]言[BANK:40]ってみよう[CTRL:70][CTRL:10]それでも[BANK:41][G00670][BANK:40]むならしかたがない[CTRL:10][BANK:41]我[BANK:40]らが[BANK:41]全[BANK:40]力をもって[BANK:41]遠回[BANK:40]するまでだ[CTRL:70][CTRL:80]ヴェーヌ、[CTRL:5D]えい[BANK:41]志[BANK:40]れないで[BANK:41][G00483][BANK:40]しい[CTRL:70][CTRL:10]この王城はリーヴェ王国の[BANK:41]聖[BANK:40][G00497]であり[CTRL:10]私たちリーヴェ人の[BANK:41]誇[BANK:40]りなんだ[CTRL:70][CTRL:10]それを[BANK:41][G00778][BANK:40]みつけにされたままでは[CTRL:10][BANK:41][G00361][BANK:40]戦などありえない……[CTRL:70][CTRL:80][CTRL:50]使前えわかりました……[CTRL:70][CTRL:10]では私はカナンに民り、[CTRL:5D]えいリュナン族の[CTRL:10]お気[BANK:41]宿[BANK:40]ちを[BANK:41]伝[BANK:40]えてまいります[CTRL:70][CTRL:80]
+
+
+[CTRL:58]ええ[CTRL:22][CTRL:50]使部
+時王[BANK:40]ン[BANK:41]ツ[BANK:40]、[CTRL:5D]えいお前か……？[CTRL:70][CTRL:10]そうか、[CTRL:5D]えいそういうことか……[CTRL:70][CTRL:10]まあいい[CTRL:70][CTRL:80]だが、[CTRL:5D]えいいかにお前といえど[CTRL:5D]えい[CTRL:10][BANK:41]我[BANK:40]らの戦となった以[BANK:41]上[CTRL:10][BANK:40]ここから[BANK:41]先[BANK:40]には通すわけにはいかぬ[CTRL:70][CTRL:10]退く気がないというのなら[CTRL:5D]えい[CTRL:10]このわしの[BANK:41][G00550][BANK:40]を[BANK:41][G00778][BANK:40]み[BANK:41][G00215][BANK:40]えて行け[BANK:41]！[CTRL:70][CTRL:80]
+
+[00]
+
+[CTRL:58]ええ[CTRL:22][CTRL:50]使部[CTRL:8E]ルカ族……[CTRL:70][CTRL:10]ご[BANK:41]武運[BANK:40]を[BANK:41][G00805][BANK:40]っておりますぞ……[CTRL:70][CTRL:10][BANK:41][G00539][BANK:40]大なる[BANK:41]我[BANK:40]らがカナンを[CTRL:10]タ一夏……[BANK:41]！[CTRL:70][CTRL:80]
+
+
+
+[CTRL:58]ええ[CTRL:22][CTRL:5C]ええ[CTRL:50]使行えヴェーヌ、[CTRL:5D]えいもう一つ[CTRL:10]君に[BANK:41]頭[BANK:40]みたいことがあるのだが[CTRL:70][CTRL:10]女の子を一人[CTRL:5D]えい[CTRL:10]セネト王子の[BANK:41]元[BANK:40]に[BANK:41][G00727][BANK:40]けてくれないか[CTRL:70][CTRL:10]戦いに[BANK:41][G01504][BANK:40]き[BANK:41]必[BANK:40]まれて[CTRL:10][BANK:41][G00508][BANK:40]っているところを[BANK:41]切[BANK:40]けたのだが[CTRL:5D]えい[CTRL:10]どうやらバルカ王子の[BANK:41]娘[BANK:40]らしい[CTRL:70][CTRL:80][CTRL:50]使前えそれは本[BANK:41]当[BANK:40]ですか[BANK:41]！[CTRL:70][CTRL:10][BANK:40]バルカ族の[BANK:41]娘[BANK:40]なら[CTRL:10]エスト[BANK:41]ファ[BANK:40]ーネ王女です[CTRL:70][CTRL:10]セネト族とも[BANK:41][G00160]兄[G00339]同[BANK:40]士の間[BANK:41][G00157][CTRL:70][CTRL:10][BANK:40]会えばお[BANK:41][G01461]び[BANK:40]になるでしょう[CTRL:70][CTRL:10]わかりました、[CTRL:5D]えいエスト[BANK:41]ファ[BANK:40]ーネ族は[CTRL:10]私が[BANK:41][G00480]正[BANK:40]を[BANK:41]宿[BANK:40]ってお[BANK:41][G00298][BANK:40]かりいたします[CTRL:70][CTRL:80]
+
+[00]
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

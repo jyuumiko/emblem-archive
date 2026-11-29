@@ -1,0 +1,18 @@
+[
+  {
+    "file": "/SLPS_031.77",
+    "header": {
+      "initial_pc": "0x8009add0",
+      "initial_gp": "0x0",
+      "load_address": "0x80010000",
+      "load_size": "0xbd000",
+      "data_address": "0x0",
+      "data_size": "0x0",
+      "bss_address": "0x0",
+      "bss_size": "0x0",
+      "stack_address": "0x801ffff0",
+      "stack_size": "0x0"
+    },
+    "marker": "Sony Computer Entertainment Inc. for Japan area"
+  }
+]

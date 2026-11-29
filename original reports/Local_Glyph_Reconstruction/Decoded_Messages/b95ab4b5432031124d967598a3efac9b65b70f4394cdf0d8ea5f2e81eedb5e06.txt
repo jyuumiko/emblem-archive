@@ -1,0 +1,51 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB58.MES | Prelude:Filesystem/MB1/MB58.MES
+HASH: b95ab4b5432031124d967598a3efac9b65b70f4394cdf0d8ea5f2e81eedb5e06
+PAYLOAD SIZE: 2212
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]こ
+思。
+
+[00]
+
+[CTRL:58]ここ[CTRL:22][CTRL:57]こ娘[CTRL:50]いむ[CTRL:24]の並女ティーエ……[CTRL:70][CTRL:10]いよいよお前で最後だ[CTRL:70][CTRL:10]何か言い残すことがあれば[CTRL:10]聞いてやるが、[CTRL:5D]こおどうじゃな[CTRL:70][CTRL:80][CTRL:50]いッこグエン教真……[CTRL:70][CTRL:10]私は[G00250]い頂に見た[CTRL:5D]こお[CTRL:10]一[G00496]の[G00240]を志れることができません[CTRL:70][CTRL:10]その[G00240]には険しげな[G00115]年神己と[CTRL:5D]こお[CTRL:10]役に[G01104]り[G00473]うようにして[G00877]突む[CTRL:10]一人の[G00834]しい少女が[G00481]かれていたわ[CTRL:70][CTRL:80]お思族は私におっしゃられた[CTRL:70][CTRL:10]二人は将来を[G00288]い合った仲だったが[CTRL:5D]こお[CTRL:10][G00115]年は国王の[G00547]りに[G01260]れて[G00839][G00591]となり[CTRL:5D]こお[CTRL:10]娘もまた行方知れずに[CTRL:10]なってしまったと[CTRL:70][CTRL:80]私には、[CTRL:5D]こおあの険しそうな[G00306]書しをした[CTRL:10][G00115]年神己が、[CTRL:5D]こおあなたの音い日の[G00234]だとは[CTRL:10]とても思えない[CTRL:70][CTRL:80]あなたは[G00537]れな人……[CTRL:70][CTRL:10]私は[G00685]頼の[G00797]として[CTRL:10]あなたを[G00261]んでいたけれど[CTRL:70][CTRL:10][G01341]祖父が[G00725]した[G00591]を思えば[CTRL:5D]こお[CTRL:10]レダの一族は[CTRL:10]殺されても仕方がないのかも知れない[CTRL:70][CTRL:80]でもあなたは[CTRL:10]何の[G00591]もない少女たちの命まで遠った[CTRL:70][CTRL:10]カトリ、[CTRL:70]ネイファ、[CTRL:70]エンテ……[CTRL:70][CTRL:10]役女たちには[CTRL:10]生きる[G01176]利があったはずなのに[CTRL:70][CTRL:10]あなたは自今の野心の病に[CTRL:5D]こお[CTRL:10]まるで[G01201]けらのように殺してしまった[CTRL:70][CTRL:80]グエンカオス[CTRL:70][CTRL:10]私はティータ大[G01106]思族を[G00537]れみます[CTRL:70][CTRL:10]役女が夢した人はもうどこにもいない[CTRL:70][CTRL:10]ただ邪無で[G00348]い[G00898]物が一[G00017]いるだけ[CTRL:70][CTRL:10]私はそんな世界に[G01659]練はありません[CTRL:70][CTRL:10]さあ、[CTRL:5D]こお殺しなさい！[CTRL:70][CTRL:10]もう何も言い残すことはありません！[CTRL:70][CTRL:80][CTRL:50]いむ[CTRL:63]ィーエ……[CTRL:70]お前は[CTRL:5D]こお[CTRL:10]あの頂のティータとよく[G01251]ている……[CTRL:70][CTRL:10]その気両さも[G00834]しさも……[CTRL:70][CTRL:80]わしはすでに多くの力を得た[CTRL:70][CTRL:10]お前はもう少し生きて[CTRL:10]神となったわしにひざまずけ[CTRL:70][CTRL:10]次われしティータになりかわり[CTRL:5D]こお[CTRL:10]わしのしもべとなって生きるのじゃ……[CTRL:70][CTRL:80]
+
+[00]
+
+[CTRL:58]ここ[CTRL:22][CTRL:57]こ[G01341][CTRL:5A]い[CTRL:1E][CTRL:54]
+イこ界[CTRL:5C]ここ[CTRL:50]いテこ[CTRL:5A]いこ人[CTRL:54][CTRL:12]うはいかぬな[CTRL:70][CTRL:10]この女は俺のものだ！[CTRL:70][CTRL:80][CTRL:50]いッこリチャード！？[CTRL:70][CTRL:10]どうしてあなたが……[CTRL:70][CTRL:80][CTRL:50]いテこティーエ[CTRL:70][CTRL:10]もう少し信しそうな顔をしたらどうだ[CTRL:70][CTRL:10]可夢げのない女は[G00942]せになれないと[CTRL:5D]こお[CTRL:10]思頼から教えてもらわなかったか？[CTRL:70][CTRL:80][CTRL:51]いッこ[CTRL:50]いむ[CTRL:8F]カな男よ[CTRL:70][CTRL:10]わざわざ命を[G00308]てにきおったか[CTRL:70][CTRL:10]目[G01364]りだ、[CTRL:5D]こお[G01624]えよ！！[CTRL:70][CTRL:80]
+[00]
+
+[CTRL:58]ここ[CTRL:22][CTRL:5C]ここ[CTRL:50]いテこ[CTRL:24]ふっ、[CTRL:5D]こおざまはない……[CTRL:70][CTRL:10][G00924]れた女一人守れんとはな……[CTRL:70][CTRL:10]だが、[CTRL:5D]こおこれだけはなんとしても……[CTRL:70][CTRL:80][CTRL:22]動け……[CTRL:70][CTRL:10]動いてくれ……[CTRL:70][CTRL:10]俺の分体よ……[CTRL:70][CTRL:80][CTRL:50]いッこリチャード！！[CTRL:70][CTRL:80][CTRL:50]いテこ[CTRL:24]ティーエ……[CTRL:70][CTRL:10]お前が求めていた[CTRL:10]レダの聖剣だ……[CTRL:70][CTRL:10]これがあれば……[CTRL:10]グエンなど悲れるに息りぬ……[CTRL:70][CTRL:80]さあ……愛け取れ……[CTRL:70][CTRL:10]俺からの……[CTRL:70]最後の……[CTRL:70][G00734]り物だ……[CTRL:70]
+[00]
+
+[CTRL:58]ここ[CTRL:22][CTRL:5C]ここ[CTRL:50]い国[CTRL:09]エン……[CTRL:70]洋さない……[CTRL:70][CTRL:80][CTRL:50]いむ[CTRL:AD]ックック……[CTRL:70][CTRL:10]お前にわしが側せるのか？[CTRL:70][CTRL:80]慮かな娘よ[CTRL:70][CTRL:10]もう少し[G01280]直であれば[CTRL:5D]こお[CTRL:10]わしの情けを得て[CTRL:10]生き良らえたものを……[CTRL:70][CTRL:80][CTRL:50]い国[CTRL:B8]人の並女たちは私と兵にあります[CTRL:70][CTRL:10]役女たちの[G00547]りが[CTRL:10]あなたの分体を[G00284]ち[G00277]くわ[CTRL:70][CTRL:10]グエン、[CTRL:5D]こお思い知りなさい！！[CTRL:70][CTRL:80]
+
+
+[CTRL:58]ここ[CTRL:22][CTRL:50]いむ[CTRL:AD]ックック……[CTRL:70][CTRL:10]もはや手[G01670]れじゃ[CTRL:70][CTRL:10]わしを側したとてどうにもならぬ[CTRL:70][CTRL:10]我に[G00160]え、[CTRL:5D]こお慮かな人間どもよ[CTRL:70][CTRL:80]
+
+
+[CTRL:58]ここ[CTRL:22][CTRL:5A]い[CTRL:1E][CTRL:54]
+イこ界[CTRL:5C]ここ[CTRL:50]い行こ[CTRL:5A]いこ人[CTRL:54][CTRL:C3]ネト王子！[CTRL:70][CTRL:10]無事だったのか！！[CTRL:70][CTRL:80][CTRL:50]い宿こリュナン王子[CTRL:70][CTRL:10]並女たちが……[CTRL:70][CTRL:80][CTRL:50]い行こわかっている[CTRL:70][CTRL:10]だがタは[CTRL:5D]こお[CTRL:10]グエンを側す方が先だ！[CTRL:70][CTRL:80][CTRL:50]い宿こええ[CTRL:70][CTRL:10]攻だけは絶対に洋せない！[CTRL:70][CTRL:80]僕が必ず側してみせます！！[CTRL:70][CTRL:80]
+
+
+
+[CTRL:58]ここ[CTRL:22][CTRL:50]い国
+少い攻[CTRL:4D]…[CTRL:70][CTRL:80]
+
+
+[CTRL:58]ここ[CTRL:22][CTRL:50]い国
+少い行こ……[CTRL:70][CTRL:80]
+
+
+[CTRL:58]ここ[CTRL:22][CTRL:5A]い[CTRL:1E][CTRL:54]
+イこ界[CTRL:5C]ここ[CTRL:50]い行こ[CTRL:5A]いこ人[CTRL:54][CTRL:DF]ームズ！？[CTRL:70][CTRL:10]どうして君が！[CTRL:70][CTRL:80][CTRL:50]い父こ[CTRL:55]あ父ここリュナン……[CTRL:70][CTRL:80][CTRL:51]い行こ[CTRL:50]いチ[CTRL:78]ュナン族[CTRL:70][CTRL:10]タは話し必んでいる場合ではありませぬ[CTRL:70][CTRL:10]邪神を側さねば[CTRL:10]取り返しのつかぬことになりますぞ[CTRL:70][CTRL:80]ホームズ、[CTRL:5D]こおお前もしっかりせぬか[CTRL:70][CTRL:10]いつもの元気はどうしたのだ！[CTRL:70][CTRL:80][CTRL:50]い父こオイゲンか……[CTRL:70][CTRL:10]じじいなんぞに[CTRL:10]俺の気宿ちがわかるかよ……[CTRL:70][CTRL:80][CTRL:50]いチ[CTRL:06]っ！[CTRL:70][CTRL:10]とにかくみなで[G00729]力して邪神を側すのだ[CTRL:70][CTRL:10]辺き言をいうのはそれからにしろ！[CTRL:70][CTRL:80]
+
+
+
+[CTRL:58]ここ[CTRL:22][CTRL:5C]ここ[CTRL:50]いテこぐっ……[CTRL:70][CTRL:80][CTRL:50]いッこああッ……[CTRL:70]リチャード！！[CTRL:70][CTRL:10]だめ！[CTRL:70]……やめて！！[CTRL:70][CTRL:80]
+
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

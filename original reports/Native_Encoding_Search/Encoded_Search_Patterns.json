@@ -1,0 +1,1486 @@
+[
+  {
+    "category": "FE64_Project",
+    "english": "Maiden of Darkness",
+    "japanese": "あんこくのみこ",
+    "pattern_hex": "00 40 01 2e 0a 08 19 20 0a",
+    "character_count": 7
+  },
+  {
+    "category": "FE64_Project",
+    "english": "Maiden of Darkness",
+    "japanese": "あんこくのみこ",
+    "pattern_hex": "01 2e 0a 08 19 20 0a",
+    "character_count": 7
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "00 40 6f 79 5d",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Marth",
+    "japanese": "マルス",
+    "pattern_hex": "6f 79 5d",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Roy",
+    "japanese": "ロイ",
+    "pattern_hex": "00 40 7b 52",
+    "character_count": 2
+  },
+  {
+    "category": "Characters",
+    "english": "Roy",
+    "japanese": "ロイ",
+    "pattern_hex": "7b 52",
+    "character_count": 2
+  },
+  {
+    "category": "Characters",
+    "english": "Karel",
+    "japanese": "カレル",
+    "pattern_hex": "00 40 56 7a 79",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Karel",
+    "japanese": "カレル",
+    "pattern_hex": "56 7a 79",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Eliwood",
+    "japanese": "エリウッド",
+    "pattern_hex": "00 40 54 78 53 98 8d",
+    "character_count": 5
+  },
+  {
+    "category": "Characters",
+    "english": "Eliwood",
+    "japanese": "エリウッド",
+    "pattern_hex": "54 78 53 98 8d",
+    "character_count": 5
+  },
+  {
+    "category": "Characters",
+    "english": "Bors",
+    "japanese": "ボールス",
+    "pattern_hex": "00 40 92 c8 79 5d",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Bors",
+    "japanese": "ボールス",
+    "pattern_hex": "92 c8 79 5d",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Raigh",
+    "japanese": "レイ",
+    "pattern_hex": "00 40 7a 52",
+    "character_count": 2
+  },
+  {
+    "category": "Characters",
+    "english": "Raigh",
+    "japanese": "レイ",
+    "pattern_hex": "7a 52",
+    "character_count": 2
+  },
+  {
+    "category": "Characters",
+    "english": "Ephraim",
+    "japanese": "エフラム",
+    "pattern_hex": "00 40 54 6c 77 71",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Ephraim",
+    "japanese": "エフラム",
+    "pattern_hex": "54 6c 77 71",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Merric",
+    "japanese": "マリク",
+    "pattern_hex": "00 40 6f 78 58",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Merric",
+    "japanese": "マリク",
+    "pattern_hex": "6f 78 58",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Caeda",
+    "japanese": "シーダ",
+    "pattern_hex": "00 40 5c c8 89",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Caeda",
+    "japanese": "シーダ",
+    "pattern_hex": "5c c8 89",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Tiki",
+    "japanese": "チキ",
+    "pattern_hex": "00 40 61 57",
+    "character_count": 2
+  },
+  {
+    "category": "Characters",
+    "english": "Tiki",
+    "japanese": "チキ",
+    "pattern_hex": "61 57",
+    "character_count": 2
+  },
+  {
+    "category": "Characters",
+    "english": "Camus",
+    "japanese": "カミュ",
+    "pattern_hex": "00 40 56 70 9a",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Camus",
+    "japanese": "カミュ",
+    "pattern_hex": "56 70 9a",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Minerva",
+    "japanese": "ミネルバ",
+    "pattern_hex": "00 40 70 68 79 8e",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Minerva",
+    "japanese": "ミネルバ",
+    "pattern_hex": "70 68 79 8e",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Gharnef",
+    "japanese": "ガーネフ",
+    "pattern_hex": "00 40 7f c8 68 6c",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Gharnef",
+    "japanese": "ガーネフ",
+    "pattern_hex": "7f c8 68 6c",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Medeus",
+    "japanese": "メディウス",
+    "pattern_hex": "00 40 72 8c 9d 53 5d",
+    "character_count": 5
+  },
+  {
+    "category": "Characters",
+    "english": "Medeus",
+    "japanese": "メディウス",
+    "pattern_hex": "72 8c 9d 53 5d",
+    "character_count": 5
+  },
+  {
+    "category": "Characters",
+    "english": "Alm",
+    "japanese": "アルム",
+    "pattern_hex": "00 40 51 79 71",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Alm",
+    "japanese": "アルム",
+    "pattern_hex": "51 79 71",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Celica",
+    "japanese": "セリカ",
+    "pattern_hex": "00 40 5e 78 56",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Celica",
+    "japanese": "セリカ",
+    "pattern_hex": "5e 78 56",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Sigurd",
+    "japanese": "シグルド",
+    "pattern_hex": "00 40 5c 81 79 8d",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Sigurd",
+    "japanese": "シグルド",
+    "pattern_hex": "5c 81 79 8d",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Seliph",
+    "japanese": "セリス",
+    "pattern_hex": "00 40 5e 78 5d",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Seliph",
+    "japanese": "セリス",
+    "pattern_hex": "5e 78 5d",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Leif",
+    "japanese": "リーフ",
+    "pattern_hex": "00 40 78 c8 6c",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Leif",
+    "japanese": "リーフ",
+    "pattern_hex": "78 c8 6c",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "00 40 6c 9d 7e",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Finn",
+    "japanese": "フィン",
+    "pattern_hex": "6c 9d 7e",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Quan",
+    "japanese": "キュアン",
+    "pattern_hex": "00 40 57 9a 51 7e",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Quan",
+    "japanese": "キュアン",
+    "pattern_hex": "57 9a 51 7e",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Deirdre",
+    "japanese": "ディアドラ",
+    "pattern_hex": "00 40 8c 9d 51 8d 77",
+    "character_count": 5
+  },
+  {
+    "category": "Characters",
+    "english": "Deirdre",
+    "japanese": "ディアドラ",
+    "pattern_hex": "8c 9d 51 8d 77",
+    "character_count": 5
+  },
+  {
+    "category": "Characters",
+    "english": "Julia",
+    "japanese": "ユリア",
+    "pattern_hex": "00 40 75 78 51",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Julia",
+    "japanese": "ユリア",
+    "pattern_hex": "75 78 51",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Julius",
+    "japanese": "ユリウス",
+    "pattern_hex": "00 40 75 78 53 5d",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Julius",
+    "japanese": "ユリウス",
+    "pattern_hex": "75 78 53 5d",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Arvis",
+    "japanese": "アルヴィス",
+    "pattern_hex": "00 40 51 79 a1 9d 5d",
+    "character_count": 5
+  },
+  {
+    "category": "Characters",
+    "english": "Arvis",
+    "japanese": "アルヴィス",
+    "pattern_hex": "51 79 a1 9d 5d",
+    "character_count": 5
+  },
+  {
+    "category": "Characters",
+    "english": "Lewyn",
+    "japanese": "レヴィン",
+    "pattern_hex": "00 40 7a a1 9d 7e",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Lewyn",
+    "japanese": "レヴィン",
+    "pattern_hex": "7a a1 9d 7e",
+    "character_count": 4
+  },
+  {
+    "category": "Characters",
+    "english": "Nanna",
+    "japanese": "ナンナ",
+    "pattern_hex": "00 40 65 7e 65",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Nanna",
+    "japanese": "ナンナ",
+    "pattern_hex": "65 7e 65",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Ced",
+    "japanese": "セティ",
+    "pattern_hex": "00 40 5e 63 9d",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Ced",
+    "japanese": "セティ",
+    "pattern_hex": "5e 63 9d",
+    "character_count": 3
+  },
+  {
+    "category": "Characters",
+    "english": "Brigid",
+    "japanese": "ブリギッド",
+    "pattern_hex": "00 40 90 78 80 98 8d",
+    "character_count": 5
+  },
+  {
+    "category": "Characters",
+    "english": "Brigid",
+    "japanese": "ブリギッド",
+    "pattern_hex": "90 78 80 98 8d",
+    "character_count": 5
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Mercurius",
+    "japanese": "メリクル",
+    "pattern_hex": "00 40 72 78 58 79",
+    "character_count": 4
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Mercurius",
+    "japanese": "メリクル",
+    "pattern_hex": "72 78 58 79",
+    "character_count": 4
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Gradivus",
+    "japanese": "グラディウス",
+    "pattern_hex": "00 40 81 77 8c 9d 53 5d",
+    "character_count": 6
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Gradivus",
+    "japanese": "グラディウス",
+    "pattern_hex": "81 77 8c 9d 53 5d",
+    "character_count": 6
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Parthia",
+    "japanese": "パルティア",
+    "pattern_hex": "00 40 93 79 63 9d 51",
+    "character_count": 5
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Parthia",
+    "japanese": "パルティア",
+    "pattern_hex": "93 79 63 9d 51",
+    "character_count": 5
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Tyrfing",
+    "japanese": "ティルフィング",
+    "pattern_hex": "00 40 63 9d 79 6c 9d 7e 81",
+    "character_count": 7
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Tyrfing",
+    "japanese": "ティルフィング",
+    "pattern_hex": "63 9d 79 6c 9d 7e 81",
+    "character_count": 7
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Mystletainn",
+    "japanese": "ミストルティン",
+    "pattern_hex": "00 40 70 5d 64 79 63 9d 7e",
+    "character_count": 7
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Mystletainn",
+    "japanese": "ミストルティン",
+    "pattern_hex": "70 5d 64 79 63 9d 7e",
+    "character_count": 7
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Balmung",
+    "japanese": "バルムンク",
+    "pattern_hex": "00 40 8e 79 71 7e 58",
+    "character_count": 5
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Balmung",
+    "japanese": "バルムンク",
+    "pattern_hex": "8e 79 71 7e 58",
+    "character_count": 5
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Gae Bolg",
+    "japanese": "ゲイボルグ",
+    "pattern_hex": "00 40 82 52 92 79 81",
+    "character_count": 5
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Gae Bolg",
+    "japanese": "ゲイボルグ",
+    "pattern_hex": "82 52 92 79 81",
+    "character_count": 5
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Gungnir",
+    "japanese": "グングニル",
+    "pattern_hex": "00 40 81 7e 81 66 79",
+    "character_count": 5
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Gungnir",
+    "japanese": "グングニル",
+    "pattern_hex": "81 7e 81 66 79",
+    "character_count": 5
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Yewfelle",
+    "japanese": "イチイバル",
+    "pattern_hex": "00 40 52 61 52 8e 79",
+    "character_count": 5
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Yewfelle",
+    "japanese": "イチイバル",
+    "pattern_hex": "52 61 52 8e 79",
+    "character_count": 5
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Helswath",
+    "japanese": "スワンチカ",
+    "pattern_hex": "00 40 5d 7c 7e 61 56",
+    "character_count": 5
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Helswath",
+    "japanese": "スワンチカ",
+    "pattern_hex": "5d 7c 7e 61 56",
+    "character_count": 5
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Naga",
+    "japanese": "ナーガ",
+    "pattern_hex": "00 40 65 c8 7f",
+    "character_count": 3
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Naga",
+    "japanese": "ナーガ",
+    "pattern_hex": "65 c8 7f",
+    "character_count": 3
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Loptyr",
+    "japanese": "ロプトウス",
+    "pattern_hex": "00 40 7b 95 64 53 5d",
+    "character_count": 5
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Loptyr",
+    "japanese": "ロプトウス",
+    "pattern_hex": "7b 95 64 53 5d",
+    "character_count": 5
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Mjolnir",
+    "japanese": "トールハンマー",
+    "pattern_hex": "00 40 64 c8 79 6a 7e 6f c8",
+    "character_count": 7
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Mjolnir",
+    "japanese": "トールハンマー",
+    "pattern_hex": "64 c8 79 6a 7e 6f c8",
+    "character_count": 7
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Aura",
+    "japanese": "オーラ",
+    "pattern_hex": "00 40 55 c8 77",
+    "character_count": 3
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Aura",
+    "japanese": "オーラ",
+    "pattern_hex": "55 c8 77",
+    "character_count": 3
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Starlight",
+    "japanese": "スターライト",
+    "pattern_hex": "00 40 5d 60 c8 77 52 64",
+    "character_count": 6
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Starlight",
+    "japanese": "スターライト",
+    "pattern_hex": "5d 60 c8 77 52 64",
+    "character_count": 6
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Nosferatu",
+    "japanese": "リザイア",
+    "pattern_hex": "00 40 78 84 52 51",
+    "character_count": 4
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Nosferatu",
+    "japanese": "リザイア",
+    "pattern_hex": "78 84 52 51",
+    "character_count": 4
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Aum",
+    "japanese": "オーム",
+    "pattern_hex": "00 40 55 c8 71",
+    "character_count": 3
+  },
+  {
+    "category": "Legendary_Weapons",
+    "english": "Aum",
+    "japanese": "オーム",
+    "pattern_hex": "55 c8 71",
+    "character_count": 3
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Brave Sword",
+    "japanese": "ゆうしゃの剣",
+    "pattern_hex": "00 40 25 03 0c 49 19 f3",
+    "character_count": 6
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Brave Sword",
+    "japanese": "ゆうしゃの剣",
+    "pattern_hex": "25 03 0c 49 19 f3",
+    "character_count": 6
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Brave Sword",
+    "japanese": "ゆうしゃのけん",
+    "pattern_hex": "00 40 25 03 0c 49 19 09 2e",
+    "character_count": 7
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Brave Sword",
+    "japanese": "ゆうしゃのけん",
+    "pattern_hex": "25 03 0c 49 19 09 2e",
+    "character_count": 7
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Killing Edge",
+    "japanese": "キルソード",
+    "pattern_hex": "00 40 57 79 5f c8 8d",
+    "character_count": 5
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Killing Edge",
+    "japanese": "キルソード",
+    "pattern_hex": "57 79 5f c8 8d",
+    "character_count": 5
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Thief Sword",
+    "japanese": "とうぞくのけん",
+    "pattern_hex": "00 40 14 03 38 08 19 09 2e",
+    "character_count": 7
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Thief Sword",
+    "japanese": "とうぞくのけん",
+    "pattern_hex": "14 03 38 08 19 09 2e",
+    "character_count": 7
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Master Sword",
+    "japanese": "マスターソード",
+    "pattern_hex": "00 40 6f 5d 60 c8 5f c8 8d",
+    "character_count": 7
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Master Sword",
+    "japanese": "マスターソード",
+    "pattern_hex": "6f 5d 60 c8 5f c8 8d",
+    "character_count": 7
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Armorslayer",
+    "japanese": "アーマーキラー",
+    "pattern_hex": "00 40 51 c8 6f c8 57 77 c8",
+    "character_count": 7
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Armorslayer",
+    "japanese": "アーマーキラー",
+    "pattern_hex": "51 c8 6f c8 57 77 c8",
+    "character_count": 7
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Dragon Killer",
+    "japanese": "ドラゴンキラー",
+    "pattern_hex": "00 40 8d 77 83 7e 57 77 c8",
+    "character_count": 7
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Dragon Killer",
+    "japanese": "ドラゴンキラー",
+    "pattern_hex": "8d 77 83 7e 57 77 c8",
+    "character_count": 7
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Rapier",
+    "japanese": "レイピア",
+    "pattern_hex": "00 40 7a 52 94 51",
+    "character_count": 4
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Rapier",
+    "japanese": "レイピア",
+    "pattern_hex": "7a 52 94 51",
+    "character_count": 4
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Light Brand",
+    "japanese": "ひかりの剣",
+    "pattern_hex": "00 40 1b 06 28 19 f3",
+    "character_count": 5
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Light Brand",
+    "japanese": "ひかりの剣",
+    "pattern_hex": "1b 06 28 19 f3",
+    "character_count": 5
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Light Brand",
+    "japanese": "光の剣",
+    "pattern_hex": "00 40 f9 19 f3",
+    "character_count": 3
+  },
+  {
+    "category": "Common_Weapons",
+    "english": "Light Brand",
+    "japanese": "光の剣",
+    "pattern_hex": "f9 19 f3",
+    "character_count": 3
+  },
+  {
+    "category": "Artefacts",
+    "english": "Fire Emblem",
+    "japanese": "ほのおのもんしょう",
+    "pattern_hex": "00 40 1e 19 05 19 23 2e 0c 4b 03",
+    "character_count": 9
+  },
+  {
+    "category": "Artefacts",
+    "english": "Fire Emblem",
+    "japanese": "ほのおのもんしょう",
+    "pattern_hex": "1e 19 05 19 23 2e 0c 4b 03",
+    "character_count": 9
+  },
+  {
+    "category": "Artefacts",
+    "english": "Emblem",
+    "japanese": "エムブレム",
+    "pattern_hex": "00 40 54 71 90 7a 71",
+    "character_count": 5
+  },
+  {
+    "category": "Artefacts",
+    "english": "Emblem",
+    "japanese": "エムブレム",
+    "pattern_hex": "54 71 90 7a 71",
+    "character_count": 5
+  },
+  {
+    "category": "Artefacts",
+    "english": "Emblem",
+    "japanese": "エンブレム",
+    "pattern_hex": "00 40 54 7e 90 7a 71",
+    "character_count": 5
+  },
+  {
+    "category": "Artefacts",
+    "english": "Emblem",
+    "japanese": "エンブレム",
+    "pattern_hex": "54 7e 90 7a 71",
+    "character_count": 5
+  },
+  {
+    "category": "Artefacts",
+    "english": "Shield of Seals",
+    "japanese": "ふういんのたて",
+    "pattern_hex": "00 40 1c 03 02 2e 19 10 13",
+    "character_count": 7
+  },
+  {
+    "category": "Artefacts",
+    "english": "Shield of Seals",
+    "japanese": "ふういんのたて",
+    "pattern_hex": "1c 03 02 2e 19 10 13",
+    "character_count": 7
+  },
+  {
+    "category": "Artefacts",
+    "english": "Star Orb",
+    "japanese": "ほしのオーブ",
+    "pattern_hex": "00 40 1e 0c 19 55 c8 90",
+    "character_count": 6
+  },
+  {
+    "category": "Artefacts",
+    "english": "Star Orb",
+    "japanese": "ほしのオーブ",
+    "pattern_hex": "1e 0c 19 55 c8 90",
+    "character_count": 6
+  },
+  {
+    "category": "Artefacts",
+    "english": "Light Orb",
+    "japanese": "光のオーブ",
+    "pattern_hex": "00 40 f9 19 55 c8 90",
+    "character_count": 5
+  },
+  {
+    "category": "Artefacts",
+    "english": "Light Orb",
+    "japanese": "光のオーブ",
+    "pattern_hex": "f9 19 55 c8 90",
+    "character_count": 5
+  },
+  {
+    "category": "Artefacts",
+    "english": "Light Orb",
+    "japanese": "ひかりのオーブ",
+    "pattern_hex": "00 40 1b 06 28 19 55 c8 90",
+    "character_count": 7
+  },
+  {
+    "category": "Artefacts",
+    "english": "Light Orb",
+    "japanese": "ひかりのオーブ",
+    "pattern_hex": "1b 06 28 19 55 c8 90",
+    "character_count": 7
+  },
+  {
+    "category": "Artefacts",
+    "english": "Earth Orb",
+    "japanese": "だいちのオーブ",
+    "pattern_hex": "00 40 39 02 11 19 55 c8 90",
+    "character_count": 7
+  },
+  {
+    "category": "Artefacts",
+    "english": "Earth Orb",
+    "japanese": "だいちのオーブ",
+    "pattern_hex": "39 02 11 19 55 c8 90",
+    "character_count": 7
+  },
+  {
+    "category": "Artefacts",
+    "english": "Life Orb",
+    "japanese": "いのちのオーブ",
+    "pattern_hex": "00 40 02 19 11 19 55 c8 90",
+    "character_count": 7
+  },
+  {
+    "category": "Artefacts",
+    "english": "Life Orb",
+    "japanese": "いのちのオーブ",
+    "pattern_hex": "02 19 11 19 55 c8 90",
+    "character_count": 7
+  },
+  {
+    "category": "Artefacts",
+    "english": "Dark Orb",
+    "japanese": "やみのオーブ",
+    "pattern_hex": "00 40 24 20 19 55 c8 90",
+    "character_count": 6
+  },
+  {
+    "category": "Artefacts",
+    "english": "Dark Orb",
+    "japanese": "やみのオーブ",
+    "pattern_hex": "24 20 19 55 c8 90",
+    "character_count": 6
+  },
+  {
+    "category": "Artefacts",
+    "english": "Crusader Scroll",
+    "japanese": "せいせんしのしょ",
+    "pattern_hex": "00 40 0e 02 0e 2e 0c 19 0c 4b",
+    "character_count": 8
+  },
+  {
+    "category": "Artefacts",
+    "english": "Crusader Scroll",
+    "japanese": "せいせんしのしょ",
+    "pattern_hex": "0e 02 0e 2e 0c 19 0c 4b",
+    "character_count": 8
+  },
+  {
+    "category": "Artefacts",
+    "english": "Knight Proof",
+    "japanese": "ナイトプルフ",
+    "pattern_hex": "00 40 65 52 64 95 79 6c",
+    "character_count": 6
+  },
+  {
+    "category": "Artefacts",
+    "english": "Knight Proof",
+    "japanese": "ナイトプルフ",
+    "pattern_hex": "65 52 64 95 79 6c",
+    "character_count": 6
+  },
+  {
+    "category": "Artefacts",
+    "english": "Master Proof",
+    "japanese": "マスタープルフ",
+    "pattern_hex": "00 40 6f 5d 60 c8 95 79 6c",
+    "character_count": 7
+  },
+  {
+    "category": "Artefacts",
+    "english": "Master Proof",
+    "japanese": "マスタープルフ",
+    "pattern_hex": "6f 5d 60 c8 95 79 6c",
+    "character_count": 7
+  },
+  {
+    "category": "Artefacts",
+    "english": "Silver Card",
+    "japanese": "シルバーカード",
+    "pattern_hex": "00 40 5c 79 8e c8 56 c8 8d",
+    "character_count": 7
+  },
+  {
+    "category": "Artefacts",
+    "english": "Silver Card",
+    "japanese": "シルバーカード",
+    "pattern_hex": "5c 79 8e c8 56 c8 8d",
+    "character_count": 7
+  },
+  {
+    "category": "Artefacts",
+    "english": "Member Card",
+    "japanese": "メンバーカード",
+    "pattern_hex": "00 40 72 7e 8e c8 56 c8 8d",
+    "character_count": 7
+  },
+  {
+    "category": "Artefacts",
+    "english": "Member Card",
+    "japanese": "メンバーカード",
+    "pattern_hex": "72 7e 8e c8 56 c8 8d",
+    "character_count": 7
+  },
+  {
+    "category": "Locations",
+    "english": "Archanea",
+    "japanese": "アカネイア",
+    "pattern_hex": "00 40 51 56 68 52 51",
+    "character_count": 5
+  },
+  {
+    "category": "Locations",
+    "english": "Archanea",
+    "japanese": "アカネイア",
+    "pattern_hex": "51 56 68 52 51",
+    "character_count": 5
+  },
+  {
+    "category": "Locations",
+    "english": "Altea",
+    "japanese": "アリティア",
+    "pattern_hex": "00 40 51 78 63 9d 51",
+    "character_count": 5
+  },
+  {
+    "category": "Locations",
+    "english": "Altea",
+    "japanese": "アリティア",
+    "pattern_hex": "51 78 63 9d 51",
+    "character_count": 5
+  },
+  {
+    "category": "Locations",
+    "english": "Dolhr",
+    "japanese": "ドルーア",
+    "pattern_hex": "00 40 8d 79 c8 51",
+    "character_count": 4
+  },
+  {
+    "category": "Locations",
+    "english": "Dolhr",
+    "japanese": "ドルーア",
+    "pattern_hex": "8d 79 c8 51",
+    "character_count": 4
+  },
+  {
+    "category": "Locations",
+    "english": "Valentia",
+    "japanese": "バレンシア",
+    "pattern_hex": "00 40 8e 7a 7e 5c 51",
+    "character_count": 5
+  },
+  {
+    "category": "Locations",
+    "english": "Valentia",
+    "japanese": "バレンシア",
+    "pattern_hex": "8e 7a 7e 5c 51",
+    "character_count": 5
+  },
+  {
+    "category": "Locations",
+    "english": "Jugdral",
+    "japanese": "ユグドラル",
+    "pattern_hex": "00 40 75 81 8d 77 79",
+    "character_count": 5
+  },
+  {
+    "category": "Locations",
+    "english": "Jugdral",
+    "japanese": "ユグドラル",
+    "pattern_hex": "75 81 8d 77 79",
+    "character_count": 5
+  },
+  {
+    "category": "Locations",
+    "english": "Grannvale",
+    "japanese": "グランベル",
+    "pattern_hex": "00 40 81 77 7e 91 79",
+    "character_count": 5
+  },
+  {
+    "category": "Locations",
+    "english": "Grannvale",
+    "japanese": "グランベル",
+    "pattern_hex": "81 77 7e 91 79",
+    "character_count": 5
+  },
+  {
+    "category": "Locations",
+    "english": "Leonster",
+    "japanese": "レンスター",
+    "pattern_hex": "00 40 7a 7e 5d 60 c8",
+    "character_count": 5
+  },
+  {
+    "category": "Locations",
+    "english": "Leonster",
+    "japanese": "レンスター",
+    "pattern_hex": "7a 7e 5d 60 c8",
+    "character_count": 5
+  },
+  {
+    "category": "Locations",
+    "english": "Thracia",
+    "japanese": "トラキア",
+    "pattern_hex": "00 40 64 77 57 51",
+    "character_count": 4
+  },
+  {
+    "category": "Locations",
+    "english": "Thracia",
+    "japanese": "トラキア",
+    "pattern_hex": "64 77 57 51",
+    "character_count": 4
+  },
+  {
+    "category": "Locations",
+    "english": "Isaach",
+    "japanese": "イザーク",
+    "pattern_hex": "00 40 52 84 c8 58",
+    "character_count": 4
+  },
+  {
+    "category": "Locations",
+    "english": "Isaach",
+    "japanese": "イザーク",
+    "pattern_hex": "52 84 c8 58",
+    "character_count": 4
+  },
+  {
+    "category": "Locations",
+    "english": "Silesse",
+    "japanese": "シレジア",
+    "pattern_hex": "00 40 5c 7a 85 51",
+    "character_count": 4
+  },
+  {
+    "category": "Locations",
+    "english": "Silesse",
+    "japanese": "シレジア",
+    "pattern_hex": "5c 7a 85 51",
+    "character_count": 4
+  },
+  {
+    "category": "Locations",
+    "english": "Agustria",
+    "japanese": "アグストリア",
+    "pattern_hex": "00 40 51 81 5d 64 78 51",
+    "character_count": 6
+  },
+  {
+    "category": "Locations",
+    "english": "Agustria",
+    "japanese": "アグストリア",
+    "pattern_hex": "51 81 5d 64 78 51",
+    "character_count": 6
+  },
+  {
+    "category": "Locations",
+    "english": "Verdane",
+    "japanese": "ヴェルダン",
+    "pattern_hex": "00 40 a1 9f 79 89 7e",
+    "character_count": 5
+  },
+  {
+    "category": "Locations",
+    "english": "Verdane",
+    "japanese": "ヴェルダン",
+    "pattern_hex": "a1 9f 79 89 7e",
+    "character_count": 5
+  },
+  {
+    "category": "Locations",
+    "english": "Elibe",
+    "japanese": "エレブ",
+    "pattern_hex": "00 40 54 7a 90",
+    "character_count": 3
+  },
+  {
+    "category": "Locations",
+    "english": "Elibe",
+    "japanese": "エレブ",
+    "pattern_hex": "54 7a 90",
+    "character_count": 3
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Divine Dragon",
+    "japanese": "神竜",
+    "pattern_hex": "00 41 03 13",
+    "character_count": 2
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Divine Dragon",
+    "japanese": "神竜",
+    "pattern_hex": "03 13",
+    "character_count": 2
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Divine Dragon",
+    "japanese": "しんりゅう",
+    "pattern_hex": "00 40 0c 2e 28 4a 03",
+    "character_count": 5
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Divine Dragon",
+    "japanese": "しんりゅう",
+    "pattern_hex": "0c 2e 28 4a 03",
+    "character_count": 5
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Dark Dragon",
+    "japanese": "あんこくりゅう",
+    "pattern_hex": "00 40 01 2e 0a 08 28 4a 03",
+    "character_count": 7
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Dark Dragon",
+    "japanese": "あんこくりゅう",
+    "pattern_hex": "01 2e 0a 08 28 4a 03",
+    "character_count": 7
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Earth Dragon",
+    "japanese": "ちりゅう",
+    "pattern_hex": "00 40 11 28 4a 03",
+    "character_count": 4
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Earth Dragon",
+    "japanese": "ちりゅう",
+    "pattern_hex": "11 28 4a 03",
+    "character_count": 4
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Evil Dragon",
+    "japanese": "じゃりゅう",
+    "pattern_hex": "00 40 35 49 28 4a 03",
+    "character_count": 5
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Evil Dragon",
+    "japanese": "じゃりゅう",
+    "pattern_hex": "35 49 28 4a 03",
+    "character_count": 5
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Dragon Tribe",
+    "japanese": "りゅうぞく",
+    "pattern_hex": "00 40 28 4a 03 38 08",
+    "character_count": 5
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Dragon Tribe",
+    "japanese": "りゅうぞく",
+    "pattern_hex": "28 4a 03 38 08",
+    "character_count": 5
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Dragon Stone",
+    "japanese": "りゅうせき",
+    "pattern_hex": "00 40 28 4a 03 0e 07",
+    "character_count": 5
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Dragon Stone",
+    "japanese": "りゅうせき",
+    "pattern_hex": "28 4a 03 0e 07",
+    "character_count": 5
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Holy Blood",
+    "japanese": "せいなるち",
+    "pattern_hex": "00 40 0e 02 15 29 11",
+    "character_count": 5
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Holy Blood",
+    "japanese": "せいなるち",
+    "pattern_hex": "0e 02 15 29 11",
+    "character_count": 5
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Twelve Crusaders",
+    "japanese": "じゅうにせいせんし",
+    "pattern_hex": "00 40 35 4a 03 16 0e 02 0e 2e 0c",
+    "character_count": 9
+  },
+  {
+    "category": "Dragon_Mythology",
+    "english": "Twelve Crusaders",
+    "japanese": "じゅうにせいせんし",
+    "pattern_hex": "35 4a 03 16 0e 02 0e 2e 0c",
+    "character_count": 9
+  },
+  {
+    "category": "Skills",
+    "english": "Sol",
+    "japanese": "たいようけん",
+    "pattern_hex": "00 40 10 02 26 03 09 2e",
+    "character_count": 6
+  },
+  {
+    "category": "Skills",
+    "english": "Sol",
+    "japanese": "たいようけん",
+    "pattern_hex": "10 02 26 03 09 2e",
+    "character_count": 6
+  },
+  {
+    "category": "Skills",
+    "english": "Luna",
+    "japanese": "げっこうけん",
+    "pattern_hex": "00 40 32 48 0a 03 09 2e",
+    "character_count": 6
+  },
+  {
+    "category": "Skills",
+    "english": "Luna",
+    "japanese": "げっこうけん",
+    "pattern_hex": "32 48 0a 03 09 2e",
+    "character_count": 6
+  },
+  {
+    "category": "Skills",
+    "english": "Astra",
+    "japanese": "りゅうせいけん",
+    "pattern_hex": "00 40 28 4a 03 0e 02 09 2e",
+    "character_count": 7
+  },
+  {
+    "category": "Skills",
+    "english": "Astra",
+    "japanese": "りゅうせいけん",
+    "pattern_hex": "28 4a 03 0e 02 09 2e",
+    "character_count": 7
+  },
+  {
+    "category": "Skills",
+    "english": "Pursuit",
+    "japanese": "ついげき",
+    "pattern_hex": "00 40 12 02 32 07",
+    "character_count": 4
+  },
+  {
+    "category": "Skills",
+    "english": "Pursuit",
+    "japanese": "ついげき",
+    "pattern_hex": "12 02 32 07",
+    "character_count": 4
+  },
+  {
+    "category": "Skills",
+    "english": "Nihil",
+    "japanese": "みきり",
+    "pattern_hex": "00 40 20 07 28",
+    "character_count": 3
+  },
+  {
+    "category": "Skills",
+    "english": "Nihil",
+    "japanese": "みきり",
+    "pattern_hex": "20 07 28",
+    "character_count": 3
+  },
+  {
+    "category": "Skills",
+    "english": "Wrath",
+    "japanese": "いかり",
+    "pattern_hex": "00 40 02 06 28",
+    "character_count": 3
+  },
+  {
+    "category": "Skills",
+    "english": "Wrath",
+    "japanese": "いかり",
+    "pattern_hex": "02 06 28",
+    "character_count": 3
+  },
+  {
+    "category": "Skills",
+    "english": "Adept",
+    "japanese": "れんぞく",
+    "pattern_hex": "00 40 2a 2e 38 08",
+    "character_count": 4
+  },
+  {
+    "category": "Skills",
+    "english": "Adept",
+    "japanese": "れんぞく",
+    "pattern_hex": "2a 2e 38 08",
+    "character_count": 4
+  },
+  {
+    "category": "Skills",
+    "english": "Charisma",
+    "japanese": "カリスマ",
+    "pattern_hex": "00 40 56 78 5d 6f",
+    "character_count": 4
+  },
+  {
+    "category": "Skills",
+    "english": "Charisma",
+    "japanese": "カリスマ",
+    "pattern_hex": "56 78 5d 6f",
+    "character_count": 4
+  },
+  {
+    "category": "Skills",
+    "english": "Steal",
+    "japanese": "ぬすむ",
+    "pattern_hex": "00 40 17 0d 21",
+    "character_count": 3
+  },
+  {
+    "category": "Skills",
+    "english": "Steal",
+    "japanese": "ぬすむ",
+    "pattern_hex": "17 0d 21",
+    "character_count": 3
+  },
+  {
+    "category": "Development",
+    "english": "Nintendo",
+    "japanese": "にんてんどう",
+    "pattern_hex": "00 40 16 2e 13 2e 3d 03",
+    "character_count": 6
+  },
+  {
+    "category": "Development",
+    "english": "Nintendo",
+    "japanese": "にんてんどう",
+    "pattern_hex": "16 2e 13 2e 3d 03",
+    "character_count": 6
+  },
+  {
+    "category": "Development",
+    "english": "Intelligent Systems",
+    "japanese": "インテリジェントシステムズ",
+    "pattern_hex": "00 40 52 7e 63 78 85 9f 7e 64 5c 5d 63 71 86",
+    "character_count": 13
+  },
+  {
+    "category": "Development",
+    "english": "Intelligent Systems",
+    "japanese": "インテリジェントシステムズ",
+    "pattern_hex": "52 7e 63 78 85 9f 7e 64 5c 5d 63 71 86",
+    "character_count": 13
+  },
+  {
+    "category": "Development",
+    "english": "Shozo Kaga",
+    "japanese": "かがしょうぞう",
+    "pattern_hex": "00 40 06 2f 0c 4b 03 38 03",
+    "character_count": 7
+  },
+  {
+    "category": "Development",
+    "english": "Shozo Kaga",
+    "japanese": "かがしょうぞう",
+    "pattern_hex": "06 2f 0c 4b 03 38 03",
+    "character_count": 7
+  }
+]

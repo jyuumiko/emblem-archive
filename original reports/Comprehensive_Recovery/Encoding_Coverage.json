@@ -1,0 +1,2144 @@
+[
+  {
+    "category": "Archanea",
+    "japanese": "マルス",
+    "english": "Marth",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6f 79 5d",
+      "6f 79 5d"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "チェイニー",
+    "english": "Xane",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 61 9f 52 66 c8",
+      "61 9f 52 66 c8"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "ジェイク",
+    "english": "Jake",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 85 9f 52 58",
+      "85 9f 52 58"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "アンナ",
+    "english": "Anna",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 7e 65",
+      "51 7e 65"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "ナーガ",
+    "english": "Naga",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 65 c8 7f",
+      "65 c8 7f"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "チキ",
+    "english": "Tiki",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 61 57",
+      "61 57"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "ガトー",
+    "english": "Gotoh",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7f 64 c8",
+      "7f 64 c8"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "バヌトゥ",
+    "english": "Bantu",
+    "missing_characters": "ゥ",
+    "patterns": []
+  },
+  {
+    "category": "Archanea",
+    "japanese": "メディウス",
+    "english": "Medeus",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 72 8c 9d 53 5d",
+      "72 8c 9d 53 5d"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "ガーネフ",
+    "english": "Gharnef",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7f c8 68 6c",
+      "7f c8 68 6c"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "アカネイア",
+    "english": "Archanea",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 56 68 52 51",
+      "51 56 68 52 51"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "マムクート",
+    "english": "Manakete",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6f 71 58 c8 64",
+      "6f 71 58 c8 64"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "アリティア",
+    "english": "Altea",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 78 63 9d 51",
+      "51 78 63 9d 51"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "アンリ",
+    "english": "Anri",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 7e 78",
+      "51 7e 78"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "アルテミス",
+    "english": "Artemis",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 79 63 70 5d",
+      "51 79 63 70 5d"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "カミュ",
+    "english": "Camus",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 56 70 9a",
+      "56 70 9a"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "シリウス",
+    "english": "Sirius",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 5c 78 53 5d",
+      "5c 78 53 5d"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "ミネルバ",
+    "english": "Minerva",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 70 68 79 8e",
+      "70 68 79 8e"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "ミシェイル",
+    "english": "Michalis",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 70 5c 9f 52 79",
+      "70 5c 9f 52 79"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "ファルシオン",
+    "english": "Falchion",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6c 9c 79 5c 55 7e",
+      "6c 9c 79 5c 55 7e"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "スターライト",
+    "english": "Starlight",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 5d 60 c8 77 52 64",
+      "5d 60 c8 77 52 64"
+    ]
+  },
+  {
+    "category": "Archanea",
+    "japanese": "封印の盾",
+    "english": "Shield of Seals",
+    "missing_characters": "封印盾",
+    "patterns": []
+  },
+  {
+    "category": "Archanea",
+    "japanese": "星のオーブ",
+    "english": "Starsphere",
+    "missing_characters": "星",
+    "patterns": []
+  },
+  {
+    "category": "Archanea",
+    "japanese": "光のオーブ",
+    "english": "Lightsphere",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 f9 19 55 c8 90",
+      "f9 19 55 c8 90"
+    ]
+  },
+  {
+    "category": "Gaiden",
+    "japanese": "アルム",
+    "english": "Alm",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 79 71",
+      "51 79 71"
+    ]
+  },
+  {
+    "category": "Gaiden",
+    "japanese": "セリカ",
+    "english": "Celica",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 5e 78 56",
+      "5e 78 56"
+    ]
+  },
+  {
+    "category": "Gaiden",
+    "japanese": "ソフィア",
+    "english": "Zofia",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 5f 6c 9d 51",
+      "5f 6c 9d 51"
+    ]
+  },
+  {
+    "category": "Gaiden",
+    "japanese": "リゲル",
+    "english": "Rigel",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 78 82 79",
+      "78 82 79"
+    ]
+  },
+  {
+    "category": "Gaiden",
+    "japanese": "ドーマ",
+    "english": "Duma",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 8d c8 6f",
+      "8d c8 6f"
+    ]
+  },
+  {
+    "category": "Gaiden",
+    "japanese": "ミラ",
+    "english": "Mila",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 70 77",
+      "70 77"
+    ]
+  },
+  {
+    "category": "Gaiden",
+    "japanese": "バレンシア",
+    "english": "Valentia",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 8e 7a 7e 5c 51",
+      "8e 7a 7e 5c 51"
+    ]
+  },
+  {
+    "category": "Gaiden",
+    "japanese": "ジーク",
+    "english": "Zeke",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 85 c8 58",
+      "85 c8 58"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "レヴィン",
+    "english": "Lewyn",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7a a1 9d 7e",
+      "7a a1 9d 7e"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "レビン",
+    "english": "Lewyn variant",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7a 8f 7e",
+      "7a 8f 7e"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "フォルセティ",
+    "english": "Forseti",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6c a0 79 5e 63 9d",
+      "6c a0 79 5e 63 9d"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "セティ",
+    "english": "Ced",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 5e 63 9d",
+      "5e 63 9d"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "シレジア",
+    "english": "Silesse",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 5c 7a 85 51",
+      "5c 7a 85 51"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "ユグドラル",
+    "english": "Jugdral",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 75 81 8d 77 79",
+      "75 81 8d 77 79"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "ユグディ",
+    "english": "Jugudi",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 75 81 8c 9d",
+      "75 81 8c 9d"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "ユグド",
+    "english": "Jugd",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 75 81 8d",
+      "75 81 8d"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "シグルド",
+    "english": "Sigurd",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 5c 81 79 8d",
+      "5c 81 79 8d"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "セリス",
+    "english": "Seliph",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 5e 78 5d",
+      "5e 78 5d"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "アルヴィス",
+    "english": "Arvis",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 79 a1 9d 5d",
+      "51 79 a1 9d 5d"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "ディアドラ",
+    "english": "Deirdre",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 8c 9d 51 8d 77",
+      "8c 9d 51 8d 77"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "ユリウス",
+    "english": "Julius",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 75 78 53 5d",
+      "75 78 53 5d"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "ジュリアス",
+    "english": "Julius variant",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 85 9a 78 51 5d",
+      "85 9a 78 51 5d"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "ロプトウス",
+    "english": "Loptyr",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7b 95 64 53 5d",
+      "7b 95 64 53 5d"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "ティルフィング",
+    "english": "Tyrfing",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 63 9d 79 6c 9d 7e 81",
+      "63 9d 79 6c 9d 7e 81"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "バルムンク",
+    "english": "Balmung",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 8e 79 71 7e 58",
+      "8e 79 71 7e 58"
+    ]
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "ナーガの書",
+    "english": "Book of Naga",
+    "missing_characters": "書",
+    "patterns": []
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "十二聖戦士",
+    "english": "Twelve Crusaders",
+    "missing_characters": "十二戦士",
+    "patterns": []
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "聖戦士",
+    "english": "Holy Crusader",
+    "missing_characters": "戦士",
+    "patterns": []
+  },
+  {
+    "category": "Jugdral",
+    "japanese": "聖痕",
+    "english": "Holy Mark",
+    "missing_characters": "痕",
+    "patterns": []
+  },
+  {
+    "category": "Thracia",
+    "japanese": "リーフ",
+    "english": "Leif",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 78 c8 6c",
+      "78 c8 6c"
+    ]
+  },
+  {
+    "category": "Thracia",
+    "japanese": "ナンナ",
+    "english": "Nanna",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 65 7e 65",
+      "65 7e 65"
+    ]
+  },
+  {
+    "category": "Thracia",
+    "japanese": "フィン",
+    "english": "Finn",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6c 9d 7e",
+      "6c 9d 7e"
+    ]
+  },
+  {
+    "category": "Thracia",
+    "japanese": "トラキア",
+    "english": "Thracia",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 64 77 57 51",
+      "64 77 57 51"
+    ]
+  },
+  {
+    "category": "Thracia",
+    "japanese": "マンスター",
+    "english": "Munster",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6f 7e 5d 60 c8",
+      "6f 7e 5d 60 c8"
+    ]
+  },
+  {
+    "category": "Thracia",
+    "japanese": "疲労",
+    "english": "Fatigue",
+    "missing_characters": "疲労",
+    "patterns": []
+  },
+  {
+    "category": "Thracia",
+    "japanese": "捕獲",
+    "english": "Capture",
+    "missing_characters": "捕獲",
+    "patterns": []
+  },
+  {
+    "category": "Thracia",
+    "japanese": "指揮",
+    "english": "Leadership",
+    "missing_characters": "指揮",
+    "patterns": []
+  },
+  {
+    "category": "Thracia",
+    "japanese": "聖戦士の書",
+    "english": "Crusader Scroll",
+    "missing_characters": "戦士書",
+    "patterns": []
+  },
+  {
+    "category": "FE64",
+    "japanese": "アイク",
+    "english": "Early Roy / Ike",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 52 58",
+      "51 52 58"
+    ]
+  },
+  {
+    "category": "FE64",
+    "japanese": "ロイ",
+    "english": "Roy",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7b 52",
+      "7b 52"
+    ]
+  },
+  {
+    "category": "FE64",
+    "japanese": "エフラム",
+    "english": "Ephraim",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 54 6c 77 71",
+      "54 6c 77 71"
+    ]
+  },
+  {
+    "category": "FE64",
+    "japanese": "エリウッド",
+    "english": "Eliwood",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 54 78 53 98 8d",
+      "54 78 53 98 8d"
+    ]
+  },
+  {
+    "category": "FE64",
+    "japanese": "カレル",
+    "english": "Karel",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 56 7a 79",
+      "56 7a 79"
+    ]
+  },
+  {
+    "category": "FE64",
+    "japanese": "イドゥン",
+    "english": "Idunn",
+    "missing_characters": "ゥ",
+    "patterns": []
+  },
+  {
+    "category": "FE64",
+    "japanese": "タキ",
+    "english": "Taki",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 60 57",
+      "60 57"
+    ]
+  },
+  {
+    "category": "FE64",
+    "japanese": "ヘレン",
+    "english": "Helen",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6d 7a 7e",
+      "6d 7a 7e"
+    ]
+  },
+  {
+    "category": "FE64",
+    "japanese": "リネット",
+    "english": "Lynette",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 78 68 98 64",
+      "78 68 98 64"
+    ]
+  },
+  {
+    "category": "FE64",
+    "japanese": "ボールズ",
+    "english": "Early Bors",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 92 c8 79 86",
+      "92 c8 79 86"
+    ]
+  },
+  {
+    "category": "FE64",
+    "japanese": "レイ",
+    "english": "Rei",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7a 52",
+      "7a 52"
+    ]
+  },
+  {
+    "category": "FE64",
+    "japanese": "アロン",
+    "english": "Aron",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 7b 7e",
+      "51 7b 7e"
+    ]
+  },
+  {
+    "category": "FE64",
+    "japanese": "オワイン",
+    "english": "Owain",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 55 7c 52 7e",
+      "55 7c 52 7e"
+    ]
+  },
+  {
+    "category": "FE64",
+    "japanese": "暗黒の巫女",
+    "english": "Maiden of Darkness",
+    "missing_characters": "暗黒巫女",
+    "patterns": []
+  },
+  {
+    "category": "FE64",
+    "japanese": "ファイアーエムブレム",
+    "english": "Fire Emblem",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6c 9c 52 51 c8 54 71 90 7a 71",
+      "6c 9c 52 51 c8 54 71 90 7a 71"
+    ]
+  },
+  {
+    "category": "FE64",
+    "japanese": "ほのおのもんしょう",
+    "english": "Fire Emblem variant",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 1e 19 05 19 23 2e 0c 4b 03",
+      "1e 19 05 19 23 2e 0c 4b 03"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "エレブ",
+    "english": "Elibe",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 54 7a 90",
+      "54 7a 90"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "リキア",
+    "english": "Lycia",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 78 57 51",
+      "78 57 51"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "ベルン",
+    "english": "Bern",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 91 79 7e",
+      "91 79 7e"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "ニニアン",
+    "english": "Ninian",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 66 66 51 7e",
+      "66 66 51 7e"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "ニルス",
+    "english": "Nils",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 66 79 5d",
+      "66 79 5d"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "ネルガル",
+    "english": "Nergal",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 68 79 7f 79",
+      "68 79 7f 79"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "ゼフィール",
+    "english": "Zephiel",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 87 6c 9d c8 79",
+      "87 6c 9d c8 79"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "リリーナ",
+    "english": "Lilina",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 78 78 c8 65",
+      "78 78 c8 65"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "ヘクトル",
+    "english": "Hector",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6d 58 64 79",
+      "6d 58 64 79"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "リン",
+    "english": "Lyn",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 78 7e",
+      "78 7e"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "ロイド",
+    "english": "Lloyd",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7b 52 8d",
+      "7b 52 8d"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "レベッカ",
+    "english": "Rebecca",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7a 91 98 56",
+      "7a 91 98 56"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "リベカ",
+    "english": "Rebecca variant",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 78 91 56",
+      "78 91 56"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "アトス",
+    "english": "Athos",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 64 5d",
+      "51 64 5d"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "ブラインド",
+    "english": "Bramimond candidate",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 90 77 52 7e 8d",
+      "90 77 52 7e 8d"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "ブラミモンド",
+    "english": "Bramimond",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 90 77 70 73 7e 8d",
+      "90 77 70 73 7e 8d"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "デュランダル",
+    "english": "Durandal",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 8c 9a 77 7e 89 79",
+      "8c 9a 77 7e 89 79"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "アルマーズ",
+    "english": "Armads",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 79 6f c8 86",
+      "51 79 6f c8 86"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "フォルブレイズ",
+    "english": "Forblaze",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6c a0 79 90 7a 52 86",
+      "6c a0 79 90 7a 52 86"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "アポカリプス",
+    "english": "Apocalypse",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 97 56 78 95 5d",
+      "51 97 56 78 95 5d"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "エッケザックス",
+    "english": "Eckesachs",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 54 98 59 84 98 58 5d",
+      "54 98 59 84 98 58 5d"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "マルテ",
+    "english": "Maltet",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6f 79 63",
+      "6f 79 63"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "ミュルグレ",
+    "english": "Murgleis",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 70 9a 79 81 7a",
+      "70 9a 79 81 7a"
+    ]
+  },
+  {
+    "category": "Elibe",
+    "japanese": "封印の剣",
+    "english": "Binding Blade",
+    "missing_characters": "封印",
+    "patterns": []
+  },
+  {
+    "category": "Elibe",
+    "japanese": "烈火の剣",
+    "english": "Blazing Blade",
+    "missing_characters": "烈",
+    "patterns": []
+  },
+  {
+    "category": "Elibe",
+    "japanese": "人竜戦役",
+    "english": "Scouring",
+    "missing_characters": "人戦役",
+    "patterns": []
+  },
+  {
+    "category": "Elibe",
+    "japanese": "八神将",
+    "english": "Eight Legends",
+    "missing_characters": "八将",
+    "patterns": []
+  },
+  {
+    "category": "Elibe",
+    "japanese": "竜の門",
+    "english": "Dragon Gate",
+    "missing_characters": "門",
+    "patterns": []
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "マギヴァル",
+    "english": "Magvel",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6f 80 a1 9c 79",
+      "6f 80 a1 9c 79"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "エイリーク",
+    "english": "Eirika",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 54 52 78 c8 58",
+      "54 52 78 c8 58"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "エフラム",
+    "english": "Ephraim",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 54 6c 77 71",
+      "54 6c 77 71"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "ヨシュア",
+    "english": "Joshua",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 76 5c 9a 51",
+      "76 5c 9a 51"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "カイル",
+    "english": "Kyle",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 56 52 79",
+      "56 52 79"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "リオン",
+    "english": "Lyon",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 78 55 7e",
+      "78 55 7e"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "ミルラ",
+    "english": "Myrrh",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 70 79 77",
+      "70 79 77"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "グラド",
+    "english": "Grado",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 81 77 8d",
+      "81 77 8d"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "ルネス",
+    "english": "Renais",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 79 68 5d",
+      "79 68 5d"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "フレリア",
+    "english": "Frelia",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6c 7a 78 51",
+      "6c 7a 78 51"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "ラーチェル",
+    "english": "L'Arachel",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 77 c8 61 9f 79",
+      "77 c8 61 9f 79"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "サレフ",
+    "english": "Saleh",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 5b 7a 6c",
+      "5b 7a 6c"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "ゼト",
+    "english": "Seth",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 87 64",
+      "87 64"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "フォデス",
+    "english": "Fomortiis",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6c a0 8c 5d",
+      "6c a0 8c 5d"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "魔王",
+    "english": "Demon King",
+    "missing_characters": "王",
+    "patterns": []
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "聖石",
+    "english": "Sacred Stone",
+    "missing_characters": "石",
+    "patterns": []
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "ジークリンデ",
+    "english": "Sieglinde",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 85 c8 58 78 7e 8c",
+      "85 c8 58 78 7e 8c"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "ジークムント",
+    "english": "Siegmund",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 85 c8 58 71 7e 64",
+      "85 c8 58 71 7e 64"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "グレイプニル",
+    "english": "Gleipnir",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 81 7a 52 95 66 79",
+      "81 7a 52 95 66 79"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "ガルム",
+    "english": "Garm",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7f 79 71",
+      "7f 79 71"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "ガーゴイル",
+    "english": "Gargoyle",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7f c8 83 52 79",
+      "7f c8 83 52 79"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "ドラゴンゾンビ",
+    "english": "Draco Zombie",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 8d 77 83 7e 88 7e 8f",
+      "8d 77 83 7e 88 7e 8f"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "バール",
+    "english": "Bael",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 8e c8 79",
+      "8e c8 79"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "スケルトン",
+    "english": "Skeleton",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 5d 59 79 64 7e",
+      "5d 59 79 64 7e"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "ゾンビ",
+    "english": "Zombie",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 88 7e 8f",
+      "88 7e 8f"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "ゴーレム",
+    "english": "Golem",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 83 c8 7a 71",
+      "83 c8 7a 71"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "しょうかん",
+    "english": "Summoning",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 0c 4b 03 06 2e",
+      "0c 4b 03 06 2e"
+    ]
+  },
+  {
+    "category": "Sacred_Stones",
+    "japanese": "召喚",
+    "english": "Summoning",
+    "missing_characters": "召喚",
+    "patterns": []
+  },
+  {
+    "category": "Tellius",
+    "japanese": "テリウス",
+    "english": "Tellius",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 63 78 53 5d",
+      "63 78 53 5d"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "アイク",
+    "english": "Ike",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 52 58",
+      "51 52 58"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "パリス",
+    "english": "Paris",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 93 78 5d",
+      "93 78 5d"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "セネリオ",
+    "english": "Soren",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 5e 68 78 55",
+      "5e 68 78 55"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "ミカヤ",
+    "english": "Micaiah",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 70 56 74",
+      "70 56 74"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "サザ",
+    "english": "Sothe",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 5b 84",
+      "5b 84"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "ゼルギウス",
+    "english": "Zelgius",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 87 79 80 53 5d",
+      "87 79 80 53 5d"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "アシュナード",
+    "english": "Ashnard",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 5c 9a 65 c8 8d",
+      "51 5c 9a 65 c8 8d"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "セフェラン",
+    "english": "Sephiran",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 5e 6c 9f 77 7e",
+      "5e 6c 9f 77 7e"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "エリンシア",
+    "english": "Elincia",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 54 78 7e 5c 51",
+      "54 78 7e 5c 51"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "クルトナーガ",
+    "english": "Kurthnaga",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 58 79 64 65 c8 7f",
+      "58 79 64 65 c8 7f"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "ナーシル",
+    "english": "Nasir",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 65 c8 5c 79",
+      "65 c8 5c 79"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "ラジャイオン",
+    "english": "Rajaion",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 77 85 99 52 55 7e",
+      "77 85 99 52 55 7e"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "デギンハンザー",
+    "english": "Deghinsea",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 8c 80 7e 6a 7e 84 c8",
+      "8c 80 7e 6a 7e 84 c8"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "アスタルテ",
+    "english": "Ashera",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 5d 60 79 63",
+      "51 5d 60 79 63"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "ユンヌ",
+    "english": "Yune",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 75 7e 67",
+      "75 7e 67"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "アスタテューヌ",
+    "english": "Ashunera",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 5d 60 63 9a c8 67",
+      "51 5d 60 63 9a c8 67"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "ラグズ",
+    "english": "Laguz",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 77 81 86",
+      "77 81 86"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "ベオク",
+    "english": "Beorc",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 91 55 58",
+      "91 55 58"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "ゴルドア",
+    "english": "Goldoa",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 83 79 8d 51",
+      "83 79 8d 51"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "デイン",
+    "english": "Daein",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 8c 52 7e",
+      "8c 52 7e"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "クリミア",
+    "english": "Crimea",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 58 78 70 51",
+      "58 78 70 51"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "ガリア",
+    "english": "Gallia",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7f 78 51",
+      "7f 78 51"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "漆黒の騎士",
+    "english": "Black Knight",
+    "missing_characters": "漆黒騎士",
+    "patterns": []
+  },
+  {
+    "category": "Tellius",
+    "japanese": "ブラックナイト",
+    "english": "Black Knight class",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 90 77 98 58 65 52 64",
+      "90 77 98 58 65 52 64"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "ラグネル",
+    "english": "Ragnell",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 77 81 68 79",
+      "77 81 68 79"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "エタルド",
+    "english": "Alondite",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 54 60 79 8d",
+      "54 60 79 8d"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "ウルヴァン",
+    "english": "Urvan",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 53 79 a1 9c 7e",
+      "53 79 a1 9c 7e"
+    ]
+  },
+  {
+    "category": "Tellius",
+    "japanese": "化身",
+    "english": "Transformation",
+    "missing_characters": "化身",
+    "patterns": []
+  },
+  {
+    "category": "Tellius",
+    "japanese": "化身ゲージ",
+    "english": "Transformation Gauge",
+    "missing_characters": "化身",
+    "patterns": []
+  },
+  {
+    "category": "Tellius",
+    "japanese": "奥義",
+    "english": "Mastery skill",
+    "missing_characters": "奥義",
+    "patterns": []
+  },
+  {
+    "category": "Tellius",
+    "japanese": "女神の加護",
+    "english": "Goddess protection",
+    "missing_characters": "女加護",
+    "patterns": []
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "ミラドナ",
+    "english": "Miradona",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 70 77 8d 65",
+      "70 77 8d 65"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "ミラドーナ",
+    "english": "Miradona variant",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 70 77 8d c8 65",
+      "70 77 8d c8 65"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "ナーガドラゴン",
+    "english": "Naga Dragon",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 65 c8 7f 8d 77 83 7e",
+      "65 c8 7f 8d 77 83 7e"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "ガーゼル",
+    "english": "Gerxel",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7f c8 87 79",
+      "7f c8 87 79"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "ユトナ",
+    "english": "Yutona",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 75 64 65",
+      "75 64 65"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "ナルサス",
+    "english": "Narcus",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 65 79 5b 5d",
+      "65 79 5b 5d"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "エムブレム",
+    "english": "Emblem",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 54 71 90 7a 71",
+      "54 71 90 7a 71"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "エンブレム",
+    "english": "Emblem variant",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 54 7e 90 7a 71",
+      "54 7e 90 7a 71"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "フォーセリア",
+    "english": "Forceria",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6c a0 c8 5e 78 51",
+      "6c a0 c8 5e 78 51"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "フォルセリア",
+    "english": "Forceria variant",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6c a0 79 5e 78 51",
+      "6c a0 79 5e 78 51"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "エミユ",
+    "english": "Emiyu",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 54 70 75",
+      "54 70 75"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "カナン",
+    "english": "Canaan",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 56 65 7e",
+      "56 65 7e"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "リーヴェ",
+    "english": "Reeve",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 78 c8 a1 9f",
+      "78 c8 a1 9f"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "サリア",
+    "english": "Salia",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 5b 78 51",
+      "5b 78 51"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "レダ",
+    "english": "Leda",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7a 89",
+      "7a 89"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "ダニエル",
+    "english": "Daniel",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 89 66 54 79",
+      "89 66 54 79"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "リシュエル",
+    "english": "Rishel",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 78 5c 9a 54 79",
+      "78 5c 9a 54 79"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "アルベルト",
+    "english": "Albert",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 51 79 91 79 64",
+      "51 79 91 79 64"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "テオ",
+    "english": "Teo",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 63 55",
+      "63 55"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "ヤコブ",
+    "english": "Jacob",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 74 5a 90",
+      "74 5a 90"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "レスフィーヌ",
+    "english": "Lesfeen",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7a 5d 6c 9d c8 67",
+      "7a 5d 6c 9d c8 67"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "ワーナー",
+    "english": "Warner",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7c c8 65 c8",
+      "7c c8 65 c8"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "ファリス",
+    "english": "Faris",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 6c 9c 78 5d",
+      "6c 9c 78 5d"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "レイテル",
+    "english": "Reitel",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 7a 52 63 79",
+      "7a 52 63 79"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "マルス神殿",
+    "english": "Mars Temple",
+    "missing_characters": "殿",
+    "patterns": []
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "マルスの港",
+    "english": "Port Mars",
+    "missing_characters": "港",
+    "patterns": []
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "エーゼンバッハ",
+    "english": "Eisenbach",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 54 c8 87 7e 8e 98 6a",
+      "54 c8 87 7e 8e 98 6a"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "みしよう",
+    "english": "Unused",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 20 0c 26 03",
+      "20 0c 26 03"
+    ]
+  },
+  {
+    "category": "Emblem_Saga_History",
+    "japanese": "未使用",
+    "english": "Unused",
+    "missing_characters": "未使用",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "へんしん",
+    "english": "Transformation",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 1d 2e 0c 2e",
+      "1d 2e 0c 2e"
+    ]
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "変身",
+    "english": "Transformation",
+    "missing_characters": "変身",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "ものまね",
+    "english": "Mimicry",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 23 19 1f 18",
+      "23 19 1f 18"
+    ]
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "友情",
+    "english": "Friendship",
+    "missing_characters": "友情",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "恋愛",
+    "english": "Romance",
+    "missing_characters": "恋愛",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "支援",
+    "english": "Support",
+    "missing_characters": "支援",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "結婚",
+    "english": "Marriage",
+    "missing_characters": "結婚",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "好感度",
+    "english": "Affection",
+    "missing_characters": "好感度",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "疲労",
+    "english": "Fatigue",
+    "missing_characters": "疲労",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "たいりょく",
+    "english": "Endurance",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 10 02 28 4b 08",
+      "10 02 28 4b 08"
+    ]
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "持久力",
+    "english": "Endurance",
+    "missing_characters": "持久",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "収入",
+    "english": "Income",
+    "missing_characters": "収入",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "資金",
+    "english": "Funds",
+    "missing_characters": "資金",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "維持費",
+    "english": "Maintenance cost",
+    "missing_characters": "維持費",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "コスト",
+    "english": "Cost",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 5a 5d 64",
+      "5a 5d 64"
+    ]
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "属性",
+    "english": "Attribute",
+    "missing_characters": "属性",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "耐性",
+    "english": "Resistance",
+    "missing_characters": "耐性",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "成長率",
+    "english": "Growth rate",
+    "missing_characters": "成長率",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "成長曲線",
+    "english": "Growth curve",
+    "missing_characters": "成長曲線",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "経験値",
+    "english": "Experience",
+    "missing_characters": "経験値",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "指揮官",
+    "english": "Commander",
+    "missing_characters": "指揮官",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "軍団",
+    "english": "Army",
+    "missing_characters": "軍団",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "部隊",
+    "english": "Unit group",
+    "missing_characters": "部隊",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "背後",
+    "english": "Rear attack",
+    "missing_characters": "背後",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "捕獲",
+    "english": "Capture",
+    "missing_characters": "捕獲",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "とうぎじょう",
+    "english": "Arena",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 14 03 30 35 4b 03",
+      "14 03 30 35 4b 03"
+    ]
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "しんりゅう",
+    "english": "Divine Dragon",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 0c 2e 28 4a 03",
+      "0c 2e 28 4a 03"
+    ]
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "神竜",
+    "english": "Divine Dragon",
+    "missing_characters": "",
+    "patterns": [
+      "00 41 03 13",
+      "03 13"
+    ]
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "地竜",
+    "english": "Earth Dragon",
+    "missing_characters": "地",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "暗黒竜",
+    "english": "Dark Dragon",
+    "missing_characters": "暗黒",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "竜石",
+    "english": "Dragonstone",
+    "missing_characters": "石",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "竜族",
+    "english": "Dragon tribe",
+    "missing_characters": "族",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "聖竜",
+    "english": "Holy Dragon",
+    "missing_characters": "",
+    "patterns": [
+      "00 41 29 13",
+      "29 13"
+    ]
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "封印",
+    "english": "Seal",
+    "missing_characters": "封印",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "吟遊詩人",
+    "english": "Bard",
+    "missing_characters": "吟遊詩人",
+    "patterns": []
+  },
+  {
+    "category": "Abandoned_Mechanics",
+    "japanese": "ぎんゆうしじん",
+    "english": "Bard",
+    "missing_characters": "",
+    "patterns": [
+      "00 40 30 2e 25 03 0c 35 2e",
+      "30 2e 25 03 0c 35 2e"
+    ]
+  }
+]

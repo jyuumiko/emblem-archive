@@ -1,0 +1,52 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB47.MES | Prelude:Filesystem/MB1/MB47.MES
+HASH: 52eff2ba5e18921b8d52a5575d8b99f1dcb40c8f42856e827dcc60d76b06dde7
+PAYLOAD SIZE: 1260
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]族
+大。
+
+[00]
+
+[CTRL:58]族族[CTRL:22][CTRL:57]族ん[CTRL:5A]い[CTRL:1E][CTRL:54]
+一族み[CTRL:50]い俺族[CTRL:5A]い族言[CTRL:54][CTRL:0A]こは教会ですが[CTRL:10]戦争で頼を亡くした子共たちを[CTRL:10]世話しています[CTRL:70][CTRL:80]タまではバルカ族に守っていただき[CTRL:10]なんとか生き[G01217]びてきましたが[CTRL:70][CTRL:10]帝国軍の敗北を知った市民たちは[CTRL:10]告で[G00129]しかけてきて[CTRL:10][G00921]男を遠って行きました[CTRL:70][CTRL:80]子共たちは[G00489]日から[CTRL:10]何も[G00921]べていません……[CTRL:70][CTRL:10]どうか、[G00015]れな子[G01386]たちを[CTRL:10]お救いください……[CTRL:70][CTRL:80]
+
+
+
+[CTRL:58]族族[CTRL:22][CTRL:50]い俺族あなたたちに[CTRL:10]神のご[G00663][G01647]がありますように……[CTRL:70][CTRL:80][CTRL:57]族[40:FF]
+
+
+[CTRL:58]族族[CTRL:22][CTRL:50]い俺族いえ……[CTRL:70][CTRL:10]そのお気宿ちだけで[G00006]今です……[CTRL:70][CTRL:80][CTRL:57]族[40:FF]
+
+
+[CTRL:58]族族[CTRL:22][CTRL:50]い俺族そうですか……[CTRL:70][CTRL:10]わかりました……[CTRL:70][CTRL:80][CTRL:57]族[40:FF]
+
+
+[CTRL:58]族
+大[CTRL:57]族言[CTRL:50]いス[CTRL:17]の教会のシスターな[CTRL:70][CTRL:10][G00147][G00015]れな子[G01386]に夢の手を……[G01308][CTRL:5D]族べ[CTRL:10]とか言ってるが、[CTRL:5D]族べ実は[CTRL:10][G00539]大なるリーヴェを東初って[CTRL:10]帝国に[G00729]力してやがるんだ[CTRL:70][CTRL:80]帝国のバルカ王子が[CTRL:10]中に入っていくのを[CTRL:5D]族べ[CTRL:10]俺は何夏も見てるんだ[CTRL:5D]族べ[CTRL:10]間進いねえよ[CTRL:70][CTRL:80]あんたユトナ同盟軍の人だろ[CTRL:70][CTRL:10]リュナン王子に伝えてくれよ[CTRL:70][CTRL:10]持を解放できたら[CTRL:5D]族べ[CTRL:10]目[G01364]りだからあのシスターを[CTRL:70][CTRL:10]あそこのみすぼらしい[CTRL:10]ガキどもと一術に、[CTRL:5D]族べ[G01148]に[CTRL:10]ぶちこんじまってくれってな[CTRL:70][CTRL:80]おっと、[CTRL:5D]族べその時は[CTRL:5D]族べ[CTRL:10]親[G00137]した俺への[G00965][G00834]の[G00641]も[CTRL:10]志れないでくれよな[CTRL:70][CTRL:80][CTRL:57]族[40:FF]
+
+
+
+[CTRL:58]族族[CTRL:22][CTRL:57]族を[CTRL:5A]い[CTRL:1E][CTRL:54]
+一族の[CTRL:50]い亡
+へい族言[CTRL:54][CTRL:26]く来たな[CTRL:70][CTRL:10]あんたたちのために[CTRL:5D]族べ[CTRL:10][G01563]り出し物を用高しておいたぜ[CTRL:70][CTRL:80]この[G00147]ぎんのたて[G01308][CTRL:5D]族べ[CTRL:10]待[G01091]に2[G00525]石にまけておくぜ[CTRL:70][CTRL:10]これさえあればジュリアスの収撃なんざ[CTRL:5D]族べ[CTRL:10][G00585]に[G01658]されたようなもんだ[CTRL:70][CTRL:10]どうだい、[CTRL:5D]族べ己い員い物だろうが？[CTRL:70]
+
+
+[CTRL:58]族族[CTRL:22][CTRL:50]い亡[CTRL:26]し、[CTRL:5D]族べ取り引き成血だ[CTRL:70][CTRL:10]せいぜい頂参って戦うことだな[CTRL:70][CTRL:80][G00525]が一死ぬようなことがあっても[CTRL:10]心配しなくていいぜ[CTRL:70][CTRL:10][G01578][G01000]もきちんと用血ててやるからよ[CTRL:70][CTRL:10]いただくもんはいただくけどな[CTRL:70][CTRL:80][CTRL:57]族[40:FF]
+
+[00]
+
+[CTRL:58]族族[CTRL:22][CTRL:50]い亡[CTRL:15]に、[CTRL:5D]族べ金がねえだと？[CTRL:70][CTRL:10]ふん……[CTRL:70][G01133][G01241]人には用は無い[CTRL:70][CTRL:10]さっさと[G01624]えちまいな！[CTRL:70][CTRL:80][CTRL:57]族[40:FF]
+
+[00]
+
+[CTRL:58]族族[CTRL:22][CTRL:50]い亡[CTRL:99]ん……[CTRL:70]馬[G00895]な攻だ[CTRL:70][CTRL:80]この[G01373]がなかったら[CTRL:5D]族べ[CTRL:10]お前らのウデじゃ[G00697][G00303][CTRL:5D]族べ[CTRL:10]ジュリアスにはかないやしねえよ[CTRL:70][CTRL:10]思いなおすならタのうちだぜ[CTRL:70][CTRL:80][CTRL:57]族[40:FF]
+[00]
+
+[CTRL:58]族族[CTRL:22][CTRL:50]いま[CTRL:AF]いな……[CTRL:10]その動きでは私は側せぬぞ！[CTRL:70][CTRL:80]
+
+[00]
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

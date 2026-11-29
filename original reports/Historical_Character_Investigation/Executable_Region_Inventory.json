@@ -1,0 +1,137 @@
+[
+  {
+    "build": "Dengeki",
+    "executable": "ES.EXE",
+    "region": "Locations",
+    "start": 679936,
+    "end": 684032,
+    "size": 4096,
+    "sha256": "33cf0b128a5f0e49d2c4762cab498b08436868fce6fa91653e27bf724ed3e8fc"
+  },
+  {
+    "build": "Dengeki",
+    "executable": "ES.EXE",
+    "region": "Item_Names",
+    "start": 690176,
+    "end": 696320,
+    "size": 6144,
+    "sha256": "fb3d22d3951d3148bcf592a15668aca49ea00060f4ba3e874e1814985d2558f8"
+  },
+  {
+    "build": "Dengeki",
+    "executable": "ES.EXE",
+    "region": "Classes",
+    "start": 704512,
+    "end": 707584,
+    "size": 3072,
+    "sha256": "5d8b782e57eda5222eb18531552cb05fc0c57ff1b8b2cae92ed88339d6ea431f"
+  },
+  {
+    "build": "Dengeki",
+    "executable": "ES.EXE",
+    "region": "Character_Names",
+    "start": 707584,
+    "end": 712704,
+    "size": 5120,
+    "sha256": "489ccc5a27558bc425c8298cb7335324ef7f670bb69590d25a86d15b812fdd05"
+  },
+  {
+    "build": "Dengeki",
+    "executable": "ES.EXE",
+    "region": "Skill_Names",
+    "start": 720896,
+    "end": 724992,
+    "size": 4096,
+    "sha256": "e40ac16cc8229b93afce63231cd57cb4c7af15c334ec469f9decf9928e29645c"
+  },
+  {
+    "build": "Dengeki",
+    "executable": "ES.EXE",
+    "region": "Skill_Descriptions",
+    "start": 737280,
+    "end": 741376,
+    "size": 4096,
+    "sha256": "f4df78d6c208b36a95e9d8e451eb46b8e6199070337465076441a0852f637210"
+  },
+  {
+    "build": "Dengeki",
+    "executable": "ES.EXE",
+    "region": "Naga_Class_Context",
+    "start": 705268,
+    "end": 706292,
+    "size": 1024,
+    "sha256": "6a0d216b9df02f53dbb0ad5f582f56146ffcc5f6d6162b0adbce5273522351cf"
+  },
+  {
+    "build": "Dengeki",
+    "executable": "ES.EXE",
+    "region": "Naga_Unit_Context",
+    "start": 710664,
+    "end": 711688,
+    "size": 1024,
+    "sha256": "ca806112408b851ed84b89ba13f83426722558b2d8ff9f0288506a993f207f89"
+  },
+  {
+    "build": "Dengeki",
+    "executable": "ES.EXE",
+    "region": "Starlight_Context",
+    "start": 692717,
+    "end": 693741,
+    "size": 1024,
+    "sha256": "7cddc06a9315c201ce630d1ab8e72cd310ae8800dbe63ae014cc7dc12d7c762e"
+  },
+  {
+    "build": "Prelude",
+    "executable": "SLPM_806.10",
+    "region": "Naga_Class_Context",
+    "start": 705504,
+    "end": 706528,
+    "size": 1024,
+    "sha256": "cb64959beb44063874cfafce47c3ef42781efbcc26b6f28e45d689b1f5d3b2c1"
+  },
+  {
+    "build": "Prelude",
+    "executable": "SLPM_806.10",
+    "region": "Naga_Unit_Context",
+    "start": 710900,
+    "end": 711924,
+    "size": 1024,
+    "sha256": "b40b1a3a43b15291dc0993c59a0d11594f58c73e084d1edbe4067a70e493f97d"
+  },
+  {
+    "build": "Prelude",
+    "executable": "SLPM_806.10",
+    "region": "Starlight_Context",
+    "start": 692953,
+    "end": 693977,
+    "size": 1024,
+    "sha256": "7cddc06a9315c201ce630d1ab8e72cd310ae8800dbe63ae014cc7dc12d7c762e"
+  },
+  {
+    "build": "Final",
+    "executable": "SLPS_031.77",
+    "region": "Naga_Class_Context",
+    "start": 694632,
+    "end": 695656,
+    "size": 1024,
+    "sha256": "93dd98f1a422af6acfa0dafad261cb1a231aa521167de98e6a831d7019af6afe"
+  },
+  {
+    "build": "Final",
+    "executable": "SLPS_031.77",
+    "region": "Naga_Unit_Context",
+    "start": 700064,
+    "end": 701088,
+    "size": 1024,
+    "sha256": "c1c5e5508de528cae61d7696aac93c599a7f74d34afa655f0f34b69d554f4dbc"
+  },
+  {
+    "build": "Final",
+    "executable": "SLPS_031.77",
+    "region": "Starlight_Context",
+    "start": 682037,
+    "end": 683061,
+    "size": 1024,
+    "sha256": "b89974d2e4f11150de7477340004dcb20af9509744e4fd8438f3dfe570844a27"
+  }
+]

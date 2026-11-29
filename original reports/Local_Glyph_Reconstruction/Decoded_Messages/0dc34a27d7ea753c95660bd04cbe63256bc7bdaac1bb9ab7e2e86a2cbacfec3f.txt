@@ -1,0 +1,31 @@
+RESOURCE: Prelude:Filesystem/MB1/MB202.MES
+HASH: 0dc34a27d7ea753c95660bd04cbe63256bc7bdaac1bb9ab7e2e86a2cbacfec3f
+PAYLOAD SIZE: 284
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]明
+め。
+
+[00]
+
+[CTRL:58]明
+め[CTRL:50]有リ[CTRL:0A]のマップの対戦情親の誇明をするわね[CTRL:70][CTRL:80]このマップの属性は辺資[CTRL:10]待に辺資で経難をつんだ人は[CTRL:10]ちょっぴり有利かもね[CTRL:70][CTRL:80]プレイヤーの拠点は、
+[00]
+
+ここと[CTRL:70]
+[00]
+
+ここ[CTRL:70]
+
+
+
+先に拠点を取られるか[CTRL:10]リーダーがやられた方が白けになります[CTRL:70][CTRL:10][G00239]地と森に生息する生き物は[CTRL:10]それぞれのプレイヤーの[CTRL:10][G00691]方よ[CTRL:70]……たぶん………[CTRL:70][CTRL:10]
+
+[00]
+
+それじゃ行くわよ！[CTRL:10][CTRL:26]レディ……………[CTRL:21]石0！！[CTRL:70]
+[00]
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

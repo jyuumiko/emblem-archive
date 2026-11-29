@@ -1,0 +1,1028 @@
+[
+  {
+    "hex": "00 40 7a a1 9d 7e",
+    "terms": [
+      {
+        "target": "Lewyn",
+        "japanese": "レヴィン"
+      }
+    ]
+  },
+  {
+    "hex": "7a a1 9d 7e",
+    "terms": [
+      {
+        "target": "Lewyn",
+        "japanese": "レヴィン"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 7a 8f 7e",
+    "terms": [
+      {
+        "target": "Lewyn",
+        "japanese": "レビン"
+      }
+    ]
+  },
+  {
+    "hex": "7a 8f 7e",
+    "terms": [
+      {
+        "target": "Lewyn",
+        "japanese": "レビン"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 5e 63 9d",
+    "terms": [
+      {
+        "target": "Lewyn",
+        "japanese": "セティ"
+      }
+    ]
+  },
+  {
+    "hex": "5e 63 9d",
+    "terms": [
+      {
+        "target": "Lewyn",
+        "japanese": "セティ"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 5c 7a 85 51",
+    "terms": [
+      {
+        "target": "Lewyn",
+        "japanese": "シレジア"
+      }
+    ]
+  },
+  {
+    "hex": "5c 7a 85 51",
+    "terms": [
+      {
+        "target": "Lewyn",
+        "japanese": "シレジア"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 30 2e 25 03 0c 35 2e",
+    "terms": [
+      {
+        "target": "Lewyn",
+        "japanese": "ぎんゆうしじん"
+      }
+    ]
+  },
+  {
+    "hex": "30 2e 25 03 0c 35 2e",
+    "terms": [
+      {
+        "target": "Lewyn",
+        "japanese": "ぎんゆうしじん"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 61 9f 52 66 c8",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "チェイニー"
+      }
+    ]
+  },
+  {
+    "hex": "61 9f 52 66 c8",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "チェイニー"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 61 9f 52 66 9d",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "チェイニィ"
+      }
+    ]
+  },
+  {
+    "hex": "61 9f 52 66 9d",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "チェイニィ"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 61 9f 66 c8",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "チェニー"
+      }
+    ]
+  },
+  {
+    "hex": "61 9f 66 c8",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "チェニー"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 65 79 5b 5d",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "ナルサス"
+      }
+    ]
+  },
+  {
+    "hex": "65 79 5b 5d",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "ナルサス"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 1d 2e 0c 2e",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "へんしん"
+      }
+    ]
+  },
+  {
+    "hex": "1d 2e 0c 2e",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "へんしん"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 23 19 1f 18",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "ものまね"
+      }
+    ]
+  },
+  {
+    "hex": "23 19 1f 18",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "ものまね"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 1f 18",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "まね"
+      }
+    ]
+  },
+  {
+    "hex": "1f 18",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "まね"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 6f 71 58 c8 64",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "マムクート"
+      }
+    ]
+  },
+  {
+    "hex": "6f 71 58 c8 64",
+    "terms": [
+      {
+        "target": "Xane",
+        "japanese": "マムクート"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 65 c8 7f",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "ナーガ"
+      }
+    ]
+  },
+  {
+    "hex": "65 c8 7f",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "ナーガ"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 65 c8 7f 8d 77 83 7e",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "ナーガドラゴン"
+      }
+    ]
+  },
+  {
+    "hex": "65 c8 7f 8d 77 83 7e",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "ナーガドラゴン"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 70 77 8d 65",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "ミラドナ"
+      }
+    ]
+  },
+  {
+    "hex": "70 77 8d 65",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "ミラドナ"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 70 77 8d c8 65",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "ミラドーナ"
+      }
+    ]
+  },
+  {
+    "hex": "70 77 8d c8 65",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "ミラドーナ"
+      }
+    ]
+  },
+  {
+    "hex": "00 41 03 13",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "神竜"
+      }
+    ]
+  },
+  {
+    "hex": "03 13",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "神竜"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 0c 2e 28 4a 03",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "しんりゅう"
+      }
+    ]
+  },
+  {
+    "hex": "0c 2e 28 4a 03",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "しんりゅう"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 1a 1a 15 29 28 4a 03",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "ははなるりゅう"
+      }
+    ]
+  },
+  {
+    "hex": "1a 1a 15 29 28 4a 03",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "ははなるりゅう"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 28 4a 03 38 08",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "りゅうぞく"
+      }
+    ]
+  },
+  {
+    "hex": "28 4a 03 38 08",
+    "terms": [
+      {
+        "target": "Naga",
+        "japanese": "りゅうぞく"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 6f 79 5d",
+    "terms": [
+      {
+        "target": "Marth",
+        "japanese": "マルス"
+      }
+    ]
+  },
+  {
+    "hex": "6f 79 5d",
+    "terms": [
+      {
+        "target": "Marth",
+        "japanese": "マルス"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 6f 79 5d 00 41 03",
+    "terms": [
+      {
+        "target": "Marth",
+        "japanese": "マルス神"
+      }
+    ]
+  },
+  {
+    "hex": "6f 79 5d 00 41 03",
+    "terms": [
+      {
+        "target": "Marth",
+        "japanese": "マルス神"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 04 02 25 03 05 03",
+    "terms": [
+      {
+        "target": "Marth",
+        "japanese": "えいゆうおう"
+      }
+    ]
+  },
+  {
+    "hex": "04 02 25 03 05 03",
+    "terms": [
+      {
+        "target": "Marth",
+        "japanese": "えいゆうおう"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 5d 60 c8 77 52 64",
+    "terms": [
+      {
+        "target": "Starlight",
+        "japanese": "スターライト"
+      }
+    ]
+  },
+  {
+    "hex": "5d 60 c8 77 52 64",
+    "terms": [
+      {
+        "target": "Starlight",
+        "japanese": "スターライト"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 5b 7e 77 52 64",
+    "terms": [
+      {
+        "target": "Starlight",
+        "japanese": "サンライト"
+      }
+    ]
+  },
+  {
+    "hex": "5b 7e 77 52 64",
+    "terms": [
+      {
+        "target": "Starlight",
+        "japanese": "サンライト"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 5b 7e 6c 7a 52 71",
+    "terms": [
+      {
+        "target": "Starlight",
+        "japanese": "サンフレイム"
+      }
+    ]
+  },
+  {
+    "hex": "5b 7e 6c 7a 52 71",
+    "terms": [
+      {
+        "target": "Starlight",
+        "japanese": "サンフレイム"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 71 c8 7e 77 52 64",
+    "terms": [
+      {
+        "target": "Starlight",
+        "japanese": "ムーンライト"
+      }
+    ]
+  },
+  {
+    "hex": "71 c8 7e 77 52 64",
+    "terms": [
+      {
+        "target": "Starlight",
+        "japanese": "ムーンライト"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 72 78 54 79",
+    "terms": [
+      {
+        "target": "Starlight",
+        "japanese": "メリエル"
+      }
+    ]
+  },
+  {
+    "hex": "72 78 54 79",
+    "terms": [
+      {
+        "target": "Starlight",
+        "japanese": "メリエル"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 55 c8 77 7a 52 7e",
+    "terms": [
+      {
+        "target": "Starlight",
+        "japanese": "オーラレイン"
+      }
+    ]
+  },
+  {
+    "hex": "55 c8 77 7a 52 7e",
+    "terms": [
+      {
+        "target": "Starlight",
+        "japanese": "オーラレイン"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 85 9f 52 58",
+    "terms": [
+      {
+        "target": "Jake",
+        "japanese": "ジェイク"
+      }
+    ]
+  },
+  {
+    "hex": "85 9f 52 58",
+    "terms": [
+      {
+        "target": "Jake",
+        "japanese": "ジェイク"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 85 54 52 58",
+    "terms": [
+      {
+        "target": "Jake",
+        "japanese": "ジエイク"
+      }
+    ]
+  },
+  {
+    "hex": "85 54 52 58",
+    "terms": [
+      {
+        "target": "Jake",
+        "japanese": "ジエイク"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 85 9f c8 58",
+    "terms": [
+      {
+        "target": "Jake",
+        "japanese": "ジェーク"
+      }
+    ]
+  },
+  {
+    "hex": "85 9f c8 58",
+    "terms": [
+      {
+        "target": "Jake",
+        "japanese": "ジェーク"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 5c 9a c8 60 c8",
+    "terms": [
+      {
+        "target": "Jake",
+        "japanese": "シューター"
+      }
+    ]
+  },
+  {
+    "hex": "5c 9a c8 60 c8",
+    "terms": [
+      {
+        "target": "Jake",
+        "japanese": "シューター"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 8e 78 5d 60",
+    "terms": [
+      {
+        "target": "Jake",
+        "japanese": "バリスタ"
+      }
+    ]
+  },
+  {
+    "hex": "8e 78 5d 60",
+    "terms": [
+      {
+        "target": "Jake",
+        "japanese": "バリスタ"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 54 71 90 7a 71",
+    "terms": [
+      {
+        "target": "Emblem",
+        "japanese": "エムブレム"
+      }
+    ]
+  },
+  {
+    "hex": "54 71 90 7a 71",
+    "terms": [
+      {
+        "target": "Emblem",
+        "japanese": "エムブレム"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 54 7e 90 7a 71",
+    "terms": [
+      {
+        "target": "Emblem",
+        "japanese": "エンブレム"
+      }
+    ]
+  },
+  {
+    "hex": "54 7e 90 7a 71",
+    "terms": [
+      {
+        "target": "Emblem",
+        "japanese": "エンブレム"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 23 2e 0c 4b 03",
+    "terms": [
+      {
+        "target": "Emblem",
+        "japanese": "もんしょう"
+      }
+    ]
+  },
+  {
+    "hex": "23 2e 0c 4b 03",
+    "terms": [
+      {
+        "target": "Emblem",
+        "japanese": "もんしょう"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 1e 19 05 19 23 2e 0c 4b 03",
+    "terms": [
+      {
+        "target": "Emblem",
+        "japanese": "ほのおのもんしょう"
+      }
+    ]
+  },
+  {
+    "hex": "1e 19 05 19 23 2e 0c 4b 03",
+    "terms": [
+      {
+        "target": "Emblem",
+        "japanese": "ほのおのもんしょう"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 25 03 35 4b 03",
+    "terms": [
+      {
+        "target": "Emblem",
+        "japanese": "ゆうじょう"
+      }
+    ]
+  },
+  {
+    "hex": "25 03 35 4b 03",
+    "terms": [
+      {
+        "target": "Emblem",
+        "japanese": "ゆうじょう"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 2a 2e 01 02",
+    "terms": [
+      {
+        "target": "Emblem",
+        "japanese": "れんあい"
+      }
+    ]
+  },
+  {
+    "hex": "2a 2e 01 02",
+    "terms": [
+      {
+        "target": "Emblem",
+        "japanese": "れんあい"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 51 56 68 52 51",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "アカネイア"
+      }
+    ]
+  },
+  {
+    "hex": "51 56 68 52 51",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "アカネイア"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 75 81 8d 77 79",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "ユグドラル"
+      }
+    ]
+  },
+  {
+    "hex": "75 81 8d 77 79",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "ユグドラル"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 75 81 8c 9d",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "ユグディ"
+      }
+    ]
+  },
+  {
+    "hex": "75 81 8c 9d",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "ユグディ"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 01 2e 0a 08 19 20 0a",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "あんこくのみこ"
+      }
+    ]
+  },
+  {
+    "hex": "01 2e 0a 08 19 20 0a",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "あんこくのみこ"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 61 57",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "チキ"
+      }
+    ]
+  },
+  {
+    "hex": "61 57",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "チキ"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 7f 64 c8",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "ガトー"
+      }
+    ]
+  },
+  {
+    "hex": "7f 64 c8",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "ガトー"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 72 8c 9d 53 5d",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "メディウス"
+      }
+    ]
+  },
+  {
+    "hex": "72 8c 9d 53 5d",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "メディウス"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 56 64 78",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "カトリ"
+      }
+    ]
+  },
+  {
+    "hex": "56 64 78",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "カトリ"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 54 7e 63",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "エンテ"
+      }
+    ]
+  },
+  {
+    "hex": "54 7e 63",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "エンテ"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 7f c8 87 79",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "ガーゼル"
+      }
+    ]
+  },
+  {
+    "hex": "7f c8 87 79",
+    "terms": [
+      {
+        "target": "Historical_Lore",
+        "japanese": "ガーゼル"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 51 79 8e c8 64",
+    "terms": [
+      {
+        "target": "Removed_Characters",
+        "japanese": "アルバート"
+      }
+    ]
+  },
+  {
+    "hex": "51 79 8e c8 64",
+    "terms": [
+      {
+        "target": "Removed_Characters",
+        "japanese": "アルバート"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 63 55",
+    "terms": [
+      {
+        "target": "Removed_Characters",
+        "japanese": "テオ"
+      }
+    ]
+  },
+  {
+    "hex": "63 55",
+    "terms": [
+      {
+        "target": "Removed_Characters",
+        "japanese": "テオ"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 74 5a 90",
+    "terms": [
+      {
+        "target": "Removed_Characters",
+        "japanese": "ヤコブ"
+      }
+    ]
+  },
+  {
+    "hex": "74 5a 90",
+    "terms": [
+      {
+        "target": "Removed_Characters",
+        "japanese": "ヤコブ"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 85 9f 52 5a 90",
+    "terms": [
+      {
+        "target": "Removed_Characters",
+        "japanese": "ジェイコブ"
+      }
+    ]
+  },
+  {
+    "hex": "85 9f 52 5a 90",
+    "terms": [
+      {
+        "target": "Removed_Characters",
+        "japanese": "ジェイコブ"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 7a 5d 6c 9d c8 7e",
+    "terms": [
+      {
+        "target": "Removed_Characters",
+        "japanese": "レスフィーン"
+      }
+    ]
+  },
+  {
+    "hex": "7a 5d 6c 9d c8 7e",
+    "terms": [
+      {
+        "target": "Removed_Characters",
+        "japanese": "レスフィーン"
+      }
+    ]
+  },
+  {
+    "hex": "00 40 89 66 54 79",
+    "terms": [
+      {
+        "target": "Removed_Characters",
+        "japanese": "ダニエル"
+      }
+    ]
+  },
+  {
+    "hex": "89 66 54 79",
+    "terms": [
+      {
+        "target": "Removed_Characters",
+        "japanese": "ダニエル"
+      }
+    ]
+  }
+]

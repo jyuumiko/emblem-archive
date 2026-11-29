@@ -1,0 +1,113 @@
+[
+  {
+    "resource_id": "00236d5798a0c904a5e5f97a8f70f0d85e1c305011bec1fc52491d604adb0978",
+    "resource": "Dengeki:Filesystem/MG1/GMOP1.MES | Prelude:Filesystem/MG1/GMOP1.MES",
+    "shift": -1,
+    "expected_japanese": "レヴィン",
+    "english": "Lewyn",
+    "readings": [
+      {
+        "byte": "7A",
+        "expected": "レ",
+        "glyph_id": "G01123",
+        "sha256": "aa4b830575c2c0664b0a34426a86316eaa5d45a4b8b0ec5d610b2f80297d1d69",
+        "current_label": "ル"
+      },
+      {
+        "byte": "A1",
+        "expected": "ヴ",
+        "glyph_id": "G00168",
+        "sha256": "1e5585c08da216b6f43d611a361854a365611fcc9a80ed31a04546a8d5365190",
+        "current_label": "ォ"
+      },
+      {
+        "byte": "9D",
+        "expected": "ィ",
+        "glyph_id": "G00217",
+        "sha256": "26c9f73ebb495384524b9cf3b802c88dc540b672113b8206b1fdc47dbd56ae2f",
+        "current_label": "相"
+      },
+      {
+        "byte": "7E",
+        "expected": "ン",
+        "glyph_id": "G00049",
+        "sha256": "09a7fe4f94f2112727f77361884322439ce04151f6fc04e5c136f6edbc61d48f",
+        "current_label": "ヲ"
+      }
+    ]
+  },
+  {
+    "resource_id": "00236d5798a0c904a5e5f97a8f70f0d85e1c305011bec1fc52491d604adb0978",
+    "resource": "Dengeki:Filesystem/MG1/GMOP1.MES | Prelude:Filesystem/MG1/GMOP1.MES",
+    "shift": 0,
+    "expected_japanese": "レヴィン",
+    "english": "Lewyn",
+    "readings": [
+      {
+        "byte": "7A",
+        "expected": "レ",
+        "glyph_id": "G00134",
+        "sha256": "19208191b3f073dcea2ad04c2feed8c6fa76af6158fe630184d30935421ac999",
+        "current_label": "レ"
+      },
+      {
+        "byte": "A1",
+        "expected": "ヴ",
+        "glyph_id": "G00266",
+        "sha256": "2d6a7da51ec2c53c27b604c297984bce2b96d7e53639871fb29cc33b8b8f6f9d",
+        "current_label": "ヴ"
+      },
+      {
+        "byte": "9D",
+        "expected": "ィ",
+        "glyph_id": "G00159",
+        "sha256": "1ddba132450cacc622eb3efe3f7852ca2022be3fa990c123806b96d683289795",
+        "current_label": "ィ"
+      },
+      {
+        "byte": "7E",
+        "expected": "ン",
+        "glyph_id": "G00047",
+        "sha256": "098ce0cc501b4d4e20995e4a9dec3233c0c34b06588af412ea201586259e2e0e",
+        "current_label": "ン"
+      }
+    ]
+  },
+  {
+    "resource_id": "00236d5798a0c904a5e5f97a8f70f0d85e1c305011bec1fc52491d604adb0978",
+    "resource": "Dengeki:Filesystem/MG1/GMOP1.MES | Prelude:Filesystem/MG1/GMOP1.MES",
+    "shift": 1,
+    "expected_japanese": "レヴィン",
+    "english": "Lewyn",
+    "readings": [
+      {
+        "byte": "7A",
+        "expected": "レ",
+        "glyph_id": "G00286",
+        "sha256": "2fc02f791f72ed8ea6150689ad1f2e7363eb078e6a54c857ce715775c0a601ce",
+        "current_label": "日"
+      },
+      {
+        "byte": "A1",
+        "expected": "ヴ",
+        "glyph_id": "G00891",
+        "sha256": "86ac998cea8abb8e629ea8b243d6dbaca09a9118c8372416282917f4572b1dd5",
+        "current_label": ""
+      },
+      {
+        "byte": "9D",
+        "expected": "ィ",
+        "glyph_id": "G00714",
+        "sha256": "6dd074a37c1eb748d895f1f733203a176572d25af6a73a200f0c47448c2f21ba",
+        "current_label": "ゥ"
+      },
+      {
+        "byte": "7E",
+        "expected": "ン",
+        "glyph_id": "G00352",
+        "sha256": "379d916000d11022912977920edf4249511e4c6bfd63b93fed1db68028978a3c",
+        "current_label": "ガ"
+      }
+    ]
+  }
+]

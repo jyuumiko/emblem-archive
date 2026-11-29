@@ -1,0 +1,58 @@
+
+cff-version: "1.2.0"
+
+message: >-
+  If you use the software, documentation, decoding methodology,
+  technical discoveries or original research from this repository,
+  please cite this project.
+
+title: "Emblem Saga: Prototype Research and Reverse Engineering"
+
+type: software
+
+authors:
+  - name: "Emblem Saga Research Contributors"
+
+version: "1.0.0"
+
+license: MIT
+
+abstract: >-
+  An independent video game preservation and reverse-engineering
+  project investigating the Emblem Saga Dengeki prototype,
+  TearRing Saga Prelude prototype and retail TearRing Saga
+  for the Sony PlayStation.
+
+  The project investigates native text encoding, local glyph
+  reconstruction, ESMD message structures, PlayStation TIM
+  graphics, external colour palettes, executable data tables,
+  unused content, original campaign structures and historical
+  connections with the Fire Emblem series.
+
+  Research outputs include decoding utilities, comparative
+  analyses, technical documentation, Japanese text recovery,
+  contextual English translations and supporting binary evidence.
+
+keywords:
+  - Emblem Saga
+  - TearRing Saga
+  - Fire Emblem
+  - PlayStation
+  - Reverse Engineering
+  - Video Game Preservation
+  - Prototype Research
+  - Binary Analysis
+  - Text Reconstruction
+  - Glyph Decoding
+  - Graphics Reconstruction
+  - Digital Archaeology
+  - Unused Content
+  - Japanese Translation
+  - ESMD
+  - TIM
+  - RGB555
+  - MIPS
+
+
+repository-code: "https://github.com/jyuumiko/emblem-archive"
+date-released: "2026-11-30"

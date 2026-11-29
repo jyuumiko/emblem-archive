@@ -1,0 +1,51 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB57.MES | Prelude:Filesystem/MB1/MB57.MES
+HASH: daf3d1cba4d542cde56981fa8afb33353c4829bfec77ca871e3de413e48f72fc
+PAYLOAD SIZE: 1388
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]あ
+み。
+
+[00]
+
+[CTRL:58]ああ[CTRL:22][CTRL:50]いゥあ[CTRL:55]うゥああああっ……[CTRL:70][CTRL:80][CTRL:57]あ[40:FF]
+
+
+[CTRL:58]ああ[CTRL:22][CTRL:50]い[G01180][CTRL:1E]っほっほ……[CTRL:70][CTRL:10]始まったようだね[CTRL:70][CTRL:10]じゃあ、[CTRL:5D]あえあたしもぼちぼち[CTRL:10]やってあげようかね……[CTRL:70][CTRL:10]まずはあのボウヤから[CTRL:10]いただくとするか……[CTRL:70][CTRL:80]
+[00]
+
+[CTRL:58]ああ[CTRL:22][CTRL:57]あ苦[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウあ[G01565][CTRL:50]い調あ[CTRL:5A]いあほ[CTRL:54][CTRL:5E]ネト族！[CTRL:70][CTRL:10]あちらにネイファ族が！[CTRL:70][CTRL:80][CTRL:50]い[G00663]あネイファが！？[CTRL:70][CTRL:10]ばかな……[CTRL:70][CTRL:10]どうしてこんな事に……[CTRL:70][CTRL:80][CTRL:50]い調あこの[G00880][G00514]子さえなければ[CTRL:10]お切けできるのですが[CTRL:5D]あえ[CTRL:10]こちらからでは[G00506]けることができません[CTRL:70][CTRL:80][CTRL:51]い調あ[CTRL:50]いピ[CTRL:7A]シエはセネトとともに[CTRL:10]ネイファを見守っていて[CTRL:70][CTRL:10]私たちは他に出ロがないか[CTRL:10]調べてくるわ！[CTRL:70][CTRL:80][CTRL:50]い[G00663]あたのむカティナ！[CTRL:70][CTRL:10]このままではネイファが……[CTRL:70][CTRL:80][CTRL:57]あ[40:FF]
+
+
+
+[CTRL:58]ああ[CTRL:22][CTRL:5C]ああ[CTRL:50]いむ[CTRL:58]クク……[CTRL:70][CTRL:10]力がみなぎってきたぞ[CTRL:70][CTRL:10]国の並女ネイファよ[CTRL:70][CTRL:10][G01590]はお前の[G00647]だ[CTRL:70][CTRL:80][CTRL:50]いィあさようなら……[CTRL:70][CTRL:10]セネトお兄族……[CTRL:70][CTRL:10]どうか……[CTRL:70][CTRL:10][G00942]せに……[CTRL:70][CTRL:80]
+
+
+
+[CTRL:58]ああ[CTRL:22][CTRL:50]いィあああっ……[CTRL:70][CTRL:80]
+
+
+
+[CTRL:58]ああ[CTRL:22][CTRL:5C]ああ[CTRL:50]い[G00663]あネイファ！？[CTRL:70][CTRL:10]なぜだ、[CTRL:5D]あえグエン！！[CTRL:70][CTRL:10]なぜネイファを！！[CTRL:70][CTRL:10]くそっ！！[CTRL:70][CTRL:10]ネイファーーーーッ[CTRL:70][CTRL:80][CTRL:50]い調あセネト族[CTRL:70][CTRL:10]落ち[G01565]いてください！[CTRL:70][CTRL:80][CTRL:50]い[G00663]あ洋さない……[CTRL:70][CTRL:10]洋さないぞ、[CTRL:5D]あえグエン……[CTRL:70][CTRL:10]お前はこの手で殺してやる……[CTRL:70][CTRL:10]絶対に殺してやるッ……[CTRL:70][CTRL:80][CTRL:57]あ[40:FF]
+
+[00]
+
+[CTRL:58]ああ[CTRL:22][CTRL:57]あじ[CTRL:5C]ああ[CTRL:50]いむ[CTRL:25]はお前の[G00647]じゃな[CTRL:70][CTRL:10]水の並女メーヴェよ……[CTRL:70][CTRL:10]お前の落ち[G01565]き[G00320]った[G00610]夏は[CTRL:10]わしを[G00121]血たせる[CTRL:70][CTRL:10][G01079]き苦しむ族を見せてみよ！！[CTRL:70][CTRL:80][CTRL:50]い[40:FC]あリュナン族……[CTRL:70][CTRL:10]あなたにユトナ神の[CTRL:10]ご[G00663][G01647]がありますように……[CTRL:70][CTRL:80]
+
+
+
+[CTRL:58]ああ[CTRL:22][CTRL:50]い[40:FC]あリュナン族……[CTRL:70][CTRL:80]
+
+
+[CTRL:58]ああ[CTRL:22][CTRL:5C]ああ[CTRL:50]い[40:F2]あまさか……[CTRL:70][CTRL:10]エンテが……[CTRL:70][CTRL:10]そんな……[CTRL:70][CTRL:10]どうしてなんだ……[CTRL:70][CTRL:80][CTRL:50]いザ[CTRL:43]ュナン族[CTRL:70][CTRL:10]お気宿ちはわかりますが[CTRL:5D]あえ[CTRL:10]まだ戦いは続いています[CTRL:70][CTRL:10]労[G00264]への通[G01012]を見つけなければ[CTRL:10]どうすることもできぬのです！[CTRL:70][CTRL:80][CTRL:50]い[40:F2]あくっ……[CTRL:70][CTRL:80][CTRL:57]あ[40:FF]
+[00]
+
+[CTRL:58]ああ[CTRL:22][CTRL:57]あ守[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウあ[G01565][CTRL:5C]ああ[CTRL:50]いジあ[CTRL:5A]いあほ[CTRL:54][CTRL:43]チャード、[CTRL:5D]あえ本気なのだな[CTRL:70][CTRL:10]お前は死ぬことになるが[CTRL:5D]あえ[CTRL:10]それでもいいのだな[CTRL:70][CTRL:80][CTRL:50]いテあふっ……[CTRL:70][CTRL:10]俺も落ちぶれたものだ[CTRL:70][CTRL:10]あんな小娘一人[CTRL:10]どうにでもなれと思ったが[CTRL:5D]あえ[CTRL:10]俺の心がいうことを聞かぬ[CTRL:70][CTRL:80]さあ、[CTRL:5D]あえアフリード[CTRL:70][CTRL:10]俺の気が変わらぬうちにやってくれ[CTRL:70][CTRL:80][CTRL:50]いジあならばティーエの[G00055]に遊ってやろう[CTRL:70][CTRL:10]私の力を宿ってすれば[CTRL:5D]あえ[CTRL:10]結界を破ることなど[G01392][G01126]いことだ[CTRL:70][CTRL:80]
+
+[00]
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

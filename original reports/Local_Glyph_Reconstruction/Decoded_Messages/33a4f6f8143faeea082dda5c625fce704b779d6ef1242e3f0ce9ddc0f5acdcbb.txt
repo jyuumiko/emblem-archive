@@ -1,0 +1,57 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB20.MES | Prelude:Filesystem/MB1/MB20.MES
+HASH: 33a4f6f8143faeea082dda5c625fce704b779d6ef1242e3f0ce9ddc0f5acdcbb
+PAYLOAD SIZE: 536
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]点
+め。
+
+[00]
+
+[CTRL:58]点
+め[CTRL:50]前ヌ点オープニング、エルヴィン[CTRL:70][CTRL:80]
+
+[00]
+
+[CTRL:58]点
+め[CTRL:50]前ヌ点オープニング、リュナン[CTRL:70][CTRL:80]
+
+
+[CTRL:58]点
+め[CTRL:50]前ま[CTRL:5C]ーゼル出現メッセージ[CTRL:70][CTRL:80]
+
+
+[CTRL:58]点
+め[CTRL:50]前ま[CTRL:5C]ーゼル[G00224][G00235]ユニットになるメッセージ[CTRL:70][CTRL:80]
+[00]
+
+[CTRL:58]点
+め[CTRL:50]前ま[CTRL:8D]ラゴンナイト[G01670]らせた[CTRL:70][CTRL:80]
+
+
+[CTRL:58]点
+め[CTRL:50]前ま[CTRL:8D]ラゴンナイト[G01670]らせられなかった[CTRL:70][CTRL:80]
+
+[00]
+
+[CTRL:58]点
+め[CTRL:50]前ま[CTRL:A4]点前圧リュナン[CTRL:70][CTRL:80]
+
+[00]
+
+[CTRL:58]点
+め[CTRL:50]前ま[CTRL:A4]点前圧シーゼル[CTRL:70][CTRL:80]
+
+[00]
+
+[CTRL:58]点
+め[CTRL:50]前ア[CTRL:15]、なんだあんたら？[CTRL:70][CTRL:80]あいにくここには[CTRL:10]あんたらにやれるものは[CTRL:10]何もないぜ。[CTRL:70][CTRL:80]あーッ、[CTRL:10]その[G01534]に血づくなッ！[CTRL:10]何もない、[CTRL:10]何もないんだってば！[CTRL:70][CTRL:80]
+[00]
+
+[CTRL:58]点
+め[CTRL:50]前ア[CTRL:05]っ、その[G01379][G01150]のカギを[CTRL:10]宿ってるってことは、[CTRL:10][G01489]しぶりのお[G01315]さんだな。[CTRL:70][CTRL:80]よく来てくれた、[G00737][G00119]するぜ。[CTRL:10]ささ、この[G01534]から[G01162]へ行きな。[CTRL:70][CTRL:80]
+
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

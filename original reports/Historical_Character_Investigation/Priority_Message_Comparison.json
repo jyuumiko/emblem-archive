@@ -1,0 +1,166 @@
+[
+  {
+    "resource": "MG1/GMOP1.MES",
+    "builds": {
+      "Dengeki": {
+        "size": 50064,
+        "sha256": "00236d5798a0c904a5e5f97a8f70f0d85e1c305011bec1fc52491d604adb0978"
+      },
+      "Prelude": {
+        "size": 50064,
+        "sha256": "00236d5798a0c904a5e5f97a8f70f0d85e1c305011bec1fc52491d604adb0978"
+      },
+      "Final": {
+        "size": 50064,
+        "sha256": "00236d5798a0c904a5e5f97a8f70f0d85e1c305011bec1fc52491d604adb0978"
+      }
+    },
+    "changed": false
+  },
+  {
+    "resource": "MG1/GEVMSG02.MES",
+    "builds": {
+      "Dengeki": {
+        "size": 52028,
+        "sha256": "d3d2e34dc7a98ddc03cd8ac22fed37f88d2790ae4e3f2e2869dc4ec699ac3628"
+      },
+      "Prelude": {
+        "size": 52028,
+        "sha256": "d3d2e34dc7a98ddc03cd8ac22fed37f88d2790ae4e3f2e2869dc4ec699ac3628"
+      },
+      "Final": {
+        "size": 52012,
+        "sha256": "cc85781a4544f2b5204ebc638a8e50cb208977cdcc50ff2dfb09f5cb8073ab05"
+      }
+    },
+    "changed": true
+  },
+  {
+    "resource": "MG1/GEVMSG21.MES",
+    "builds": {
+      "Final": {
+        "size": 53384,
+        "sha256": "1363f1c39e3b7b2f1ea098d892618ccb0b0de272aab5135a7d753bd0bc3274ec"
+      }
+    },
+    "changed": false
+  },
+  {
+    "resource": "MG1/GEVMSG62.MES",
+    "builds": {
+      "Final": {
+        "size": 51008,
+        "sha256": "3c9fc7d9046b805c16623c1527db383af7c18e89b79f468b98cb9720d06825e3"
+      }
+    },
+    "changed": false
+  },
+  {
+    "resource": "MG1/GMSAVE.MES",
+    "builds": {
+      "Dengeki": {
+        "size": 50348,
+        "sha256": "e2b5f88af0cc8dad5e85bafc98432857fdb87b194364f9b1ee6edb6059d00a4b"
+      },
+      "Prelude": {
+        "size": 50352,
+        "sha256": "bf99080bf8319a07fbb631ef84808d7812b1122f2e391295a0dcf595a094708e"
+      },
+      "Final": {
+        "size": 50360,
+        "sha256": "7700c1b45dd03e811687c8c58d6f5557869df1be6d96c4340837e335e605db05"
+      }
+    },
+    "changed": true
+  },
+  {
+    "resource": "MG1/GMSAVEC.MES",
+    "builds": {
+      "Dengeki": {
+        "size": 50348,
+        "sha256": "72965b4ec7d461892aff441ddbf2f87f22b69bc19106497259a70392f36d5fa0"
+      },
+      "Prelude": {
+        "size": 50348,
+        "sha256": "acab7f16abcede449c84aa5132d797c48ca003372d6c3b2699819bf4291bb2c8"
+      },
+      "Final": {
+        "size": 50360,
+        "sha256": "3fc138d85045d7117c335a5f9b044417af68959e91be2d97e16ada051fd9814e"
+      }
+    },
+    "changed": true
+  },
+  {
+    "resource": "MB1/MB100.MES",
+    "builds": {
+      "Dengeki": {
+        "size": 51628,
+        "sha256": "eeb374b5c4f5235139cc19bcfbc13bf45bfd29f99c2f168d6eae59b47f245c0b"
+      },
+      "Prelude": {
+        "size": 51628,
+        "sha256": "eeb374b5c4f5235139cc19bcfbc13bf45bfd29f99c2f168d6eae59b47f245c0b"
+      },
+      "Final": {
+        "size": 53028,
+        "sha256": "49eabafdf5a2389b959da46011f3f03e8d2eed39f074a1aa8292643224aa8f8c"
+      }
+    },
+    "changed": true
+  },
+  {
+    "resource": "MB1/MB11.MES",
+    "builds": {
+      "Dengeki": {
+        "size": 54428,
+        "sha256": "f916538a9f6d084c37b0109a858dd47a2bd24deb73ca0830144df1186bf924e0"
+      },
+      "Prelude": {
+        "size": 54428,
+        "sha256": "f916538a9f6d084c37b0109a858dd47a2bd24deb73ca0830144df1186bf924e0"
+      },
+      "Final": {
+        "size": 54380,
+        "sha256": "e64d55c7548bb4fac447dd8076f9bb85a4cbd6a5644280e80c7710c6a2b3a307"
+      }
+    },
+    "changed": true
+  },
+  {
+    "resource": "MB1/MB7.MES",
+    "builds": {
+      "Dengeki": {
+        "size": 56168,
+        "sha256": "0d79d8a2730efe1bad40690267bcf32f57b1b8fd3e9a879aa3b3b34153689e17"
+      },
+      "Prelude": {
+        "size": 56168,
+        "sha256": "0d79d8a2730efe1bad40690267bcf32f57b1b8fd3e9a879aa3b3b34153689e17"
+      },
+      "Final": {
+        "size": 51804,
+        "sha256": "a3e09576444b8ae833e7672267b1f4cf89399313943f3032a0f2a87baccc133a"
+      }
+    },
+    "changed": true
+  },
+  {
+    "resource": "MB1/MB134.MES",
+    "builds": {
+      "Dengeki": {
+        "size": 50148,
+        "sha256": "a8b445f6c655cd23307f2271d1a6d638626d1022dfc507b0d32bf18df8475947"
+      },
+      "Prelude": {
+        "size": 50148,
+        "sha256": "a8b445f6c655cd23307f2271d1a6d638626d1022dfc507b0d32bf18df8475947"
+      },
+      "Final": {
+        "size": 50128,
+        "sha256": "51d4d4d7c8376e81a2217e40c022320c97ec513685052a2d92ef035c24e83874"
+      }
+    },
+    "changed": true
+  }
+]
