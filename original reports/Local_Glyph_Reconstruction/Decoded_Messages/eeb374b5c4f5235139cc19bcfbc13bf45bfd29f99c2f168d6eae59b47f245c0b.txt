@@ -1,0 +1,39 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB100.MES | Prelude:Filesystem/MB1/MB100.MES
+HASH: eeb374b5c4f5235139cc19bcfbc13bf45bfd29f99c2f168d6eae59b47f245c0b
+PAYLOAD SIZE: 2092
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]る
+娘。
+
+[00]
+
+[CTRL:58]るる[CTRL:22][CTRL:57]るこ[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウるす[CTRL:50]いタ
+ぉい聞る[CTRL:5A]いるふ[CTRL:54][CTRL:05]い、[CTRL:5D]るお待て[CTRL:70][CTRL:10]一体どうするつもりだ[CTRL:70][CTRL:80][CTRL:50]いタ[CTRL:39]からよぉ[CTRL:70][CTRL:10]おかしらが娘を連れて来いって[CTRL:10]言ってんだよ[CTRL:70][CTRL:10]それから先の事は聞いてねえ[CTRL:70][CTRL:10]まあ、[CTRL:5D]るお[G01413][G00936]はできるがよ[CTRL:70][CTRL:10]ぐひひひ……[CTRL:70][CTRL:80][CTRL:50]い聞るけっ[CTRL:5D]るお[CTRL:10]なんて攻らだ……[CTRL:70][CTRL:80]おい、[CTRL:5D]るおお前らのカシラに言っておけ[CTRL:70][CTRL:10]この娘は俺が[G00298]かる[CTRL:70][CTRL:10][G00409][G00890]があるなら[CTRL:10]いつでも相手になってやるとな[CTRL:70][CTRL:80][CTRL:50]いタ[CTRL:15]んだとぉ！[CTRL:70][CTRL:10]たかが精長ふぜいが[CTRL:10]大ロをたたくんじゃねえよ[CTRL:70][CTRL:80]どうせ仕事にあぶれていたところを[CTRL:10]おかしらに[G01026]われたんだろうが[CTRL:5D]るお[CTRL:10]タさら被けようったって[CTRL:10]そうはいかねえぜ[CTRL:70][CTRL:80][CTRL:50]い聞るなんだ？[CTRL:70][CTRL:10]やるつもりか[CTRL:70][CTRL:80][CTRL:50]いタ[CTRL:DD][G00263]だ[CTRL:70][CTRL:10]おい、[CTRL:5D]るおみんな[CTRL:10]このクソッタレをやっちまえ！[CTRL:70][CTRL:80][CTRL:57]る面
+
+
+
+[CTRL:58]るる[CTRL:22][CTRL:57]るす[CTRL:5C]るる[CTRL:50]い聞るよお、[CTRL:5D]るお大又六か[CTRL:70][CTRL:80][CTRL:50]いえるええ、[CTRL:5D]るおありがとう……[CTRL:70][CTRL:80][CTRL:50]い聞る俺はエリアルの精長サムソンだ[CTRL:70][CTRL:10]お前のような娘が、[CTRL:5D]るお一体どうしたんだ[CTRL:70][CTRL:80][CTRL:50]いえる私はトレンテ北神殿の[CTRL:10]エリシャっていいます[CTRL:70][CTRL:10]マルス神殿に用があって[CTRL:10]ウエルトまで来ましたが[CTRL:5D]るお[CTRL:10]その[G00915]中で山成たちに[G01635]われたの[CTRL:70][CTRL:80][CTRL:50]い聞るふーん……[CTRL:70][CTRL:10]そいつはとんだ[G00401]難だったな[CTRL:70][CTRL:10]お前は魔道士のようだが[CTRL:5D]るお[CTRL:10][G00077]は使えるのか[CTRL:70][CTRL:80][CTRL:50]いえる[G00316]と国の魔法なら少しだけ[CTRL:5D]るお[CTRL:10]このブレンサンダーが私の[G01102]用魔法です[CTRL:70][CTRL:80][CTRL:50]い聞る魔道士なら山成を側すくらい[G01145][G00060]だろう[CTRL:70][CTRL:10]どうして戦わなかったんだ[CTRL:70][CTRL:80][CTRL:50]いえるアフリード族の[G01177]めがあります[CTRL:70][CTRL:10]よほどのことがない[G01247]り[CTRL:5D]るお[CTRL:10]人を傷つける事はできません[CTRL:70][CTRL:80][CTRL:50]い聞るアフリード？[CTRL:70][CTRL:10]おい、[CTRL:5D]るおまさかあの[CTRL:10]伝誇の魔道士じゃあるまいな[CTRL:70][CTRL:80]カナンの国の魔道士と呼ばれ[CTRL:5D]るお[CTRL:10]実力では父頼であるエーゼンバッハをも[CTRL:10][G01541]ぐと言われていた男だ[CTRL:70][CTRL:80][CTRL:50]いえるあっ……[CTRL:70]ごめんなさい[CTRL:70][CTRL:10]その人とは進います！[CTRL:70][CTRL:80][CTRL:50]い聞るそうだろうな[CTRL:70][CTRL:10]攻は十激年前に死んだはずだ[CTRL:70][CTRL:10]魔竜クラニオンと戦って[CTRL:10][G01344][G01228]の[G01570]に[G00571]かれたと[CTRL:5D]るお[CTRL:10][G01127]遊[G00940]人も[G01316]っているくらいだからな[CTRL:70][CTRL:10]まさか生きているはずは[CTRL:10]ないだろう……[CTRL:70][CTRL:80][CTRL:57]る面
+
+
+[CTRL:58]るる[CTRL:22][CTRL:50]い誇[BANK:41]っ[41:CB][CTRL:5D]あおどいつもさいつも[CTRL:10][41:97][41:9A]ちガコ[CTRL:70][CTRL:10]もういい[41:CB][CTRL:5D]あおせが[41:9D]ってやあ[CTRL:70][CTRL:10]どさからでもかかってけやがれ[41:C9][CTRL:70][CTRL:80]
+
+
+
+[CTRL:58]るる[CTRL:22][CTRL:57]るつ[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウる六[CTRL:50]い苦る[CTRL:50]い手る[CTRL:5A]いるふ[CTRL:54][BANK:41]きっぃぃ[CTRL:70][CTRL:10][41:9E][41:9F]しち[41:A2]にはみしちものはなかっちな[CTRL:70][CTRL:80][CTRL:50]い[41:9E]あ[41:A3][41:C8]ム[41:A7][41:CB][CTRL:5D]あおみぴぷ[41:CA][CTRL:70][CTRL:10][41:A8][41:A9]はない[41:CA][CTRL:70][CTRL:80][CTRL:50]い[41:B0]あ[41:8E]カタき[CTRL:70][CTRL:10]さのせが[41:A5][41:A6]などにやられあものか[CTRL:70][CTRL:80][CTRL:50]い[41:9E]あよかっちぃぃ[CTRL:70][CTRL:10]でも[41:CB][CTRL:5D]あおくまり[41:AA][41:B2]はしないでね[CTRL:70][CTRL:80][CTRL:50]い[41:B0]あごかってあって[CTRL:70][CTRL:10][41:AB][41:AC]すあな[CTRL:70][CTRL:80][CTRL:50]い[41:9E]あうんぃぃ[CTRL:70][CTRL:80]
+
+[00]
+
+[CTRL:58]るる[CTRL:22][CTRL:50]い聞るおい[CTRL:70][CTRL:10]なんだか[G00832]しそうだな[CTRL:70][CTRL:10]俺も仲間に[G00663]えてくれないか[CTRL:70][CTRL:80][CTRL:50]い手るなんだ、[CTRL:5D]るおお前は？[CTRL:70][CTRL:80][CTRL:50]い聞る俺はサムソンだ[CTRL:70][CTRL:10]これでもエリアルでは[CTRL:5D]るお[CTRL:10]ちっとは名の通った[G00158]戦士なんだぜ[CTRL:70][CTRL:80][CTRL:50]い手るエリアルの精長か……[CTRL:70][CTRL:10]いいだろう[CTRL:70][CTRL:10]命が[G01326]しくなけりゃついてきな[CTRL:70][CTRL:80]
+
+[00]
+
+[CTRL:58]るる[CTRL:22][CTRL:5C]るる[CTRL:50]い手るそう言えば[CTRL:10][G01635]われていた娘がいたな[CTRL:70][CTRL:10]おい[CTRL:5D]るお[CTRL:10]こっちへ来いよ[CTRL:70][CTRL:80][CTRL:50]いえる……[CTRL:70][CTRL:80][CTRL:50]い手るなんだよ、[CTRL:5D]るおその顔は[CTRL:70][CTRL:10]切けてやったのに礼の一つもなしか[CTRL:70][CTRL:80][CTRL:50]いえるあなたたちは何者なの[CTRL:70][CTRL:10]山成、[CTRL:5D]るおそれとも[G00969]成面なの[CTRL:70][CTRL:80][CTRL:50]い手るふっ……[CTRL:70]これだから女は[G00508]る[CTRL:70][CTRL:10]俺たちは[G00590]とロマンを求めて[CTRL:10]世界を所する[G01071]険者だ[CTRL:70][CTRL:10]そこらの[G00969]人と[CTRL:10]同じにしてもらっちゃ[G00508]るぜ[CTRL:70][CTRL:80][CTRL:50]いえるそうなの……[CTRL:70][CTRL:10]じゃ私もご一術していいかしら[CTRL:70][CTRL:10]リグリア善に行って[CTRL:5D]るお[CTRL:10]その後サリア神殿に行きたいんだけど[CTRL:70][CTRL:80][CTRL:50]い手るおい[CTRL:5D]るお[CTRL:10]俺たちはお前のボディーガードかよ[CTRL:70][CTRL:80][CTRL:50]いえるだめなの？……[CTRL:70][CTRL:80][CTRL:50]い手るまあ……[CTRL:70]いいさ[CTRL:70][CTRL:10]俺たちもサリア神殿に行くつもりだ[CTRL:70][CTRL:10]ついてきたければ呼きにしな[CTRL:70][CTRL:80][CTRL:50]いえるありがとう[CTRL:70][CTRL:10]私、[CTRL:5D]るおエリシャっていいます[CTRL:70][CTRL:80][CTRL:50]い手る俺はホームズだ[CTRL:70][CTRL:80][CTRL:51]い手る[CTRL:50]い苦るあたしはカトリ[CTRL:70][CTRL:10]よろしくね、[CTRL:5D]るおエリシャさん[CTRL:70][CTRL:80]
+
+[00]
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

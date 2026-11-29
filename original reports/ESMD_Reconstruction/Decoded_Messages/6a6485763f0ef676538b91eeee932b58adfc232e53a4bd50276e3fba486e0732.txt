@@ -1,0 +1,29 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB204.MES
+HASH: 6a6485763f0ef676538b91eeee932b58adfc232e53a4bd50276e3fba486e0732
+PAYLOAD SIZE: 236
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58:00][CTRL:22]。
+
+[00]
+
+[CTRL:58:00][CTRL:22][CTRL:50:C200]このマップの対戦情親の誇明をするわね[CTRL:70][CTRL:80]このマップの属性は絶[G00875][CTRL:10]待に絶[G00875]で経難をつんだ人は[CTRL:10]ちょっぴり有利かもね[CTRL:70][CTRL:80]プレイヤーの拠点は
+
+
+
+ここと[CTRL:70]
+[00]
+
+ここ[CTRL:70]
+
+
+
+先に拠点を取られるか、リーダーがやられた方が白けになります[CTRL:70][CTRL:10]
+[00]
+
+それじゃ行くわよ！[CTRL:10][CTRL:26]レディ・・・・・[CTRL:21]石0！！[CTRL:70]
+[00]
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

@@ -1,0 +1,58 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB25.MES | Prelude:Filesystem/MB1/MB25.MES
+HASH: 71cb7f45cdbc1b02f2a20b5167f1edfc9d235672b04d97cea54376c7d2b4eba2
+PAYLOAD SIZE: 2592
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]長
+事。
+
+[00]
+
+[CTRL:58]長長[CTRL:22][CTRL:57]長と[CTRL:50]い地[CTRL:24]い[G00873]の精長……[CTRL:70][CTRL:10]ジュリアか……[CTRL:70][CTRL:80][CTRL:50]い王[CTRL:15]、[CTRL:5D]長おなに！？[CTRL:70][CTRL:10]お前は誰だ！[CTRL:70][CTRL:80][CTRL:50]い地[CTRL:07]は俺をシュラムの死神と呼ぶ……[CTRL:70][CTRL:80][CTRL:50]い王[CTRL:5C]ュラムの死神……[CTRL:70]剣士ヴェガ！？[CTRL:70][CTRL:80][CTRL:50]い地[CTRL:05]前は[G00591]をあがなわねばならぬ[CTRL:70][CTRL:10][G00746][G01322]へは、[CTRL:5D]長お俺が遊ってやろう……[CTRL:70][CTRL:80]
+[00]
+
+[CTRL:58]長長[CTRL:22][CTRL:57]長わ[CTRL:5C]長長[CTRL:50]い王[CTRL:0D]っ……[CTRL:70]さすがね……[CTRL:70][CTRL:10]シュラムの死神とは……[CTRL:10][CTRL:70]よく言ったもの……[CTRL:70][CTRL:80][CTRL:50]い地[CTRL:05]前の剣には[G01163]りがない[CTRL:70][CTRL:10]なぜだ、[CTRL:5D]長お女……[CTRL:70][CTRL:10]お前は本当に[G00591]人なのか[CTRL:70][CTRL:80][CTRL:50]い王[CTRL:1B]が[G00591]人？……[CTRL:70][CTRL:80][CTRL:50]い地[CTRL:87]ムセリアの[G01094]守六人を殺した[CTRL:70][CTRL:10]俺はそう聞いている[CTRL:70][CTRL:80][CTRL:50]い王[CTRL:1B]は……[CTRL:70][CTRL:10]殺してなんて……[CTRL:70][CTRL:10]いない……[CTRL:70][CTRL:80][CTRL:50]い地[CTRL:4D]…お前の言うことが事実なら[CTRL:5D]長お[CTRL:10]俺はあの男を殺さねばならん[CTRL:70][CTRL:80]女、[CTRL:5D]長おその命はしばらくあずけておこう[CTRL:70][CTRL:10]このいやしのしずくを使うがいい[CTRL:70][CTRL:80][CTRL:57]長ィ
+[00]
+
+[CTRL:58]長長[CTRL:22][CTRL:57]長う[CTRL:5A]い[CTRL:1E][CTRL:54]
+礼長ら[CTRL:50]い地
+[G00746]い長し[CTRL:54][CTRL:4D]…[G00026]物のにおいがする……[CTRL:70][CTRL:10]ようやく見つけたか……[CTRL:70][CTRL:80]
+
+[00]
+
+[CTRL:58]長長[CTRL:22][CTRL:50]いュ[CTRL:0D]っ……[CTRL:70][CTRL:10]不[G00953][G00220]ないヤツめ……[CTRL:70][CTRL:80]やむを得ぬ……[CTRL:70][CTRL:10]ここはひとまず退くしかあるまい……[CTRL:70][CTRL:80]
+[00]
+
+[CTRL:58]長長[CTRL:22][CTRL:50]い申[CTRL:78]ュナン王子……[CTRL:70][CTRL:10]さすがだな……[CTRL:70][CTRL:80]
+
+
+[CTRL:58]長長[CTRL:22][CTRL:5A]い[CTRL:1E][CTRL:54]
+礼長六[CTRL:50]い世
+良い留長[CTRL:50]い世
+[G00746]い長し[CTRL:54][CTRL:78]ュナン族[CTRL:5D]長お[CTRL:10]市内は全て前圧いたしましたぞ[CTRL:70][CTRL:10]市民らは[G01383]中にあふれて[CTRL:10]我らの勝利を[G01255]っております[CTRL:70][CTRL:80]市良がお礼を申し上げたいと[CTRL:10]歩っておりますが[CTRL:5D]長お[CTRL:10]いかがいたしましょう？[CTRL:70][CTRL:80][CTRL:55]俺留長長[CTRL:50]い留長お会いする[CTRL:70][CTRL:10]お通ししてくれ[CTRL:70][CTRL:80][CTRL:51]い世
+良い初[CTRL:78]ュナン王子族[CTRL:5D]長お[CTRL:10]持を解放していただき[CTRL:10]ありがとうございます[CTRL:70][CTRL:80]市民一同になりかわり[CTRL:10]お礼を申し上げます[CTRL:70][CTRL:80][CTRL:50]い留長いえ、[CTRL:5D]長お持中での戦いは[CTRL:10]将として最も[G00678]けるべきことなのに[CTRL:5D]長お[CTRL:10]私の力が[G00101]らず申し訳ありません[CTRL:70][CTRL:80][CTRL:50]い初[CTRL:02]やいや[CTRL:70][CTRL:10]リュナン王子は寝にたがわず[CTRL:10]血[G01445]なお方でございます[CTRL:70][CTRL:80]あの市民たちの[CTRL:10][G01461]びをごらんなさいませ[CTRL:70][CTRL:10]パイロンが朝主となってからの[G00994]世は[CTRL:10]それはもう[G00045]いもので[CTRL:5D]長お[CTRL:10]人タは[G00251]え[G01616]らしておりました[CTRL:70][CTRL:80][CTRL:55]俺留長
+良い留長パイロンとは一体何者なのですか？[CTRL:70][CTRL:80][CTRL:50]い初[CTRL:EF]はこの持の[CTRL:10]小彼人にすぎぬ男でしたが[CTRL:5D]長お[CTRL:10]あの手この手で出世を果たし[CTRL:70][CTRL:10]先王がバルトで戦死された頂は[CTRL:5D]長お[CTRL:10]この持に[G00617]留するマール軍の[CTRL:10][G00082]運己となっておりました[CTRL:70][CTRL:80]帝国に[G00061]返ったイストリア王国軍の[CTRL:10][G00012]下に対して[CTRL:5D]長お[CTRL:10]リチャード王子は[G01104]せ康めの軍隊を[CTRL:10][G00082]運して北上なされたのですが[CTRL:70][CTRL:10]その[G01665]を[G01640]って[CTRL:10]パイロンは王空を[G01619]朝し[CTRL:5D]長お[CTRL:10]王子軍を[G00150]後から収撃したのです[CTRL:70][CTRL:80]まさかの東初りにマール軍は敗退し[CTRL:5D]長お[CTRL:10]リチャード王子は一[G01442]りの家[G01321]らと兵に[CTRL:10]魂くラトビアまで[CTRL:10]落ち[G01217]びてゆかれました[CTRL:70][CTRL:80]パイロンはその[G00034]により[CTRL:5D]長お[CTRL:10]マール朝を[G00467]合した[CTRL:10]イストリア王ギュネスから[CTRL:70][CTRL:10]このマール[G00659]を[CTRL:10]朝地として与えられたのです[CTRL:70][CTRL:80][CTRL:50]い留長市良、[CTRL:5D]長おマール王空はタもイストリアに[CTRL:10][G01619]朝されているのでしょうか？[CTRL:70][CTRL:10]リチャード軍が[CTRL:10][G00937]っていると聞きましたが[CTRL:70][CTRL:80][CTRL:50]い初[CTRL:1F]れについては[CTRL:5D]長お[CTRL:10]つい先ほど知らせが入りましてな[CTRL:70][CTRL:80]イストリア軍は北に[G01411]退し[CTRL:5D]長お[CTRL:10]リチャード族は無事[CTRL:10]ご帰[G01546]なされたそうです[CTRL:70][CTRL:10]本当に、[CTRL:5D]長おなんと申してよいのやら……[CTRL:70][CTRL:10]我タマール市民にとってタ日ほど[CTRL:10][G01461]ばしい日はありませぬ[CTRL:70][CTRL:80]リュナン族のことも[CTRL:10]王空には知らせておりまして[CTRL:5D]長お[CTRL:10]リチャード王子はぜひお会いしたいと[CTRL:10]申されております[CTRL:70][CTRL:10]どうか行っては下されまいか[CTRL:70][CTRL:80][CTRL:55]俺留長長[CTRL:50]い留長ええ、[CTRL:5D]長お[G01461]んでお[G01144]いいたしましょう[CTRL:70][CTRL:80]リチャード王子[CTRL:5D]長お[CTRL:10]それにレダ同盟のティー[BANK:41]エ[BANK:40]王女には[CTRL:5D]長お[CTRL:10]ぜひ一[BANK:41]夏[CTRL:5D]エ[G01286][CTRL:10][BANK:40]お[BANK:41]目[BANK:40]にかかりたいと[BANK:41]思[BANK:40]っておりました[CTRL:70][CTRL:80]
+[00]
+
+[CTRL:58]長長[CTRL:22][CTRL:57]長し[CTRL:5A]い[CTRL:1E][CTRL:54]
+礼長て[CTRL:50]い[G00061]
+良いが
+[G00746]い長し[CTRL:54][CTRL:23]ういいぜ[CTRL:70][CTRL:10][BANK:41][G01286][BANK:40]るなり[BANK:41][G00571][BANK:40]くなり[BANK:41]呼[BANK:40]きにしな！[CTRL:70][CTRL:80][CTRL:50]い[G00061][CTRL:0D]っ……[CTRL:70]こやつめ[CTRL:70][CTRL:80]おい、[CTRL:5D]長おこの男を[BANK:41][G01148][BANK:40]に放り[BANK:41]必[BANK:40]んでおけ[CTRL:70][CTRL:10]後で[BANK:41]様[BANK:40]というほど[BANK:41][G00126][G00279][BANK:40]にかけてやる！！[CTRL:70][CTRL:80][CTRL:51]いが
+良い対
+守く[BANK:40]知いたしました[CTRL:70][CTRL:80]ところで[BANK:41]官南[BANK:40]、[CTRL:5D]長お[BANK:41]戦[BANK:40]が[G00937]っておりますが[CTRL:5D]長お[CTRL:10]いかがいたしましょう[CTRL:70][CTRL:80][CTRL:50]い[G00061][CTRL:15]んだと！？[CTRL:70][CTRL:10]くっ……[CTRL:70]ネ[BANK:41]ズミ[BANK:40]どもめ[CTRL:70][CTRL:10]わしが[BANK:41][G00119][BANK:40]え撃ってやる！[CTRL:70][CTRL:80][CTRL:57]長ィ
+[00]
+
+[CTRL:58]長長[CTRL:22][CTRL:57]長し[CTRL:5A]い[CTRL:1E][CTRL:54]
+礼長て[CTRL:50]い[G00061]
+良い対
+[G00746]い長し[CTRL:54]
+守さす[BANK:40]、[CTRL:5D]長お[BANK:41]戦[BANK:40]が[G00937]っておりますが[CTRL:5D]長お[CTRL:10]いかがいたしましょう[CTRL:70][CTRL:80][CTRL:50]い[G00061][CTRL:15]んだと！？[CTRL:70][CTRL:10]くっ……[CTRL:70]ネ[BANK:41]ズミ[BANK:40]どもめ[CTRL:70][CTRL:10]わしが[BANK:41][G00119][BANK:40]え撃ってやる！[CTRL:70][CTRL:80][CTRL:50]い対
+守と[BANK:40]の[BANK:41][G01605][G00707][BANK:40]はどうするので？[CTRL:70][CTRL:80][CTRL:50]い[G00061][CTRL:3E]かめ[BANK:41]ッ[BANK:40]、[CTRL:5D]長おわしは[BANK:41][G01644][BANK:40]しいのだ！[CTRL:70][CTRL:10]お前たちで勝手にやっておけ！[CTRL:70][CTRL:80][CTRL:57]長ィ
+[00]
+
+[CTRL:58]長長[CTRL:22][CTRL:50]いが[CTRL:4C]む……[CTRL:70][CTRL:10]セネー[BANK:41]善[BANK:40]はもう落ちたようなもんだな[CTRL:70][CTRL:80]レ[BANK:41]ニ[BANK:40]ーのことが[BANK:41]気[BANK:40]がかりだが[CTRL:5D]長お[CTRL:10]まあ、[CTRL:5D]長おあの[BANK:41]連[BANK:40]中になら[CTRL:10][BANK:41]正[BANK:40]せておいても[BANK:41]大又[BANK:40]六だろう……[CTRL:70][CTRL:80]
+
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

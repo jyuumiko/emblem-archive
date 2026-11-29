@@ -1,0 +1,27 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB201.MES
+HASH: 2d0d0db64dcab608e5e0612838165ab3f1fffa59ff8286c2136ef0dbe6228bd0
+PAYLOAD SIZE: 284
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58:00][CTRL:22]。
+
+[00]
+
+[CTRL:58:00][CTRL:22][CTRL:50:C200]このマップの対戦情親の誇明をするわね[CTRL:70][CTRL:80]このマップの属性は辺資[CTRL:10]待に辺資で経難をつんだ人は[CTRL:10]ちょっぴり有利かもね[CTRL:70][CTRL:10]辺資の戦士なら[G00057]中らへんの[G00239]地もへっちゃらよ[CTRL:70][CTRL:80]プレイヤーの拠点は、
+
+[00]
+
+ここと[CTRL:70]
+[00]
+
+ここ[CTRL:70]
+
+
+
+先に拠点を取られるか、リーダーがやられた方が白けになります[CTRL:70][CTRL:10]山[G01591]の[G01639][G00589]には変な生き物が[G01324]んでるから気をつけてね[CTRL:70][CTRL:80]それじゃ行くわよ！[CTRL:10][CTRL:26]レディ・・・・・[CTRL:21]石0！！[CTRL:70]
+
+[00]
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

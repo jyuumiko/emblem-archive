@@ -1,0 +1,33 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB121.MES | Prelude:Filesystem/MB1/MB121.MES
+HASH: 164756487bedaec3aabd953126fc5344d9a1bde887e95c65704d4c9e1afdf7af
+PAYLOAD SIZE: 1564
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]許
+ね
+
+
+[CTRL:58]許許[CTRL:22][CTRL:57]許き[CTRL:5A]い[CTRL:1E][CTRL:54]
+ず許し[CTRL:50]い[G00685]許[CTRL:50]いさ許[CTRL:5A]い許神[CTRL:54][CTRL:84]カリア将軍[CTRL:70][CTRL:10]見[G00718]れぬ者どもが[CTRL:10]持に[G00027]入してまいりました[CTRL:70][CTRL:80][CTRL:50]い[G00685]許何者だ？[CTRL:70][CTRL:80][CTRL:50]いさ許たぶん[G00969]成面だと思われますが[CTRL:5D]許う[CTRL:10]許しい事はわかりません[CTRL:70][CTRL:80][CTRL:50]い[G00685]許まあよい[CTRL:70][CTRL:10]何者であろうと[CTRL:5D]許う[CTRL:10]持に[G00027]入する者は撃破せよ[CTRL:70][CTRL:80][CTRL:50]いさ許はっ、[CTRL:5D]許う[G00625]知いたしました！[CTRL:70][CTRL:80][CTRL:57]許面
+
+
+
+[CTRL:58]許許[CTRL:22][CTRL:50]い[G00685]許よかろう[CTRL:70][CTRL:10]私が相手になってやろう[CTRL:70][CTRL:80]
+
+
+[CTRL:58]許許[CTRL:22][CTRL:57]許わ[CTRL:5A]い[CTRL:1E][CTRL:54]
+ず許皇[CTRL:50]い手許[CTRL:50]いオ許[CTRL:50]い手許[CTRL:5A]い許神[CTRL:54][CTRL:56]トリ[CTRL:70][CTRL:10]何をしているんだ？[CTRL:70][CTRL:80][CTRL:50]いオ許この人、[CTRL:5D]許うまだ息があるの[CTRL:70][CTRL:10]切けてあげたいの[CTRL:70][CTRL:80][CTRL:50]い手許そいつは戦のボスだぜ[CTRL:70][CTRL:10]放っておきな[CTRL:70][CTRL:80][CTRL:50]いオ許もう少しなの[CTRL:70][CTRL:10]ホームズは[G00674]かにして！[CTRL:70][CTRL:80][CTRL:50]い手許げっ……[CTRL:70][CTRL:80][CTRL:50]いオ許ユトナ神よ……[CTRL:70][CTRL:10]この者を[G00537]れみたまえ……[CTRL:70][CTRL:80][CTRL:5D]許神[CTRL:51]い手許[CTRL:50]い[G00685]許ううっ……[CTRL:70][CTRL:80][CTRL:50]いオ許あっ、[CTRL:5D]許う気が付いたのね[CTRL:70][CTRL:10]よかった……[CTRL:70][CTRL:80][CTRL:50]い[G00685]許お前は誰だ……[CTRL:70][CTRL:10]なぜ私を切けたのだ……[CTRL:70][CTRL:80][CTRL:50]いオ許私が切けたのではありません[CTRL:70][CTRL:10]すべてはユトナ神の[G01011]心です[CTRL:70][CTRL:80][CTRL:50]い[G00685]許！……[CTRL:70][CTRL:10]その助論は……[CTRL:70][CTRL:10]まさか……[CTRL:70]あなたは……[CTRL:70][CTRL:80][CTRL:50]いオ許えっ！？……[CTRL:70][CTRL:80][CTRL:50]い[G00685]許そうか……[CTRL:70][CTRL:10]ご無事でおられたのか……[CTRL:70][CTRL:10]よかった……[CTRL:70][CTRL:80][CTRL:51]いオ許[CTRL:50]い手許おい[CTRL:5D]許う[CTRL:10]どういうことだ[CTRL:70][CTRL:10]お前はカトリを知っているのか！[CTRL:70][CTRL:80][CTRL:50]い[G00685]許この方はサリア王国の王女[CTRL:5D]許う[CTRL:10]マリア族だ[CTRL:70][CTRL:10]その[G00841]皇の助論がなによりの[G00385]拠だ[CTRL:70][CTRL:80][CTRL:51]い手許[CTRL:50]いオ許えっ？……[CTRL:70][CTRL:80][CTRL:50]い[G00685]許十激年前のことだ[CTRL:70][CTRL:10]反[G01372]を成[G00034]させたアハブ大王は[CTRL:5D]許う[CTRL:10]私に生まれたばかりの姫を[CTRL:10]殺すように命じた[CTRL:70][CTRL:80]私は姫を[G00768]いて森に出たが[CTRL:5D]許う[CTRL:10]どうしても殺す事ができず[CTRL:5D]許う[CTRL:10]たまたま出会った所の神己に[CTRL:10]姫を[G01375]ねた[CTRL:70][CTRL:80]それがまさか[CTRL:10]もう一夏お会いできようとは[CTRL:10]これもユトナ神のお[G01517]きなのか……[CTRL:70][CTRL:80]マリア姫、[CTRL:5D]許うお洋しください[CTRL:70][CTRL:10]私は主君である[CTRL:10]アハブ大王の命に[G00864]らえず[CTRL:5D]許う[CTRL:10]サリア王家の滅亡に手を[G00100]してしまった[CTRL:70][CTRL:10]その[G00591]は[G00525]死に[G00618]いたします……[CTRL:70][CTRL:80][CTRL:51]いオ許[CTRL:50]い手許[CTRL:55]あ手許許ということは[CTRL:5D]許う[CTRL:10]カトリの[G00685]頼を殺したのも[CTRL:10]お前だということか[CTRL:70][CTRL:10]もしそうなら俺は絶対に洋さないぜ[CTRL:70][CTRL:80][CTRL:50]い[G00685]許いや[CTRL:70][CTRL:10]これはアハブ大王と[CTRL:10]私しか知らぬことだが[CTRL:5D]許う[CTRL:10]王も王記もご存命でおられる[CTRL:70][CTRL:80]サリア古城の地下[G01148]に[G01635]われているが[CTRL:5D]許う[CTRL:10]お二方とも命に[G01091]状は無い[CTRL:70][CTRL:80]頭む……[CTRL:70][CTRL:10]どうかお二人をお救いしてくれ[CTRL:70][CTRL:80]私も一夏は無くした命だ[CTRL:70][CTRL:10]これからはサリア王家のために[CTRL:10][G01630]かせてもらいたいのだ[CTRL:70][CTRL:80]
+
+
+
+[CTRL:58]許許[CTRL:22][CTRL:57]許…[CTRL:5C]許許[CTRL:50]い手許ここが[G00599][G00767]の信か……[CTRL:70][CTRL:10]あの[G00804]り信が直らない[G01247]り[CTRL:5D]許う[CTRL:10]先へ達むのは無理だな……[CTRL:70][CTRL:80]さっさと魔[G00868]を側して[CTRL:10]引き上げるとするか[CTRL:70][CTRL:80][CTRL:57]許面
+
+
+
+[CTRL:58]許許[CTRL:22][CTRL:57]許す[CTRL:50]いろ許メーメル[G01639][G00589]のことだが[CTRL:5D]許う[CTRL:10]あんたらがアークオープスを側すから[CTRL:5D]許う[CTRL:10]タ夏はドラゴンゾンビが[CTRL:10][G01324]み[G01565]いたって話だぜ[CTRL:70][CTRL:10]あーあ[CTRL:5D]許う[CTRL:10]よけいに[G00554]側なことになっちまったな[CTRL:70][CTRL:80][CTRL:57]許面
+
+
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

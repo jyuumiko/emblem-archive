@@ -1,0 +1,17 @@
+RESOURCE: Prelude:Filesystem/MB1/MB218.MES
+HASH: cc4547b36bc530e82f8f24c10e9ad2f4a33061cdc775d599baf7d828c3c39cf4
+PAYLOAD SIZE: 188
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]明
+め。
+
+[00]
+
+[CTRL:58]明
+め[CTRL:50]有リ[CTRL:0A]のマップの対戦情親の誇明をするわね[CTRL:70][CTRL:80]このマップの属性は平地[CTRL:10]待に平地で経難をつんだ人は[CTRL:10]ちょっぴり有利かもね[CTRL:70][CTRL:80]このマップはプレイヤーの拠点がないので[CTRL:70][CTRL:10]先にリーダーがやられた方が白けになります[CTRL:70][CTRL:80]それじゃ行くわよ！[CTRL:10][CTRL:70][CTRL:26]レディ……………[CTRL:21]石0！！[CTRL:70]
+[00]
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

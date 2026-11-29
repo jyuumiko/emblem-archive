@@ -1,0 +1,17 @@
+{
+  "image": "DENGEKIPSD43.BIN",
+  "raw_bytes": 723214128,
+  "sector_size": 2352,
+  "sector_payload_offset": 24,
+  "sector_count": 307489,
+  "volume_base_lba": 0,
+  "system_id": "PLAYSTATION",
+  "volume_id": "DENGEKIPSD43",
+  "volume_space_size": 307639,
+  "publisher": "MEDIAWORKS",
+  "data_preparer": "",
+  "application_id": "PLAYSTATION",
+  "creation_date": "2001012200000000\u0000",
+  "modification_date": "2001030120000000\u0000",
+  "raw_sha256": "ac6643686e37031b1a6cfc25352dc0c19a2ca9a0ddfed01588a3d2e20d37e474"
+}

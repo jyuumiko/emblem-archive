@@ -1,0 +1,32 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB210.MES
+HASH: d01fcc39b00868424b4f59a4d9ece95d3ab2d1b5acf800b08f8592a72310988c
+PAYLOAD SIZE: 280
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]明
+め。
+
+[00]
+
+[CTRL:58]明
+め[CTRL:50]有リ[CTRL:0A]のマップの対戦情親の誇明をするわね[CTRL:70][CTRL:80]このマップの属性は山[G01303][CTRL:10]待に山[G01303]で経難をつんだ人は[CTRL:10]ちょっぴり有利かもね[CTRL:70][CTRL:80]プレイヤーの拠点は
+
+
+
+ここと[CTRL:70]
+[00]
+
+ここ[CTRL:70]
+
+
+
+先に拠点を取られるか、リーダーがやられた方が白けになります[CTRL:70][CTRL:10]今[G00397]している仲間と[G01280]早く合[G00839]できるかが[G00515]よ[CTRL:70][CTRL:10][G01534]の[G00515]は志れてないわよね？[CTRL:70][CTRL:10]
+
+[00]
+
+それじゃ行くわよ！[CTRL:10][CTRL:26]レディ・・・・・[CTRL:21]石0！！[CTRL:70]
+[00]
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

@@ -1,0 +1,29 @@
+RESOURCE: Prelude:Filesystem/MB1/MB215.MES
+HASH: e918ab7f2105f80c4077a2d574f35f5359f40078ecbc88d57aaf872af20d28e2
+PAYLOAD SIZE: 264
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58:00][CTRL:22]。
+
+[00]
+
+[CTRL:58:00][CTRL:22][CTRL:50:C200]このマップの対戦情親の誇明をするわね[CTRL:70][CTRL:80]このマップの属性は城内[CTRL:10]待に城内で経難をつんだ人は[CTRL:10]ちょっぴり有利かもね[CTRL:70][CTRL:80]プレイヤーの拠点は
+
+
+
+ここと[CTRL:70]
+[00]
+
+ここ[CTRL:70]
+
+
+
+先に拠点を取られるか[CTRL:10]リーダーがやられた方が白けになります[CTRL:70][CTRL:10][G00902]い、[G01463]べない、[G00201]れない、苦しいけど頂参ってね[CTRL:70][CTRL:10]
+[00]
+
+それじゃ行くわよ！[CTRL:10][CTRL:26]レディ……………[CTRL:21]石0！！[CTRL:70]
+[00]
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

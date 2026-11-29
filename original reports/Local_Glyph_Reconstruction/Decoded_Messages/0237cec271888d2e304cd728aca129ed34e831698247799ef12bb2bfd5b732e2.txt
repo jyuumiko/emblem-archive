@@ -1,0 +1,43 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB122.MES | Prelude:Filesystem/MB1/MB122.MES
+HASH: 0237cec271888d2e304cd728aca129ed34e831698247799ef12bb2bfd5b732e2
+PAYLOAD SIZE: 1608
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]あ
+め
+
+
+[CTRL:58]ああ[CTRL:22][CTRL:57]あ[G00859][CTRL:5A]い[CTRL:1E][CTRL:54]
+私あね[CTRL:50]い大
+誰いあタ[CTRL:54][CTRL:15]んだと[CTRL:70][CTRL:10]ザカリアが東初っただと[CTRL:70][CTRL:10]くっ……[CTRL:70][CTRL:10]あの[G00342]知らずめ！[CTRL:70][CTRL:80]
+
+
+[CTRL:58]ああ[CTRL:22][CTRL:57]あま[CTRL:5A]い[CTRL:1E][CTRL:54]
+私あど[CTRL:50]いゥあ[CTRL:50]い手あ[CTRL:5A]いあタ[CTRL:54][CTRL:01]れがサリアの古城……[CTRL:70][CTRL:80][CTRL:50]いゥあホームズ……[CTRL:70][CTRL:80][CTRL:50]い手あああ[CTRL:70][CTRL:10]あの城の地下[G01148]にお前の[G00685]頼が[CTRL:10][G01635]われているんだろ[CTRL:70][CTRL:10]カトリ、[CTRL:5D]あお会えたら信しいか？[CTRL:70][CTRL:80][CTRL:50]いゥあうん……[CTRL:70]まるで[G00590]を見ているみたい[CTRL:70][CTRL:10]これもみんなあなたのおかげね[CTRL:70][CTRL:10]ありがとう、[CTRL:5D]あおホームズ……[CTRL:70][CTRL:80][CTRL:50]い手あおい、[CTRL:5D]あおよせやい[CTRL:70][CTRL:10]俺は[G01091]にお前の病に[CTRL:10]頂参ってる訳じゃねえぜ[CTRL:70][CTRL:80][CTRL:50]いゥあうん……[CTRL:70][CTRL:10]それはわかってるけど……[CTRL:70][CTRL:80][CTRL:50]い手あふっ……[CTRL:70]じゃ行くか[CTRL:70][CTRL:10]あのアハブとか言う男[CTRL:70][CTRL:10]俺の手でギタギタにのしてやるぜ！[CTRL:70][CTRL:80][CTRL:57]あ[40:FF]
+[00]
+
+[CTRL:58]ああ[CTRL:22][CTRL:50]い大[CTRL:0D]の野[G01064][G00689]どもめ[CTRL:70][CTRL:10]いったい何が望みなのだ！[CTRL:70][CTRL:80]
+
+[00]
+
+[CTRL:58]ああ[CTRL:22][CTRL:57]あ…[CTRL:5A]い[CTRL:1E][CTRL:54]
+私あん[CTRL:50]いゥあ[CTRL:50]い手あ[CTRL:5A]いあタ[CTRL:54][CTRL:26]し、[CTRL:5D]あお地下への[G01476][G00478]を見つけたぞ[CTRL:70][CTRL:10]カトリ、[CTRL:5D]あお俺について来い！[CTRL:70][CTRL:80][CTRL:50]いゥあはい！[CTRL:70][CTRL:80]
+
+[00]
+
+[CTRL:58]ああ[CTRL:22][CTRL:57]あ…[CTRL:5A]い[CTRL:1E][CTRL:54]
+私あお[CTRL:50]いゥあ[CTRL:50]い手あ[CTRL:5A]いあタ[CTRL:54][CTRL:56]トリ、[CTRL:5D]あお気をつけろよ[CTRL:70][CTRL:10]この[G01639][G00589]には[CTRL:10]ガーゴイルが[G01324]みついていやがる[CTRL:70][CTRL:80][CTRL:50]いゥあでもお父族たちが……[CTRL:70][CTRL:80][CTRL:50]い手あわかってるって[CTRL:70][CTRL:10]必ず切け出してやるから心配するな[CTRL:70][CTRL:80][CTRL:50]いゥあうん……[CTRL:70][CTRL:80][CTRL:57]あ[40:FF]
+[00]
+
+[CTRL:58]ああ[CTRL:22][CTRL:57]あつ[CTRL:5A]い[CTRL:1E][CTRL:54]
+私あさ[CTRL:50]い帰あ[CTRL:50]いゥあ[CTRL:50]い帰あ[CTRL:5A]いあタ[CTRL:54][CTRL:05]前たちは何者だ！[CTRL:70][CTRL:10]そうか……[CTRL:70][CTRL:10]アハブの手のものか[CTRL:70][CTRL:80][G01104]るな！[CTRL:70][CTRL:10]王記には手出しはさせぬ！[CTRL:70][CTRL:80][CTRL:51]い帰あ[CTRL:50]いゴ[CTRL:01]なた……[CTRL:70][CTRL:10]もういいのです[CTRL:70][CTRL:10]小マリアと再会できる日を[G00590]見て[CTRL:5D]あお[CTRL:10]タ日まで[G00842]えてきましたが[CTRL:5D]あお[CTRL:10]私はもう[G01160]れました[CTRL:70][CTRL:10]もう生きてゆく望みはありません[CTRL:70][CTRL:80][CTRL:51]いゴ
+日い帰あマリア、[CTRL:5D]あお[G01467][G00859]をはくな[CTRL:70][CTRL:10]ザカリアの言[G00532]を言じるのだ[CTRL:70][CTRL:10]小マリアはきっと生きている[CTRL:70][CTRL:10]いつかかならず再会できる[CTRL:70][CTRL:10]その日まで絶対に白けてはならぬのだ[CTRL:70][CTRL:80][CTRL:57]あ
+日いゥあお父族……[CTRL:70][CTRL:80][CTRL:50]い帰あ誰だ、[CTRL:5D]あおお前は……[CTRL:70][CTRL:10]タ、[CTRL:5D]あお何と言ったのだ？[CTRL:70][CTRL:80][CTRL:57]あず[CTRL:51]い帰あ[CTRL:50]いゴ[CTRL:4D]…マリア？[CTRL:70][CTRL:10]マリアなのね……[CTRL:70][CTRL:80][CTRL:51]いゴ
+日い帰あ[G00248]されてはならぬ[CTRL:70][CTRL:10]これはアハブの[G01460][G00229]だ[CTRL:70][CTRL:80][CTRL:51]い帰あ[CTRL:50]いゴ[CTRL:02]え、[CTRL:5D]あお私にはわかります[CTRL:70][CTRL:10]この子は私の娘、[CTRL:5D]あおマリアです！[CTRL:70][CTRL:80]ああっ……[CTRL:70]ユトナ族[CTRL:70][CTRL:10]感謝いたします！[CTRL:70][CTRL:10]あなたの[G01011][G00592]悲に[CTRL:10]心より感謝いたします！[CTRL:70][CTRL:80][CTRL:51]いゥあ[CTRL:50]い[40:F5]あお思族……[CTRL:70][CTRL:80][CTRL:50]いゴ[CTRL:4C]リア……[CTRL:70][CTRL:10]本当に……[CTRL:70][CTRL:10]よく帰ってきてくれましたね[CTRL:70][CTRL:10]こんなに大きく[CTRL:10]こんなに[G00834]しくなって……[CTRL:70][CTRL:80][CTRL:50]い[40:F5]あお思族……[CTRL:70][CTRL:10]お思族……[CTRL:70][CTRL:80][CTRL:51]い[40:F5]あ[CTRL:50]い手ああーあー、[CTRL:5D]あおしゃーねえな[CTRL:70][CTRL:10]ガキみたいにぼろぼろ辺きやがって[CTRL:70][CTRL:10]まったく見てられねえぜ[CTRL:70][CTRL:80][CTRL:51]いゴ
+日い帰あ……貴王らは何者なのだ[CTRL:70][CTRL:10]娘が世話になったようだが[CTRL:5D]あお[CTRL:10]事情を聞かせてはもらえぬか[CTRL:70][CTRL:80][CTRL:50]い手あそれはいいが[CTRL:5D]あお[CTRL:10]まずはタに出てからにしねえか[CTRL:70][CTRL:10]ここは[G00383]気[G00273]くてたまらねえ[CTRL:70][CTRL:80]
+
+[00]
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

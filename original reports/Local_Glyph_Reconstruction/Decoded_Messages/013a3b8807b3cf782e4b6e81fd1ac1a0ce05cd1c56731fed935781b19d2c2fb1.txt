@@ -1,0 +1,73 @@
+RESOURCE: Dengeki:Filesystem/MG1/GMCHAP01.MES | Prelude:Filesystem/MG1/GMCHAP01.MES
+HASH: 013a3b8807b3cf782e4b6e81fd1ac1a0ce05cd1c56731fed935781b19d2c2fb1
+PAYLOAD SIZE: 404
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+1皇[40:FF]リュナン編1皇
+
+
+2皇[40:FF]リュナン編2皇
+
+
+3皇[40:FF]リュナン編3皇
+
+
+4皇[40:FF]リュナン編4皇
+
+
+終皇[40:FF]リュナン編終皇
+
+
+1皇[40:FF]テオ編1皇
+
+
+
+2皇[40:FF]テオ編2皇
+
+
+
+3皇[40:FF]テオ編3皇
+
+
+
+4皇[40:FF]テオ編4皇
+
+
+
+終皇[40:FF]テオ編終皇
+
+
+
+1皇[40:FF]シリル編1皇
+[00]
+
+2皇[40:FF]シリル編2皇
+[00]
+
+3皇[40:FF]シリル編3皇
+[00]
+
+4皇[40:FF]シリル編4皇
+[00]
+
+終皇[40:FF]シリル編終皇
+[00]
+
+1皇[40:FF]セネト編1皇
+[00]
+
+2皇[40:FF]セネト編2皇
+[00]
+
+3皇[40:FF]セネト編3皇
+[00]
+
+4皇[40:FF]セネト編4皇
+[00]
+
+終皇[40:FF]セネト編5皇
+[00]
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

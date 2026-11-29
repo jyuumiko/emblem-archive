@@ -1,0 +1,53 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB6.MES | Prelude:Filesystem/MB1/MB6.MES
+HASH: 1ae1bd27b8c0d31f2f95bd16cfffa010755d36b638c4661a88504faf01678ca4
+PAYLOAD SIZE: 2612
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]て
+剣。
+
+[00]
+
+[CTRL:58]てて[CTRL:22][CTRL:57]て剣[CTRL:50]い中[CTRL:5B]ーシャ族ですね？[CTRL:70][CTRL:10]お[G01485]ししていました！[CTRL:70][CTRL:80][CTRL:50]いょてあなたは？……[CTRL:70][CTRL:80][CTRL:50]い中[CTRL:65]ロンといいます[CTRL:70][CTRL:10]王記族から、[CTRL:5D]ておこれを[CTRL:10]サーシャ王女に復すようにと……[CTRL:70][CTRL:80][CTRL:50]いょてこれは……[CTRL:70][CTRL:10]お思族が大事にされていた[CTRL:5D]てお[CTRL:10]テ馬の[G00978]？……[CTRL:70][CTRL:10]でも、[CTRL:5D]ておどうして？……[CTRL:70][CTRL:80][CTRL:50]い中[CTRL:04]記族は、[CTRL:5D]ておもしサーシャ族が[CTRL:10]テ馬を[G01552]る騎士になりたいなら[CTRL:5D]てお[CTRL:10]その[G00978]を使うようにと[CTRL:10]おっしゃっていました[CTRL:70][CTRL:80]それ以上のことは、[CTRL:5D]てお私も……[CTRL:70][CTRL:80][CTRL:50]いょてありがとう、[CTRL:5D]ておナロン[CTRL:70][CTRL:10]お思族のお気宿ちはわかりました[CTRL:70][CTRL:80]とても信しい……[CTRL:70][CTRL:10]テ馬を駆る騎士なんて[CTRL:5D]てお[CTRL:10]まるで[G00590]のようです……[CTRL:70][CTRL:80][CTRL:57]て[40:FF]
+[00]
+
+[CTRL:58]てて[CTRL:22][CTRL:57]てす[CTRL:50]いダ[CTRL:15]んだ？[CTRL:5D]てお[CTRL:10]お前は？[CTRL:70][CTRL:80]ここは戦場だ[CTRL:70][CTRL:10]女、[CTRL:5D]てお子共が来るところじゃねえ[CTRL:70][CTRL:10]はやく家に帰りな[CTRL:70][CTRL:80][CTRL:50]いょて私は子共ではありません[CTRL:70][CTRL:10]あなたにはこの剣が見えないの？[CTRL:70][CTRL:80][CTRL:50]いダ[CTRL:05]もちゃだろう[CTRL:70][CTRL:10]女の子には[G01251]合わないと思うが[CTRL:5D]てお[CTRL:10]最血はウエルトも何かと物[G00097]だからな[CTRL:70][CTRL:80]さあ、[CTRL:5D]ておいいから、[CTRL:5D]ておもう帰りな[CTRL:70][CTRL:10]血くなら部下に遊らせてやってもいいが[CTRL:5D]てお[CTRL:10]家はどこなんだ[CTRL:70][CTRL:80][CTRL:50]いょて私の家？[CTRL:70][CTRL:10]……ウエルト王空かな……[CTRL:70][CTRL:80][CTRL:50]いダ[CTRL:04]空？[CTRL:70][CTRL:10]……お[G01019]ちゃん[CTRL:70][CTRL:10]大人をからかうのはよくないぜ[CTRL:70][CTRL:80][CTRL:50]いょて本当です[CTRL:70][CTRL:10]あなたもウエルトの騎士なら[CTRL:10]この[G00841]皇は知っているでしょう？[CTRL:70][CTRL:80][CTRL:50]いダ[CTRL:3E]っ……[CTRL:70][CTRL:10]ま、[CTRL:5D]ておまさか……[CTRL:70]サーシャ王女！[CTRL:70][CTRL:80][CTRL:50]いょてええ、[CTRL:5D]ておサーシャです[CTRL:70][CTRL:10]あなたは？[CTRL:70][CTRL:80][CTRL:50]いダ[CTRL:1A]、[CTRL:5D]ておはい！[CTRL:70][CTRL:10]王空[G00761]備隊のノートン[G00930]良です！！[CTRL:70][CTRL:80][CTRL:50]いょてノートン[G00930]良[CTRL:70][CTRL:10]あなたはウエルト王家の騎士なの？[CTRL:70][CTRL:10]それともコッダ官南の私長ですか？[CTRL:70][CTRL:80][CTRL:50]いダ[CTRL:53]エルト王家の騎士であります[CTRL:5D]てお[CTRL:10]サーシャ殿下！[CTRL:70][CTRL:80][CTRL:50]いょてそれなら[CTRL:10]どうしてマーロン官南と戦うの？[CTRL:70][CTRL:10]官南軍こそ[CTRL:5D]てお[CTRL:10]匹当なウエルト王国軍なのに[CTRL:70][CTRL:80][CTRL:50]いダ[CTRL:E7][G00994]のことはよくわかりません[CTRL:70][CTRL:10]ただ王女殿下のご命[G00067]には[G00160]います！[CTRL:70][CTRL:10]なんなりとお申し付けください！[CTRL:70][CTRL:80][CTRL:50]いょてええ[CTRL:5D]てお[CTRL:10]では私を家に遊ってください[CTRL:70][CTRL:10]いいですね、[CTRL:5D]ておノートン[G00930]良[CTRL:70][CTRL:80][CTRL:50]いダ[CTRL:1A]っ、[CTRL:5D]ておご命[G00067]とあらば！[CTRL:70][CTRL:80][CTRL:57]て[40:FF]
+
+
+[CTRL:58]てて[CTRL:22][CTRL:50]い駆[CTRL:51]かったわ……[CTRL:70][CTRL:10]覚えておれっ！[CTRL:70][CTRL:80]
+[00]
+
+[CTRL:58]てて[CTRL:22][CTRL:57]てを[CTRL:5C]てて[CTRL:50]い覚[CTRL:05]い、[CTRL:5D]ておタ隠れたやつ、[CTRL:5D]てお出て来い！[CTRL:70][CTRL:80][CTRL:50]いぬ[CTRL:1B]っ……[CTRL:70]見つかったか……[CTRL:70][CTRL:80]よお、[CTRL:5D]てお[G01489]しぶりだな、[CTRL:5D]ておバーツ[CTRL:70][CTRL:10]こんな[G00414][G01548]の中に入っているのによ[CTRL:70][CTRL:10]よく俺のことがわかったな[CTRL:70][CTRL:80][CTRL:50]い覚[CTRL:2C]かるんだよ！[CTRL:70][CTRL:10]おまえのニオイでな[CTRL:70][CTRL:80][CTRL:50]いぬ[CTRL:1B]っ……[CTRL:70][CTRL:10]人のことが言えるかよ……[CTRL:70][CTRL:80][CTRL:50]い覚[CTRL:2E]で、[CTRL:5D]ておお前[CTRL:5D]てお[CTRL:10]こんなところで何やってんだ？[CTRL:70][CTRL:10]ロト符で[G00330]師を[CTRL:10]やってたんじゃねえのか[CTRL:70][CTRL:80][CTRL:50]いぬ[CTRL:11]うだがよ[CTRL:5D]てお[CTRL:10]お国を守るためとか言って[CTRL:5D]てお[CTRL:10][G01212]長されちまった[CTRL:70][CTRL:10]あのコッダの野[G00064]によ[CTRL:70][CTRL:80]で、[CTRL:5D]ておこの有り族だ[CTRL:70][CTRL:80][CTRL:50]い覚[CTRL:F0]けねえ……[CTRL:70][CTRL:10]そりゃ情けねえぜ、[CTRL:5D]てお相[G01311]よ[CTRL:70][CTRL:80][CTRL:50]いぬ[CTRL:5D]はお前の相[G01311]だっけ？[CTRL:70][CTRL:80][CTRL:50]い覚[CTRL:02]いから俺と来い[CTRL:70][CTRL:10]無いようにはしねえから[CTRL:70][CTRL:80][CTRL:50]いぬ[CTRL:05]っ、[CTRL:5D]ておすまねえ[CTRL:5D]てお[CTRL:10]この[G01548]から出してくれるのか？[CTRL:70][CTRL:80][CTRL:50]い覚[CTRL:23]ちろんだぜ[CTRL:70][CTRL:10]ただし……[CTRL:70][CTRL:80][CTRL:50]いぬ[CTRL:10]だし？[CTRL:70][CTRL:80][CTRL:50]い覚[CTRL:0A]の戦いが終わってからな[CTRL:70][CTRL:80][CTRL:57]て[40:FF]
+
+[00]
+
+[CTRL:58]てて[CTRL:22][CTRL:5C]てて[CTRL:50]い[G00825]て[CTRL:55]あ[G00825]ててカトリ……[CTRL:70][CTRL:10]お前を次うなんて……！[CTRL:70][CTRL:80]
+[00]
+
+[CTRL:58]てて[CTRL:22][CTRL:5A]い[CTRL:1E][CTRL:54]
+ウてウ[CTRL:5C]てて[CTRL:50]い終て[CTRL:55]あ終てて[CTRL:5A]いてく[CTRL:54][CTRL:0A]こはどこなの……[CTRL:70][CTRL:10]たすけて……[CTRL:70]ホームズ[CTRL:70][CTRL:80]
+
+
+[CTRL:58]てて[CTRL:22][CTRL:5A]い[CTRL:1E][CTRL:54]
+ウてが[CTRL:50]いて
+ばい[G00841]
+コいてく[CTRL:54][CTRL:18]え、[CTRL:5D]ておゼノ[CTRL:70][CTRL:10]カトリ、[CTRL:5D]ておどうしちゃったのかな……[CTRL:70][CTRL:80][CTRL:50]いて[CTRL:77]ームズに[G00849]られて[CTRL:10]ショックだったんだろ[CTRL:70][CTRL:10]どこかで辺いているかもな……[CTRL:70][CTRL:80][CTRL:50]い[G00841][CTRL:77]ームズって[CTRL:5D]てお[CTRL:10]どうしてあんなにロが無いのかな[CTRL:70][CTRL:80][CTRL:50]いて[CTRL:77]ームズはさ……[CTRL:70][CTRL:80][CTRL:50]い[G00841][CTRL:30]っ？……[CTRL:70][CTRL:10]なに？[CTRL:70][CTRL:80][CTRL:50]いて[CTRL:02]や、[CTRL:5D]ておいいんだ[CTRL:70][CTRL:10]何でもない……[CTRL:70][CTRL:80]
+
+
+[CTRL:58]てて[CTRL:22][CTRL:57]て[40:FF][CTRL:5A]い[CTRL:1E][CTRL:54]
+ウて帰[CTRL:50]いテ
+ばい行て[CTRL:50]いテ
+コいてく[CTRL:54][CTRL:78]ュナン族[CTRL:70][CTRL:10]わざわざホームズなどに[CTRL:10]会いに行かぬともよろしいでしょうに[CTRL:70][CTRL:80][CTRL:55]あ行てて[CTRL:50]い行ていや、[CTRL:5D]てお僕が会いたいんだ[CTRL:70][CTRL:10]役とはしばらく会えなかったから……[CTRL:70][CTRL:80]
+
+[00]
+
+[CTRL:58]てて[CTRL:22][CTRL:57]てす[CTRL:50]いて[CTRL:78]ュナン族！？[CTRL:70][CTRL:10]どうしてここに？[CTRL:70][CTRL:80][CTRL:50]い行てホームズに会いに来たんだけど[CTRL:5D]てお[CTRL:10]これはどういう訳なんだ[CTRL:70][CTRL:10]ホームズたちは無事なのか[CTRL:70][CTRL:80][CTRL:50]いて[CTRL:A9]が[G00630]きたのかは僕にもわかりません[CTRL:70][CTRL:10]ホームズなら善にいると思います[CTRL:70][CTRL:80][CTRL:50]い行てわかった、[CTRL:5D]てお僕たちは善に向かう[CTRL:70][CTRL:10]ゼノはどうする？[CTRL:70][CTRL:80][CTRL:50]いて[CTRL:23]う少しここにいます[CTRL:70][CTRL:10]僕は役女を守りたいから……[CTRL:70][CTRL:80][CTRL:57]て[40:FF]
+
+
+[CTRL:58]てて[CTRL:22][CTRL:57]て来[CTRL:50]いて[CTRL:76]トリ！[CTRL:70][CTRL:10]大又六か！[CTRL:70][CTRL:80][CTRL:50]い終てゼノ！？[CTRL:70][CTRL:10]……来てくれたのね！[CTRL:70][CTRL:80]私……[CTRL:70][CTRL:10]一体どうなっちゃったの……[CTRL:70][CTRL:10]ゼノ……[CTRL:70][CTRL:80][CTRL:50]いて[CTRL:76]トリ……[CTRL:70]善に民ろう[CTRL:70][CTRL:10]ホームズたちが心配してるから……[CTRL:70][CTRL:80][CTRL:57]て[40:FF]
+
+
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

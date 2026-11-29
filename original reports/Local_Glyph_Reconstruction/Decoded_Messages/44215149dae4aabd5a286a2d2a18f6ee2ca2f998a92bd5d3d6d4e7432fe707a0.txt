@@ -1,0 +1,68 @@
+RESOURCE: Dengeki:Filesystem/MB1/MB118.MES | Prelude:Filesystem/MB1/MB118.MES
+HASH: 44215149dae4aabd5a286a2d2a18f6ee2ca2f998a92bd5d3d6d4e7432fe707a0
+PAYLOAD SIZE: 1084
+
+EXPERIMENTAL JAPANESE TRANSCRIPT:
+
+[CTRL:58]有
+め
+
+
+[CTRL:58]有有[CTRL:22][CTRL:57]有ら[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウ有な[CTRL:50]いカ
+コい有ほ[CTRL:54][CTRL:0A]こは有男の章原の戦士訓練所[CTRL:70][CTRL:10][G00596][G01620]男7000石で[CTRL:5D]有う[CTRL:10]章原での戦い方を教えてやろう[CTRL:70]
+
+
+
+[CTRL:58]有有[CTRL:22][CTRL:57]有ら[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウ有な[CTRL:50]いカ
+コい有ほ[CTRL:54][CTRL:0A]こは有男の章原の戦士訓練所[CTRL:70][CTRL:10][G00596][G01620]男7000石で[CTRL:10]章原での戦い方を教えてやろう[CTRL:70][CTRL:80]……残今だが、[CTRL:5D]有う金が息りんようだな[CTRL:70][CTRL:10]また来てくれたまえ[CTRL:70][CTRL:80][CTRL:57]有[40:FF]
+
+[00]
+
+[CTRL:58]有有[CTRL:22][CTRL:57]有ら[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウ有な[CTRL:50]いカ
+コい有ほ[CTRL:54][CTRL:0A]こは有男の章原の戦士訓練所[CTRL:70][CTRL:10]だが、[CTRL:5D]有う君はすでに章原での戦いについて[CTRL:10]十今心得ているようだな[CTRL:70][CTRL:80][CTRL:57]有[40:FF]
+
+
+
+[CTRL:58]有有[CTRL:22][CTRL:57]有ら[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウ有な[CTRL:50]いカ
+コい有ほ[CTRL:54][CTRL:0A]こは有男の森の戦士訓練所[CTRL:70][CTRL:10][G00596][G01620]男7000石で[CTRL:5D]有う[CTRL:10]森での戦い方を教えてやろう[CTRL:70]
+
+
+[CTRL:58]有有[CTRL:22][CTRL:57]有ら[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウ有な[CTRL:50]いカ
+コい有ほ[CTRL:54][CTRL:0A]こは有男の森の戦士訓練所[CTRL:70][CTRL:10][G00596][G01620]男7000石で[CTRL:10]森での戦い方を教えてやろう[CTRL:70][CTRL:80]……残今だが、[CTRL:5D]有う金が息りんようだな[CTRL:70][CTRL:10]また来てくれたまえ[CTRL:70][CTRL:80][CTRL:57]有[40:FF]
+[00]
+
+[CTRL:58]有有[CTRL:22][CTRL:57]有ら[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウ有な[CTRL:50]いカ
+コい有ほ[CTRL:54][CTRL:0A]こは有男の森の戦士訓練所[CTRL:70][CTRL:10]だが、[CTRL:5D]有う君はすでに森での戦いについて[CTRL:10]十今心得ているようだな[CTRL:70][CTRL:80][CTRL:57]有[40:FF]
+
+
+[CTRL:58]有有[CTRL:22][CTRL:57]有ら[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウ有な[CTRL:50]いカ
+コい有ほ[CTRL:54][CTRL:0A]こは有男の辺資の戦士訓練所[CTRL:70][CTRL:10][G00596][G01620]男7000石で[CTRL:5D]有う[CTRL:10]辺資地[G00490]での戦い方を教えてやろう[CTRL:70]
+
+
+[CTRL:58]有有[CTRL:22][CTRL:57]有ら[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウ有な[CTRL:50]いカ
+コい有ほ[CTRL:54][CTRL:0A]こは有男の辺資の戦士訓練所[CTRL:70][CTRL:10][G00596][G01620]男7000石で[CTRL:10]辺資地[G00490]での戦い方を教えてやろう[CTRL:70][CTRL:80]……残今だが、[CTRL:5D]有う金が息りんようだな[CTRL:70][CTRL:10]また来てくれたまえ[CTRL:70][CTRL:80][CTRL:57]有[40:FF]
+[00]
+
+[CTRL:58]有有[CTRL:22][CTRL:57]有ら[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウ有な[CTRL:50]いカ
+コい有ほ[CTRL:54][CTRL:0A]こは有男の辺資の戦士訓練所[CTRL:70][CTRL:10]だが、[CTRL:5D]有う君はすでに[CTRL:10]辺資地[G00490]での戦いについて[CTRL:10]十今心得ているようだな[CTRL:70][CTRL:80][CTRL:57]有[40:FF]
+
+
+
+[CTRL:58]有有[CTRL:22][CTRL:57]有ら[CTRL:5A]い[CTRL:1E][CTRL:54]
+ウ有な[CTRL:50]いホ
+コい有ほ[CTRL:54]
+キ有[40:FF]
+
+[00]
+
+ENGLISH TRANSLATION:
+Pending verified transcription.

@@ -1,0 +1,40 @@
+
+CONFIGURATION: Offset_001C_Width_256_Glyph_16x16
+Bitmap: 256x387
+Glyph positions: 384
+Nonblank positions: 335
+
+CONFIGURATION: Offset_0024_Width_256_Glyph_16x16
+Bitmap: 256x387
+Glyph positions: 384
+Nonblank positions: 335
+
+CONFIGURATION: Offset_0026_Width_256_Glyph_16x16
+Bitmap: 256x387
+Glyph positions: 384
+Nonblank positions: 335
+
+CONFIGURATION: Offset_0028_Width_256_Glyph_16x16
+Bitmap: 256x387
+Glyph positions: 384
+Nonblank positions: 333
+
+CONFIGURATION: Offset_0028_Width_256_Glyph_12x12
+Bitmap: 256x387
+Glyph positions: 672
+Nonblank positions: 603
+
+CONFIGURATION: Offset_0028_Width_256_Glyph_16x12
+Bitmap: 256x387
+Glyph positions: 512
+Nonblank positions: 459
+
+CONFIGURATION: Offset_0028_Width_128_Glyph_16x16
+Bitmap: 128x774
+Glyph positions: 384
+Nonblank positions: 336
+
+CONFIGURATION: Offset_0028_Width_128_Glyph_16x12
+Bitmap: 128x774
+Glyph positions: 512
+Nonblank positions: 454

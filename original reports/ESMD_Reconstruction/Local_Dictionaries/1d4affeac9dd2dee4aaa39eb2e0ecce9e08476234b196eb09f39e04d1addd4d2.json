@@ -1,0 +1,2094 @@
+{
+  "40": {
+    "01": {
+      "glyph_id": "G00613",
+      "sha256": "5d38a092c9f4bb012cc14f7fb53edc5122b498fcba7242e89cd98cb16376d662",
+      "character": "あ",
+      "confidence": "Manual glyph label"
+    },
+    "02": {
+      "glyph_id": "G01081",
+      "sha256": "a55276fb85f36919e7b050b130e132deae679ef941d9b597ba238b4bd19148b7",
+      "character": "名",
+      "confidence": "Manual glyph label"
+    },
+    "03": {
+      "glyph_id": "G00996",
+      "sha256": "97baa54f8390932dc4e8166162805b1e41a9b608a3a82a26f8cc7802ea42a613",
+      "character": "帰",
+      "confidence": "Manual glyph label"
+    },
+    "04": {
+      "glyph_id": "G00446",
+      "sha256": "4422ab919e7cfe848d7ce547d7bf537a70f8aff046470940e3d262063b0022f7",
+      "character": "す",
+      "confidence": "Manual glyph label"
+    },
+    "05": {
+      "glyph_id": "G00441",
+      "sha256": "435e270e5f8ab228624d3b80586c838e2bd584728a7266dc122fa6f900581ee7",
+      "character": "い",
+      "confidence": "Manual glyph label"
+    },
+    "06": {
+      "glyph_id": "G01340",
+      "sha256": "cd63ff75c0283aa395312dfe49b05188fd68659c5fc6d26da82f056a0a2e526d",
+      "character": "か",
+      "confidence": "Manual glyph label"
+    },
+    "07": {
+      "glyph_id": "G01524",
+      "sha256": "eaaff6f82ab16457aa7fb8e1682cc91d8643a31f61d6eaa3c1756b04a3ed9b9e",
+      "character": "う",
+      "confidence": "Manual glyph label"
+    },
+    "08": {
+      "glyph_id": "G00811",
+      "sha256": "7d9a906e8094d8dab5fa6a0139e83547fc24bcad076953345a57ba195caad769",
+      "character": "お",
+      "confidence": "Manual glyph label"
+    },
+    "09": {
+      "glyph_id": "G01333",
+      "sha256": "ca280889d3c1fef785bd3e20dbb1e3ab076d3e91ffdb540d5d66306d0dfb6738",
+      "character": "け",
+      "confidence": "Manual glyph label"
+    },
+    "0A": {
+      "glyph_id": "G00472",
+      "sha256": "480eb06c98a17424d37c17fa9878267936ea9f6b305a2be72b8b1dc8cbeac98a",
+      "character": "こ",
+      "confidence": "Manual glyph label"
+    },
+    "0B": {
+      "glyph_id": "G00782",
+      "sha256": "78d683ec2af16449da45ba4ba9bb05a3c49be45a5f6ba46c2d9a7abeee60d0c0",
+      "character": "ら",
+      "confidence": "Manual glyph label"
+    },
+    "0C": {
+      "glyph_id": "G00893",
+      "sha256": "86ce0bb709eb71db3c6824bd2871ad218caa613449fe3c24a7afd73e2b38d3cf",
+      "character": "し",
+      "confidence": "Manual glyph label"
+    },
+    "0D": {
+      "glyph_id": "G00201",
+      "sha256": "2419a72e9c487b462dbd30289a5c511c7ab1e9efdbd278a80ecac5a2216bdb8e",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "0E": {
+      "glyph_id": "G00317",
+      "sha256": "324c7c9d2160381f94ba834669a4cd69594c76c7441fae556ad0b6fd625b9fcb",
+      "character": "大",
+      "confidence": "Manual glyph label"
+    },
+    "0F": {
+      "glyph_id": "G00136",
+      "sha256": "195972eb3e091fac115a96fcf70d2d7f83fdbe5cbcac692a377de4f3a1ec64f4",
+      "character": "そ",
+      "confidence": "Manual glyph label"
+    },
+    "10": {
+      "glyph_id": "G00939",
+      "sha256": "8d1b884200d581786a498980bd014f453394c95856b6f4d1ca37cd0a07716216",
+      "character": "た",
+      "confidence": "Manual glyph label"
+    },
+    "11": {
+      "glyph_id": "G01129",
+      "sha256": "aaea1f257a796c20f30e2a6548c6e905bc0659d68b0b78aa494b823adc76a088",
+      "character": "ち",
+      "confidence": "Manual glyph label"
+    },
+    "12": {
+      "glyph_id": "G00165",
+      "sha256": "1e1c9c4d9a8f6c49469f1b48c00b546d4b604edb0ce0cb9fc5bb9edee616f6ff",
+      "character": "人",
+      "confidence": "Manual glyph label"
+    },
+    "13": {
+      "glyph_id": "G01269",
+      "sha256": "c1ae4f4d0bdf4716f694ff56654b7eed986676d9c8c8452f40b0dc0edc06fe6d",
+      "character": "て",
+      "confidence": "Manual glyph label"
+    },
+    "14": {
+      "glyph_id": "G01466",
+      "sha256": "e132f676c28034a6505b9bc45b866accde6ffd8378d89b72c29e6b22e9f97aa5",
+      "character": "く",
+      "confidence": "Manual glyph label"
+    },
+    "15": {
+      "glyph_id": "G00576",
+      "sha256": "57b648a90e38341188ccf9eddc9879bbbebafa31b0b2c0dcce3771212cafbf72",
+      "character": "な",
+      "confidence": "Manual glyph label"
+    },
+    "16": {
+      "glyph_id": "G01281",
+      "sha256": "c3c935bad2338c16a3d6ce92d7ace4860dc596c28c54c3283ac8afed88863732",
+      "character": "に",
+      "confidence": "Manual glyph label"
+    },
+    "17": {
+      "glyph_id": "G00843",
+      "sha256": "815a2005fb184b1ca27d597597ff292a80f14e1d3f1e9572387b70ffc78fb0cb",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "18": {
+      "glyph_id": "G01558",
+      "sha256": "ef1af2391cfac34e9a1b047c9e6222fd48382819bb274bac416a2e43d950dd3e",
+      "character": "さ",
+      "confidence": "Manual glyph label"
+    },
+    "19": {
+      "glyph_id": "G01284",
+      "sha256": "c3f549b9554c86387ca68669a3c1ababf3fe9bb6eebfc1b87d1749f941566955",
+      "character": "の",
+      "confidence": "Manual glyph label"
+    },
+    "1A": {
+      "glyph_id": "G00041",
+      "sha256": "06f527d40d6d5f50b85abd2468d43c1e33b0245559349754c79d5fd0377c52f4",
+      "character": "と",
+      "confidence": "Manual glyph label"
+    },
+    "1B": {
+      "glyph_id": "G01263",
+      "sha256": "c0ee0a8d71ab904c6e6d10e44df87dfca8b1b68763c24022f18d12268d855c4f",
+      "character": "は",
+      "confidence": "Manual glyph label"
+    },
+    "1C": {
+      "glyph_id": "G00824",
+      "sha256": "7f93415704d5275de7f387d6b779cc400c59582ba335530166ff716020c9c183",
+      "character": "ふ",
+      "confidence": "Manual glyph label"
+    },
+    "1D": {
+      "glyph_id": "G01083",
+      "sha256": "a5d185d7b359a145f8a39635791c0ff39bbc14596332a2a1e1489db4a4fc7201",
+      "character": "ね",
+      "confidence": "Manual glyph label"
+    },
+    "1E": {
+      "glyph_id": "G00449",
+      "sha256": "446633ae088ab9496b945fb872d765817e86296c489bb945a0985e8f1d684bb8",
+      "character": "え",
+      "confidence": "Manual glyph label"
+    },
+    "1F": {
+      "glyph_id": "G00059",
+      "sha256": "0b94bc073494b3af2fafe4d8cca4a52047558992584c189a6296458941fa5643",
+      "character": "用",
+      "confidence": "Manual glyph label"
+    },
+    "20": {
+      "glyph_id": "G01361",
+      "sha256": "d146d0dbf5dbf79f2e4ea06c95964755cf5e366cee590c37c2efa866e23a367e",
+      "character": "み",
+      "confidence": "Manual glyph label"
+    },
+    "21": {
+      "glyph_id": "G01292",
+      "sha256": "c4d10cd15a462ecbfbfd3417aac83718e88a30f95b06fea1b2da238889fa580a",
+      "character": "む",
+      "confidence": "Manual glyph label"
+    },
+    "22": {
+      "glyph_id": "G00459",
+      "sha256": "4653cda70f1818e5a587c7a21b839ba34fde745234f8358bb8c0a328dee0d3d4",
+      "character": "め",
+      "confidence": "Manual glyph label"
+    },
+    "23": {
+      "glyph_id": "G01169",
+      "sha256": "b1403eb6c658a6cc7cf9d305d24f23182538f251899ea05f88c2632619d3e8b1",
+      "character": "も",
+      "confidence": "Manual glyph label"
+    },
+    "24": {
+      "glyph_id": "G00297",
+      "sha256": "30d16a73b19f4084ef9047b0b9ffcbd67b3d818f183e27dabbc088364b42c6d5",
+      "character": "や",
+      "confidence": "Manual glyph label"
+    },
+    "25": {
+      "glyph_id": "G01603",
+      "sha256": "f611fb669a7151fde2cded2d064757a94ea1b9d3671de0488747951e9fbd38d6",
+      "character": "俺",
+      "confidence": "Manual glyph label"
+    },
+    "26": {
+      "glyph_id": "G00144",
+      "sha256": "1b22432d5b90390f0a1b334fbdc889fda764518a8e32323ead125796742448dd",
+      "character": "よ",
+      "confidence": "Manual glyph label"
+    },
+    "27": {
+      "glyph_id": "G00431",
+      "sha256": "415f0db2de6c35afc79d5831b303fcc94983cd8b0c17defc4b1c9560ff50e5a6",
+      "character": "必",
+      "confidence": "Manual glyph label"
+    },
+    "28": {
+      "glyph_id": "G00243",
+      "sha256": "29fd48d2076848081a2505a03f584f99d0bb2f6ddb7204aaada8997b22a4441f",
+      "character": "り",
+      "confidence": "Manual glyph label"
+    },
+    "29": {
+      "glyph_id": "G01588",
+      "sha256": "f43fb3ad0e2da03b3affcbdd4095ab2e9ea5b9314b6f7505f9454fcda04fff78",
+      "character": "る",
+      "confidence": "Manual glyph label"
+    },
+    "2A": {
+      "glyph_id": "G01555",
+      "sha256": "eebcf7e78e18e437b2cea4e72a6663af1eeac2cb85be7233c7362c4d500125b7",
+      "character": "れ",
+      "confidence": "Manual glyph label"
+    },
+    "2B": {
+      "glyph_id": "G00871",
+      "sha256": "84866c6c5ef3fe7a0de456bd72b4c980a5ffde83203a018ae7ee589760d44a12",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "2C": {
+      "glyph_id": "G00328",
+      "sha256": "33a682ae04d2a8a6ebd79ae53418829390e2ce489d96a3122237c748b4dc77cf",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "2D": {
+      "glyph_id": "G00807",
+      "sha256": "7d2931733b561ee04e6ade0325378b768ceb43e0360065e0a673b662ceefd8ee",
+      "character": "私",
+      "confidence": "Manual glyph label"
+    },
+    "2E": {
+      "glyph_id": "G00181",
+      "sha256": "2099d12ad9d3ee81b58c102a7edeaac8502ae13ad91983f4f3313259ee3bd382",
+      "character": "ん",
+      "confidence": "Manual glyph label"
+    },
+    "2F": {
+      "glyph_id": "G00722",
+      "sha256": "6fd0a6f50fbb83f83ae2f076130be23a0554cbb8efeca13a02daf8facca505b4",
+      "character": "が",
+      "confidence": "Manual glyph label"
+    },
+    "30": {
+      "glyph_id": "G00120",
+      "sha256": "172878bfbd2dd396356a3a19b6505c43363e6978a0f7ff8f818727281733e9ec",
+      "character": "代",
+      "confidence": "Manual glyph label"
+    },
+    "31": {
+      "glyph_id": "G00763",
+      "sha256": "7648669411f4c0a07199ded4c4be257fe60ae0961b99178c4fde0137c9a149b6",
+      "character": "わ",
+      "confidence": "Manual glyph label"
+    },
+    "32": {
+      "glyph_id": "G01480",
+      "sha256": "e38311750b7c7498356e8d9abb82bb8fda77637afc1f749164b1a5dac00dfaa4",
+      "character": "げ",
+      "confidence": "Manual glyph label"
+    },
+    "33": {
+      "glyph_id": "G01183",
+      "sha256": "b34558f8198c3b01bc6e9406f45d2f75ce880dfd777a3d849da1f9c701af283b",
+      "character": "ま",
+      "confidence": "Manual glyph label"
+    },
+    "34": {
+      "glyph_id": "G00499",
+      "sha256": "4c99d360ac229b0aa8c891f1de7373dedf69c0c15b10edbd17f3498ee5806a1a",
+      "character": "ざ",
+      "confidence": "Manual glyph label"
+    },
+    "35": {
+      "glyph_id": "G00468",
+      "sha256": "472ff5df64221284b3a7a4c01639968031cedd4e9d0dda1677aa8bb98c586d1b",
+      "character": "じ",
+      "confidence": "Manual glyph label"
+    },
+    "36": {
+      "glyph_id": "G00457",
+      "sha256": "464e04a86ceb1acaef6bb91d4630031eff45eea0a3e976009f96af7565bcbfe0",
+      "character": "を",
+      "confidence": "Manual glyph label"
+    },
+    "37": {
+      "glyph_id": "G01187",
+      "sha256": "b3e3d0f6351616adf32c486ba228b22f62a4fee7d344c30563e4d65315c82f7e",
+      "character": "ぜ",
+      "confidence": "Manual glyph label"
+    },
+    "38": {
+      "glyph_id": "G00040",
+      "sha256": "06eedfab631256d52c5852ed83cfe692fc9cfb947187934d75ced7f0d548a3b2",
+      "character": "ぞ",
+      "confidence": "Manual glyph label"
+    },
+    "39": {
+      "glyph_id": "G01130",
+      "sha256": "ab13b6e0d66a2d18181fc3c8f78a9f05e763d9f19cc366d08aef9f75ce77a497",
+      "character": "だ",
+      "confidence": "Manual glyph label"
+    },
+    "3A": {
+      "glyph_id": "G01431",
+      "sha256": "db87863c5d62541e7e3ed6d78d793467118c57f0536d077196c49275fd5e08e6",
+      "character": "来",
+      "confidence": "Manual glyph label"
+    },
+    "3B": {
+      "glyph_id": "G00311",
+      "sha256": "31bc27db62192bfc288b7ac5cd6d1fa576c92377fa83e93fdb6100b81869d3db",
+      "character": "せ",
+      "confidence": "Manual glyph label"
+    },
+    "3C": {
+      "glyph_id": "G00634",
+      "sha256": "603785fe43e94efe014b375a9f92c0d0dbdae768c1ae31d83ba6db6860a28d79",
+      "character": "で",
+      "confidence": "Manual glyph label"
+    },
+    "3D": {
+      "glyph_id": "G01416",
+      "sha256": "d879a0766356b97ba7b6240fbd26a93a4661b3995242e32d57c9804ff2e582bf",
+      "character": "放",
+      "confidence": "Manual glyph label"
+    },
+    "3E": {
+      "glyph_id": "G00179",
+      "sha256": "204963048edbe6fd40b38120a360630880201349d44854426071cbe95768c616",
+      "character": "ば",
+      "confidence": "Manual glyph label"
+    },
+    "3F": {
+      "glyph_id": "G00563",
+      "sha256": "55f51c7bd567c150caeab864078f045d793cee548d3bdc68428bb70aca05106b",
+      "character": "？",
+      "confidence": "Manual glyph label"
+    },
+    "40": {
+      "glyph_id": "G01452",
+      "sha256": "de7bf162e0af4a8d82a0a6b8f86e85fba6817998afd8ab707704e7fc58864936",
+      "character": "貴",
+      "confidence": "Manual glyph label"
+    },
+    "41": {
+      "glyph_id": "G01289",
+      "sha256": "c4985faf4b60c00d05dfd1ce8a78cc1d44963cad0e83cb2805394082166ec3ea",
+      "character": "族",
+      "confidence": "Manual glyph label"
+    },
+    "42": {
+      "glyph_id": "G00547",
+      "sha256": "542f81be48f7c3acdea369cc6f0c64ec21ca5f6860b8099ca7374ab2e246dba2",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "43": {
+      "glyph_id": "G00003",
+      "sha256": "008a8625c302fbb805ef2e92169de7867a7e89adac7cfbc98eb5b6614cd00bd2",
+      "character": "一",
+      "confidence": "Manual glyph label"
+    },
+    "44": {
+      "glyph_id": "G00831",
+      "sha256": "808a02254c5242fa0178198df410a9fe2de15c8d98ad460490374ed89021395d",
+      "character": "洋",
+      "confidence": "Manual glyph label"
+    },
+    "45": {
+      "glyph_id": "G00660",
+      "sha256": "65bbcabbf9e63311cb4874f357bd1d021451a70e97d6f7e07bf6a97ac6cc6956",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "46": {
+      "glyph_id": "G01147",
+      "sha256": "ad7c5f94ce5d6d747859a74ddc99febfb4c6f69cab9fd8b9a9657290ce6eabb7",
+      "character": "辺",
+      "confidence": "Manual glyph label"
+    },
+    "47": {
+      "glyph_id": "G00967",
+      "sha256": "937805a163fa17c71381db2527ceb4c55d15c03971fb420231f24cbd10f6d1b4",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "48": {
+      "glyph_id": "G01030",
+      "sha256": "9dd8af686dc9eba0f78f03fb2c75b2dffffbe0c18a3231c716768adaf59aaaf0",
+      "character": "っ",
+      "confidence": "Manual glyph label"
+    },
+    "49": {
+      "glyph_id": "G01407",
+      "sha256": "d72551a8f32d63edbc7e0202201c5b56b313a076f21b3ae7b870b117c4114e48",
+      "character": "ゃ",
+      "confidence": "Manual glyph label"
+    },
+    "4A": {
+      "glyph_id": "G01111",
+      "sha256": "a91256d0479ff2978ff9ede79010b43c661778f7f33b5afedc620c2b9e45042d",
+      "character": "ろ",
+      "confidence": "Manual glyph label"
+    },
+    "4B": {
+      "glyph_id": "G01617",
+      "sha256": "f80a8eef11c796866295376a206bb3ca57b818310aee9333a10414a6c8f5aa78",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "4C": {
+      "glyph_id": "G00347",
+      "sha256": "364ee1f1b6a29345dc6a5e305106f6b458da2382472b0ed66390e9c4ce1ecf1d",
+      "character": "ど",
+      "confidence": "Manual glyph label"
+    },
+    "4D": {
+      "glyph_id": "G01074",
+      "sha256": "a4c0456fc5aae5e3e9630980c1d5994523ce54db772cfffe7f9c4155c49b629d",
+      "character": "…",
+      "confidence": "Manual glyph label"
+    },
+    "4E": {
+      "glyph_id": "G00268",
+      "sha256": "2d820f1f8be91c7d4e46ac5808ec42d29087d1b01216041fdbbb4b5bc36af2bd",
+      "character": "最",
+      "confidence": "Manual glyph label"
+    },
+    "4F": {
+      "glyph_id": "G00518",
+      "sha256": "503056e84b917d9af19cf960a5cc617dc8f1e57b9fedd516fd7adf43a1b401c0",
+      "character": "後",
+      "confidence": "Manual glyph label"
+    },
+    "50": {
+      "glyph_id": "G01232",
+      "sha256": "bb0196f91d41003cc61780665c38ca923c897b199f77d93a00fe01e669cca734",
+      "character": "き",
+      "confidence": "Manual glyph label"
+    },
+    "51": {
+      "glyph_id": "G00128",
+      "sha256": "18745255574b6da546876d8f1266d3c57809f1f3b7aa5b884e5649ff78c34870",
+      "character": "ア",
+      "confidence": "Manual glyph label"
+    },
+    "52": {
+      "glyph_id": "G00427",
+      "sha256": "4052b88a6b30c1385cde6329c8f8cfa7b4b3b1e75eb40c2c7cf92d3d43d4ea32",
+      "character": "本",
+      "confidence": "Manual glyph label"
+    },
+    "53": {
+      "glyph_id": "G00399",
+      "sha256": "3d64f2b005d462f72f64b0f5f75208968778f4bb90adec595739e848dee1f414",
+      "character": "背",
+      "confidence": "Manual glyph label"
+    },
+    "54": {
+      "glyph_id": "G01208",
+      "sha256": "b751e2b5809851a0f67416ea05edda16f36be13473b5ad99d6c1c16f5a845939",
+      "character": "エ",
+      "confidence": "Manual glyph label"
+    },
+    "55": {
+      "glyph_id": "G00028",
+      "sha256": "047b00bf48ad9a0e770523717c27cd78e99f4f3d11f3a7697e27a7cf34fc6ea9",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "56": {
+      "glyph_id": "G01219",
+      "sha256": "b8c7ce7d43616347b5e0bb17e359540ac9067f3a50f076415e3813122ae7cca3",
+      "character": "カ",
+      "confidence": "Manual glyph label"
+    },
+    "57": {
+      "glyph_id": "G01609",
+      "sha256": "f6bbd6dde48d3a2aa2f90796b48f0a08b9956a75769e144074d1e4491786ab69",
+      "character": "力",
+      "confidence": "Manual glyph label"
+    },
+    "58": {
+      "glyph_id": "G00666",
+      "sha256": "666713e45e416a574ce81a0574f4358f216d8840f4b70e86f5b711a119cf6188",
+      "character": "べ",
+      "confidence": "Manual glyph label"
+    },
+    "59": {
+      "glyph_id": "G00513",
+      "sha256": "4eeddd89aa8c92e79a74c9710a7a26956540f1ca64d95f6696c19208318857b2",
+      "character": "二",
+      "confidence": "Manual glyph label"
+    },
+    "5A": {
+      "glyph_id": "G00085",
+      "sha256": "120aa3c80c76bd6d899fd8828c6d5143d96a974c94ef4d54f364a67b04e1ed84",
+      "character": "ご",
+      "confidence": "Manual glyph label"
+    },
+    "5B": {
+      "glyph_id": "G01301",
+      "sha256": "c570fd50b67d8068260bad114dd94add306daeb572d1653f5c00fa9d6d3d258c",
+      "character": "思",
+      "confidence": "Manual glyph label"
+    },
+    "5C": {
+      "glyph_id": "G01216",
+      "sha256": "b87daf9386d20bff181bd3b139fe1b8e196919c9596579e21a8d0d44c6f8b2fb",
+      "character": "つ",
+      "confidence": "Manual glyph label"
+    },
+    "5D": {
+      "glyph_id": "G01601",
+      "sha256": "f5cd6d8488cbdf88bcfae5921fd00c50733f840b8fd8b9df5662d48e4fb61298",
+      "character": "ス",
+      "confidence": "Manual glyph label"
+    },
+    "5E": {
+      "glyph_id": "G01447",
+      "sha256": "dd547cb35201eded6576d17f774e80e831dbef2f82897160668661e20823c7c0",
+      "character": "命",
+      "confidence": "Manual glyph label"
+    },
+    "5F": {
+      "glyph_id": "G00255",
+      "sha256": "2c0378d517f56d3bb359fcbc9afa50a39563ee34b1fb5628693958b6d2a3a117",
+      "character": "死",
+      "confidence": "Manual glyph label"
+    },
+    "60": {
+      "glyph_id": "G00679",
+      "sha256": "67f0337e7b9be9822eb7e0ff317ddf940df750a63f41151ff04766dc69d59623",
+      "character": "者",
+      "confidence": "Manual glyph label"
+    },
+    "61": {
+      "glyph_id": "G00892",
+      "sha256": "86cda97994fce8babe3a5ea086f5e3de34c75ffd2b667a90b51508736b2e6dba",
+      "character": "生",
+      "confidence": "Manual glyph label"
+    },
+    "62": {
+      "glyph_id": "G01295",
+      "sha256": "c4de3b2cbd4fe25473989f284426c150fe329ee2236e153176fc39f159fec122",
+      "character": "ツ",
+      "confidence": "Manual glyph label"
+    },
+    "63": {
+      "glyph_id": "G00304",
+      "sha256": "31531e8125ebc2a1c075c3c937b6486e094c6fcf3ce60d69106d581826a26574",
+      "character": "テ",
+      "confidence": "Manual glyph label"
+    },
+    "64": {
+      "glyph_id": "G00405",
+      "sha256": "3e0f50dda02b746fee33fb0577ecc6e3618cdc43b8013eacaee2ba69714c216e",
+      "character": "ト",
+      "confidence": "Manual glyph label"
+    },
+    "65": {
+      "glyph_id": "G01143",
+      "sha256": "aca406de32f4dbc5ed44265b48b5cbaf34cb58d1bd68effbd9cf1967dcba45c5",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "66": {
+      "glyph_id": "G00962",
+      "sha256": "92f1f2c88f57d78bf437a6a28263012ae9afa4489a1826311418380ed4483550",
+      "character": "オ",
+      "confidence": "Manual glyph label"
+    },
+    "67": {
+      "glyph_id": "G00089",
+      "sha256": "12a5b0d78d3bb021f896b3a3942d6b0879e941e293d9cb64f341f17f7e6b0bd4",
+      "character": "ヌ",
+      "confidence": "Manual glyph label"
+    },
+    "68": {
+      "glyph_id": "G01544",
+      "sha256": "ed311ceaf841f688f4a2871c6f45a581b22367bf38d111eddba49f6c83f8c763",
+      "character": "聞",
+      "confidence": "Manual glyph label"
+    },
+    "69": {
+      "glyph_id": "G00057",
+      "sha256": "0adb46b9b59f14f766c008996be6094690ba907c4fbeb41bd7745b7484a29c32",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "6A": {
+      "glyph_id": "G01365",
+      "sha256": "d1a47a43f312339275b684b4c8650de16cdb703138559536358cbe7d7d421994",
+      "character": "実",
+      "confidence": "Manual glyph label"
+    },
+    "6B": {
+      "glyph_id": "G01297",
+      "sha256": "c4ff7459ca2bcad31fbff2d3b6f7a4d068d2498961f65b01967d571c26a47ba8",
+      "character": "神",
+      "confidence": "Manual glyph label"
+    },
+    "6C": {
+      "glyph_id": "G01573",
+      "sha256": "f13816baad203ff29199f9bdc1bcc5a1834bcdfeb635bb32c8114655c3b6dcb6",
+      "character": "フ",
+      "confidence": "Manual glyph label"
+    },
+    "6D": {
+      "glyph_id": "G01390",
+      "sha256": "d487cb10773f9a2650decd8be7621f624db7779a3d7585577c1eba5c1f98682f",
+      "character": "ナ",
+      "confidence": "Manual glyph label"
+    },
+    "6E": {
+      "glyph_id": "G01610",
+      "sha256": "f6c4d84d4dbdd7b5feef3017f410c336554f1b47c9965366630f17bf3a22e7ec",
+      "character": "ホ",
+      "confidence": "Manual glyph label"
+    },
+    "6F": {
+      "glyph_id": "G00991",
+      "sha256": "96e21f6a3316f5cbdcf7ac66caa3e866e8f411b4b99ba898bcb206385b48ff4b",
+      "character": "古",
+      "confidence": "Manual glyph label"
+    },
+    "70": {
+      "glyph_id": "G00138",
+      "sha256": "1a17b476e38293e93182ad8d5a6a629bec3643cb71ae3687734d33c16a8ff3a0",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "71": {
+      "glyph_id": "G00999",
+      "sha256": "985ad865a0de1c2c1a6296b6a98a9ddbbcb6967ec780b3ccfe85f35a7b8c7fb2",
+      "character": "ム",
+      "confidence": "Manual glyph label"
+    },
+    "72": {
+      "glyph_id": "G00350",
+      "sha256": "370254ca17734adfb658be23a06599c16a996e966fd291c577f9551652897b39",
+      "character": "メ",
+      "confidence": "Manual glyph label"
+    },
+    "73": {
+      "glyph_id": "G00367",
+      "sha256": "3a38f569a8d6c1918138865ba453d557e664fe4a76902733c3565e6ddcc253eb",
+      "character": "城",
+      "confidence": "Manual glyph label"
+    },
+    "74": {
+      "glyph_id": "G01007",
+      "sha256": "99ef5e4286ed603ee58876cc8d81dea4343f836b1e47ae17a8bd36b6cf66e50e",
+      "character": "ヤ",
+      "confidence": "Manual glyph label"
+    },
+    "75": {
+      "glyph_id": "G01038",
+      "sha256": "9fd910b2df58e49c6f92b9180502ebc28d5decd31c09c0b4661cd62b70f69863",
+      "character": "ユ",
+      "confidence": "Manual glyph label"
+    },
+    "76": {
+      "glyph_id": "G00992",
+      "sha256": "96eaf9bfbc2de531d646cb244861a6a6d94d1e7a2ecc7af0bda6edaf5d00cfc4",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "77": {
+      "glyph_id": "G01050",
+      "sha256": "a121ffd36128e89de37259d04aca5bbbcd3e22c3ff41bb0a72406056c160d14c",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "78": {
+      "glyph_id": "G01583",
+      "sha256": "f3199e657c1f29605d9624c371de7db24eecdab334e23b7d1f1c036c979aa711",
+      "character": "リ",
+      "confidence": "Manual glyph label"
+    },
+    "79": {
+      "glyph_id": "G01568",
+      "sha256": "f01510572c73b14a1af6653b129cf52a864843ee0b85b7d2e3ed3b127a700009",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "7A": {
+      "glyph_id": "G00134",
+      "sha256": "19208191b3f073dcea2ad04c2feed8c6fa76af6158fe630184d30935421ac999",
+      "character": "レ",
+      "confidence": "Manual glyph label"
+    },
+    "7B": {
+      "glyph_id": "G00450",
+      "sha256": "4487618e833618b44b83d0e25b78b76b2e7cc47163012eae09fa95873abcd8d2",
+      "character": "ロ",
+      "confidence": "Manual glyph label"
+    },
+    "7C": {
+      "glyph_id": "G00614",
+      "sha256": "5d492c77d14d2e0edd1cfc19635990279cb19c91fa451498d1e6f73fa2d6a9d6",
+      "character": "活",
+      "confidence": "Manual glyph label"
+    },
+    "7D": {
+      "glyph_id": "G00461",
+      "sha256": "4671e188f4bc95157a8c75342f4dcfff593f3f22e86d7f52a1e3ecd7a23fc5ed",
+      "character": "ク",
+      "confidence": "Manual glyph label"
+    },
+    "7E": {
+      "glyph_id": "G00437",
+      "sha256": "42b1b56c7825f4468229f8a9879ab5acfa1e3db9223af1c77177d21c4618622e",
+      "character": "結",
+      "confidence": "Manual glyph label"
+    },
+    "7F": {
+      "glyph_id": "G00047",
+      "sha256": "098ce0cc501b4d4e20995e4a9dec3233c0c34b06588af412ea201586259e2e0e",
+      "character": "ン",
+      "confidence": "Manual glyph label"
+    },
+    "80": {
+      "glyph_id": "G01436",
+      "sha256": "dbf901b50bb42cf916a6237f3be6dc8b35975e113a043f56791c1a52f6a73d86",
+      "character": "呼",
+      "confidence": "Manual glyph label"
+    },
+    "81": {
+      "glyph_id": "G00671",
+      "sha256": "6700d9aaaa964886c2f560e2587b1a82269b7281174895182f9bd7849788cc3e",
+      "character": "王",
+      "confidence": "Manual glyph label"
+    },
+    "82": {
+      "glyph_id": "G00466",
+      "sha256": "46ca2f99da8f11d0cfa094b6d38e37e309dcf626fcf2ef98de7a901191fcc42e",
+      "character": "グ",
+      "confidence": "Manual glyph label"
+    },
+    "83": {
+      "glyph_id": "G01433",
+      "sha256": "dbc2108680cf78c26957514532052180cfb1514fb843530bb83e15faf689baf2",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "84": {
+      "glyph_id": "G00883",
+      "sha256": "85d84d3bc1e120dbda6eb6285ff225755f64fbd1767ba971ffbe58551a9e2709",
+      "character": "ラ",
+      "confidence": "Manual glyph label"
+    },
+    "85": {
+      "glyph_id": "G00756",
+      "sha256": "75909f7f4d7735199d23f71c43738435dbc4e18ec6ff8d2c7544535d2bfd6329",
+      "character": "ウ",
+      "confidence": "Manual glyph label"
+    },
+    "86": {
+      "glyph_id": "G00422",
+      "sha256": "3fc70c51b7c91438871067580b8dba9e035be5ebaad4c7e4c78f9eadb2a8dd13",
+      "character": "ズ",
+      "confidence": "Manual glyph label"
+    },
+    "87": {
+      "glyph_id": "G00080",
+      "sha256": "10151c34c83abde9b69ca9f52d6d1e7f24e1bd21556f32dce00eacc8f82751f2",
+      "character": "シ",
+      "confidence": "Manual glyph label"
+    },
+    "88": {
+      "glyph_id": "G01221",
+      "sha256": "b9100c1b6fd8cd499726510ec312e249d9722b40dfa75fc25248b34703bffa70",
+      "character": "地",
+      "confidence": "Manual glyph label"
+    },
+    "89": {
+      "glyph_id": "G00485",
+      "sha256": "4967c7adffc173d77e8b1f1809ec49633387bec5bfa9f011aa5d82b7a246f5f0",
+      "character": "ダ",
+      "confidence": "Manual glyph label"
+    },
+    "8A": {
+      "glyph_id": "G00701",
+      "sha256": "6c21bf7da1d725c8602fef8ff28a5b4a0b8d14fa170edaf86af2ea9316421588",
+      "character": "下",
+      "confidence": "Manual glyph label"
+    },
+    "8B": {
+      "glyph_id": "G00226",
+      "sha256": "280d1cd89b5ec4a58c146c42fb9dfe69f30b6a2449808c90d68fbe4bb1044195",
+      "character": "殿",
+      "confidence": "Manual glyph label"
+    },
+    "8C": {
+      "glyph_id": "G00282",
+      "sha256": "2f47d826be8f49c8c9db318fd06ee8290a561d229c4f77e913ebedcd2baaa0a9",
+      "character": "出",
+      "confidence": "Manual glyph label"
+    },
+    "8D": {
+      "glyph_id": "G00692",
+      "sha256": "6a88cec68ed49a768d67f92dc5f9c7a1b8d689f8cc4c11789916d11bb0a7789e",
+      "character": "宝",
+      "confidence": "Manual glyph label"
+    },
+    "8E": {
+      "glyph_id": "G00318",
+      "sha256": "3283fe70549d69b1809917115edc0594ae88ad10045bdfca37499f6d3d4a3a30",
+      "character": "バ",
+      "confidence": "Manual glyph label"
+    },
+    "8F": {
+      "glyph_id": "G01518",
+      "sha256": "e981fad889075e7907b8d034b209f1b89cff218258a42eb12fd697214b36ba80",
+      "character": "物",
+      "confidence": "Manual glyph label"
+    },
+    "90": {
+      "glyph_id": "G01314",
+      "sha256": "c737b0e0be4ee8bae7ee6ae0e569d5a29310c75a570f97c7ca61962f39176553",
+      "character": "ブ",
+      "confidence": "Manual glyph label"
+    },
+    "91": {
+      "glyph_id": "G01248",
+      "sha256": "bdea00710f0f38fa878f575240b31266c06969bb77ef5edae31be98713e01348",
+      "character": "男",
+      "confidence": "Manual glyph label"
+    },
+    "92": {
+      "glyph_id": "G00579",
+      "sha256": "57e5fdd3b68dca298afd2377344d243c2491b53e33a035160a6a623414cc2486",
+      "character": "話",
+      "confidence": "Manual glyph label"
+    },
+    "93": {
+      "glyph_id": "G00310",
+      "sha256": "31aea885b2054c7dfd1dacb96d014f59b52606bdc57529aec66f574da9cca5ff",
+      "character": "気",
+      "confidence": "Manual glyph label"
+    },
+    "94": {
+      "glyph_id": "G00001",
+      "sha256": "006f6b7c04cec3bdff5b1e1fa99fded559a38c7e7b35237df54ea995eb7587cf",
+      "character": "取",
+      "confidence": "Manual glyph label"
+    },
+    "95": {
+      "glyph_id": "G00687",
+      "sha256": "6930fa59c3228800be472ffb661c232a533d84e86105f30375433d5e961a7aa0",
+      "character": "僕",
+      "confidence": "Manual glyph label"
+    },
+    "96": {
+      "glyph_id": "G01238",
+      "sha256": "bbbb2a091f07f51f32d97f5871ca30dd0a857e844b70f1c00453222fbc23619f",
+      "character": "入",
+      "confidence": "Manual glyph label"
+    },
+    "97": {
+      "glyph_id": "G00279",
+      "sha256": "2eb2935a6087fe2973e4c7e4c5805b7ab19c57872a562d424f30415db2c1c20e",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "98": {
+      "glyph_id": "G00020",
+      "sha256": "032c50e010b0500e033b4e59e587a0ab59f9334a85436b0193f61c77cc6aa1b9",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "99": {
+      "glyph_id": "G01645",
+      "sha256": "fc530d2ffce1358f8301db1e252a0b465cee262eaac55450ba0b735f2d734653",
+      "character": "守",
+      "confidence": "Manual glyph label"
+    },
+    "9A": {
+      "glyph_id": "G00853",
+      "sha256": "82a05c5397441d3c0343756364fe4ebaa531835108cc983a6e0f48eff1b5626d",
+      "character": "ュ",
+      "confidence": "Manual glyph label"
+    },
+    "9B": {
+      "glyph_id": "G00696",
+      "sha256": "6b4bcb51cbd8d703def5fbe50cf276c96dfac15dfe940994d5e36770aad90b5f",
+      "character": "聖",
+      "confidence": "Manual glyph label"
+    },
+    "9C": {
+      "glyph_id": "G01346",
+      "sha256": "cebfac409b2a4dd9d380fe73b94913e9949a0f63e7b6b59af99741b4f586aa76",
+      "character": "竜",
+      "confidence": "Manual glyph label"
+    },
+    "9D": {
+      "glyph_id": "G00159",
+      "sha256": "1ddba132450cacc622eb3efe3f7852ca2022be3fa990c123806b96d683289795",
+      "character": "ィ",
+      "confidence": "Manual glyph label"
+    },
+    "9E": {
+      "glyph_id": "G00888",
+      "sha256": "867df8fd14af74d3d5752842dacfa1431ef75fbd066883ef16a42a7879306cba",
+      "character": "民",
+      "confidence": "Manual glyph label"
+    },
+    "9F": {
+      "glyph_id": "G00879",
+      "sha256": "8563757563ee5de6abfd05f815f4f40585ddcac9d12009f457ac62a6006fc8df",
+      "character": "ニ",
+      "confidence": "Manual glyph label"
+    },
+    "A0": {
+      "glyph_id": "G00196",
+      "sha256": "2393e41353ea3d8892da18f8b6a20f60d5179e7b210b867a00ab030910869915",
+      "character": "事",
+      "confidence": "Manual glyph label"
+    },
+    "A1": {
+      "glyph_id": "G01049",
+      "sha256": "a11e946cf7fdc5de252a66b351c74543809cfdb729fd24ed1e00ea3a63e243f9",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "A2": {
+      "glyph_id": "G00212",
+      "sha256": "2648d1d0bbf632af231979b59c0e036eb2013afcd591db7dc237d74e72dd53e1",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "A3": {
+      "glyph_id": "G01428",
+      "sha256": "db1b7cdcb6eceb95d49aaa44ddceff2d315accc95a5db37c32b38444d0edcf84",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "A4": {
+      "glyph_id": "G00571",
+      "sha256": "56ec87f2679a29c1a5654f575e84c1dd76d6ee8c31c84f901e04636a2e30327b",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "A5": {
+      "glyph_id": "G01363",
+      "sha256": "d171afd8ee0e1a4fa1d953331a7e577c194c7944b300c05c450cb45294592d02",
+      "character": "山",
+      "confidence": "Manual glyph label"
+    },
+    "A6": {
+      "glyph_id": "G00958",
+      "sha256": "92108d7229dd56724dd571b9f52fddeaf21d7554ad529c0af490a39461b23a8d",
+      "character": "討",
+      "confidence": "Manual glyph label"
+    },
+    "A7": {
+      "glyph_id": "G00787",
+      "sha256": "7946e53d38a81c657b8850e7bb576bbbb1a471f0959f496b6eecce63b510b34b",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "A8": {
+      "glyph_id": "G01114",
+      "sha256": "a95b38fea29444db8de34684abc33b17c294d8bc3071a67e4abe12f672f31c74",
+      "character": "女",
+      "confidence": "Manual glyph label"
+    },
+    "A9": {
+      "glyph_id": "G01320",
+      "sha256": "c7d703d83c6fefbda44030ccec4353df0fe5869763b1e72ff7a439d711e57d61",
+      "character": "何",
+      "confidence": "Manual glyph label"
+    },
+    "AA": {
+      "glyph_id": "G00777",
+      "sha256": "77dff26affd6b5bd9389607065a38678a2210fa57c9b3b54d73fac88c5ceb284",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "AB": {
+      "glyph_id": "G00210",
+      "sha256": "2604b2fbb782940caf660e3694a67eec46319d0b08f09ff4d8e83ae00d4f0bbe",
+      "character": "1",
+      "confidence": "Manual glyph label"
+    },
+    "AC": {
+      "glyph_id": "G00166",
+      "sha256": "1e2e8fb6cf817dbc64354b6873491a81bad58fb689dc3a1af6505d820ed5517e",
+      "character": "4",
+      "confidence": "Manual glyph label"
+    },
+    "AD": {
+      "glyph_id": "G01128",
+      "sha256": "aae56e67043f7f5d88ddcf818dfda6446049f9efe6c05665ea19b2d38c5b078a",
+      "character": "年",
+      "confidence": "Manual glyph label"
+    },
+    "AE": {
+      "glyph_id": "G00095",
+      "sha256": "132b4efc5c2153e7df8347517cab3da3dadd3fe698dba6bc5599bf6fb6d8e42c",
+      "character": "宿",
+      "confidence": "Manual glyph label"
+    },
+    "AF": {
+      "glyph_id": "G00123",
+      "sha256": "177fe472d63ed9c5ca658538c4f4d7ae4a808076d6517a5c77cdc21c8607aefb",
+      "character": "目",
+      "confidence": "Manual glyph label"
+    },
+    "B0": {
+      "glyph_id": "G01076",
+      "sha256": "a4e8191cf916d7a121f63c350f66d2ad997e1c30330fc744b702c3c6076267d3",
+      "character": "手",
+      "confidence": "Manual glyph label"
+    },
+    "B1": {
+      "glyph_id": "G00826",
+      "sha256": "7fbcdc35704654720f1ba2c6e8a39655071cdb4dcf76ad6d73e433f79a609358",
+      "character": "伝",
+      "confidence": "Manual glyph label"
+    },
+    "B2": {
+      "glyph_id": "G00654",
+      "sha256": "6535f244ade4e09256b8d1f123bf65ccfb96265adefa0ea180b8282ef1ad0653",
+      "character": "覚",
+      "confidence": "Manual glyph label"
+    },
+    "B3": {
+      "glyph_id": "G00036",
+      "sha256": "0617ae689a550812a5626660d7654aa6f6e05a8ad573ec150c6db4e2359f6d8f",
+      "character": "不",
+      "confidence": "Manual glyph label"
+    },
+    "B4": {
+      "glyph_id": "G01536",
+      "sha256": "ec3dc0c4980aac73e4d1fbc0a62a9f7083884860797c5f7d7ce6b2724fbb6dc9",
+      "character": "魔",
+      "confidence": "Manual glyph label"
+    },
+    "B5": {
+      "glyph_id": "G01339",
+      "sha256": "cd42f18e6343ad5ccc6d2f0ca70ee568392ca8fc82fd232c3ad55fa6847a70b9",
+      "character": "現",
+      "confidence": "Manual glyph label"
+    },
+    "B6": {
+      "glyph_id": "G00248",
+      "sha256": "2b1f6bb66f1c06c154634ed7b1d9985412cbe7bc6ab3e5dac89781fca3629591",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "B7": {
+      "glyph_id": "G01597",
+      "sha256": "f560e1ade6f44f74026c9f52bb09e6b1b1625343855f0e7c17406a589cc9dc0f",
+      "character": "ょ",
+      "confidence": "Manual glyph label"
+    },
+    "B8": {
+      "glyph_id": "G01185",
+      "sha256": "b3ac6b683af54d7b453446725e28a520feba2eb83b01bab9a7be671329186a6c",
+      "character": "頂",
+      "confidence": "Manual glyph label"
+    },
+    "B9": {
+      "glyph_id": "G01551",
+      "sha256": "edba318fc4bb25aca5de3c2ca6254a894b12c7570de204521b534d56a4247550",
+      "character": "参",
+      "confidence": "Manual glyph label"
+    },
+    "BA": {
+      "glyph_id": "G01492",
+      "sha256": "e5d3937fa433dd77c37393c806687d0d1e642884f788610feda960cb238e5619",
+      "character": "白",
+      "confidence": "Manual glyph label"
+    },
+    "BB": {
+      "glyph_id": "G01244",
+      "sha256": "bc37e4d29845ae17d14c043f4d689565692f7ba5b5d5f6c2adf9f6269ca5ad69",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "BC": {
+      "glyph_id": "G01369",
+      "sha256": "d1d5d8ce1c4d0d14898d16522b88cb5f85d43a25567724cdd40d41daf8c03953",
+      "character": "0",
+      "confidence": "Manual glyph label"
+    },
+    "BD": {
+      "glyph_id": "G00224",
+      "sha256": "279fced66bb6cc811cb1b5700a29c8487acea353a64a653acc282e6ca5c48ecc",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "BE": {
+      "glyph_id": "G01162",
+      "sha256": "aff69e0d6bf6c62201edf4d97f594d46635314bd2fea2e69eea16678dd5df3d5",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "BF": {
+      "glyph_id": "G00776",
+      "sha256": "779cdc933d1cf2d80a7a73bb046b8506d7f47ce5e38c4cf1b6a5c66db78bbc0f",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "C0": {
+      "glyph_id": "G00623",
+      "sha256": "5e1d07ec1680cd2c82f8d3f34d41bd436d90702d398a89372ce59e970062ddbf",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "C1": {
+      "glyph_id": "G01286",
+      "sha256": "c40a84d5db57b0f3f4d72bcc7500dabc058857273c929457ab1168d777ed3f7c",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "C2": {
+      "glyph_id": "G01434",
+      "sha256": "dbe457ddb185485952daad82518dc63763475c9bc303e38dd726bc3c4731fdc9",
+      "character": "当",
+      "confidence": "Manual glyph label"
+    },
+    "C3": {
+      "glyph_id": "G00530",
+      "sha256": "517285c8c470b29a9ce963c466718745fcffd0234a11b7384443cf7d7c7fe9c4",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "C4": {
+      "glyph_id": "G00555",
+      "sha256": "5562da95be4e2e87dcfd72b689f2bac4922c670a50dd3761526b09588ed2b702",
+      "character": "誇",
+      "confidence": "Manual glyph label"
+    },
+    "C5": {
+      "glyph_id": "G01376",
+      "sha256": "d2a953aea9d0dde0deaeca1d10544cc7867b20a7992750ce232fc7dbf8c0ba9f",
+      "character": "タ",
+      "confidence": "Manual glyph label"
+    },
+    "C6": {
+      "glyph_id": "G00739",
+      "sha256": "72cec0487753bbeec036b54f268e70415ed56d102cef3f4e6638fccb33233c98",
+      "character": "前",
+      "confidence": "Manual glyph label"
+    },
+    "C7": {
+      "glyph_id": "G01409",
+      "sha256": "d749e5f51e30ddcfd3cafa98ac8dcb12e4a265870b973f8285d5bbf509394a28",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "C8": {
+      "glyph_id": "G01399",
+      "sha256": "d5bf96c5effa91f1cdd620c4c15cfd1a1cc9887955df71777eca5d55f3a7eed4",
+      "character": "ー",
+      "confidence": "Manual glyph label"
+    },
+    "C9": {
+      "glyph_id": "G00148",
+      "sha256": "1ba43075862c8974853261f4b9688c9b719d5fba316d731552a2967da4412743",
+      "character": "！",
+      "confidence": "Manual glyph label"
+    },
+    "CA": {
+      "glyph_id": "G01041",
+      "sha256": "a03fdb788e30a8fa8acf78e75b143b3f32452f4db81a0ff52b775bdc649270b2",
+      "character": "術",
+      "confidence": "Manual glyph label"
+    },
+    "CB": {
+      "glyph_id": "G00205",
+      "sha256": "24e6beac81ce5019dea5f5763baec9f7ab159746baa197fbfb1ac5fec048cf81",
+      "character": "、",
+      "confidence": "Manual glyph label"
+    },
+    "CC": {
+      "glyph_id": "G00314",
+      "sha256": "3202a0eb7f1d3feec786f3f5ecb37fc367e32028d50b686d0ba8e11748770cde",
+      "character": "切",
+      "confidence": "Manual glyph label"
+    },
+    "CD": {
+      "glyph_id": "G01641",
+      "sha256": "fb649b74273e1196ff7ca87f755e71d23d960f237b081917b0ae10376049c475",
+      "character": "願",
+      "confidence": "Manual glyph label"
+    },
+    "CE": {
+      "glyph_id": "G01308",
+      "sha256": "c67c9637a905481a7a56c59bdef4451eed58f9969068b28658474faf78ec9af8",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "D0": {
+      "glyph_id": "G01400",
+      "sha256": "d5f64b6b2acbe23911f93330593e0bca63be1360c976660cd2c140265cbc9164",
+      "character": "国",
+      "confidence": "Manual glyph label"
+    },
+    "D3": {
+      "glyph_id": "G00305",
+      "sha256": "3156a5d17b866359d3997f3defba4aa468a3deb84dce450fb41ab2e38e0abd19",
+      "character": "隠",
+      "confidence": "Manual glyph label"
+    },
+    "D4": {
+      "glyph_id": "G00081",
+      "sha256": "10710950ed62056782621ccdc6d61efca2c973741b577e29069e789b84aa2afd",
+      "character": "夏",
+      "confidence": "Manual glyph label"
+    },
+    "D5": {
+      "glyph_id": "G00156",
+      "sha256": "1ce61b2458a5a5a66ef691b0f72bf7067a76272a7d073f54dda1206716c8fb8a",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "D8": {
+      "glyph_id": "G00980",
+      "sha256": "95aa3b558615b25cb8cf95cc61add335c729a77337ae2d01b57197bd716b8359",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "E0": {
+      "glyph_id": "G00604",
+      "sha256": "5b4b579e1684074c23a411b6ba39cdc6aadc87dca30c5686e603be1b8d4c9070",
+      "character": "頭",
+      "confidence": "Manual glyph label"
+    },
+    "E4": {
+      "glyph_id": "G00971",
+      "sha256": "9479e8ffb4337a9ac5b81ff764541d429868a3951aca71f6f740eed4f971ef51",
+      "character": "通",
+      "confidence": "Manual glyph label"
+    },
+    "E5": {
+      "glyph_id": "G01469",
+      "sha256": "e1d8ad08df0d7c21ad1ac5123b69bd0013789b8f62b265760678231c32de6dd2",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "EC": {
+      "glyph_id": "G00370",
+      "sha256": "3ad54dc9fcceff86aada3a1bcb981cbb2ceadb13010fc8ada69f1253b90d0e13",
+      "character": "許",
+      "confidence": "Manual glyph label"
+    },
+    "ED": {
+      "glyph_id": "G00907",
+      "sha256": "88d91e2cc99422975cbdc3a63b79bff3267f6c7af9b72a57316d6dcbb463fa2b",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "EE": {
+      "glyph_id": "G01395",
+      "sha256": "d4eff770a866c82ca2cb7f20da8f6679766d8d65b9447e26b3b2146feb4ac48e",
+      "character": "勝",
+      "confidence": "Manual glyph label"
+    },
+    "EF": {
+      "glyph_id": "G00046",
+      "sha256": "097693f5f9b5dd5687561c637cb1ef2ae51991eaf8099a5cee82291212126b63",
+      "character": "元",
+      "confidence": "Manual glyph label"
+    },
+    "F2": {
+      "glyph_id": "G00605",
+      "sha256": "5bd549a613b71c34bb2b6ba864003467d308219db34c347aadf36fde02e96341",
+      "character": "行",
+      "confidence": "Manual glyph label"
+    },
+    "F5": {
+      "glyph_id": "G01647",
+      "sha256": "fca871281c580c3bcfb9d74f75d4be3a9c9ddbb3578110fc85a807acd2696576",
+      "character": null,
+      "confidence": "Unknown"
+    },
+    "FE": {
+      "glyph_id": "G01354",
+      "sha256": "cfb19d41965a281b732fbd1aa832b92832f25c8722d71c2ae58935bd730d6619",
+      "character": null,
+      "confidence": "Unknown"
+    }
+  },
+  "41": {
+    "01": {
+      "glyph_id": "G00613",
+      "sha256": "5d38a092c9f4bb012cc14f7fb53edc5122b498fcba7242e89cd98cb16376d662",
+      "character": "あ",
+      "confidence": "Manual glyph label"
+    },
+    "02": {
+      "glyph_id": "G00441",
+      "sha256": "435e270e5f8ab228624d3b80586c838e2bd584728a7266dc122fa6f900581ee7",
+      "character": "い",
+      "confidence": "Manual glyph label"
+    },
+    "03": {
+      "glyph_id": "G01524",
+      "sha256": "eaaff6f82ab16457aa7fb8e1682cc91d8643a31f61d6eaa3c1756b04a3ed9b9e",
+      "character": "う",
+      "confidence": "Manual glyph label"
+    },
+    "04": {
+      "glyph_id": "G00449",
+      "sha256": "446633ae088ab9496b945fb872d765817e86296c489bb945a0985e8f1d684bb8",
+      "character": "え",
+      "confidence": "Manual glyph label"
+    },
+    "05": {
+      "glyph_id": "G00811",
+      "sha256": "7d9a906e8094d8dab5fa6a0139e83547fc24bcad076953345a57ba195caad769",
+      "character": "お",
+      "confidence": "Manual glyph label"
+    },
+    "06": {
+      "glyph_id": "G01340",
+      "sha256": "cd63ff75c0283aa395312dfe49b05188fd68659c5fc6d26da82f056a0a2e526d",
+      "character": "か",
+      "confidence": "Manual glyph label"
+    },
+    "07": {
+      "glyph_id": "G01232",
+      "sha256": "bb0196f91d41003cc61780665c38ca923c897b199f77d93a00fe01e669cca734",
+      "character": "き",
+      "confidence": "Manual glyph label"
+    },
+    "08": {
+      "glyph_id": "G01466",
+      "sha256": "e132f676c28034a6505b9bc45b866accde6ffd8378d89b72c29e6b22e9f97aa5",
+      "character": "く",
+      "confidence": "Manual glyph label"
+    },
+    "09": {
+      "glyph_id": "G01333",
+      "sha256": "ca280889d3c1fef785bd3e20dbb1e3ab076d3e91ffdb540d5d66306d0dfb6738",
+      "character": "け",
+      "confidence": "Manual glyph label"
+    },
+    "0A": {
+      "glyph_id": "G00472",
+      "sha256": "480eb06c98a17424d37c17fa9878267936ea9f6b305a2be72b8b1dc8cbeac98a",
+      "character": "こ",
+      "confidence": "Manual glyph label"
+    },
+    "0B": {
+      "glyph_id": "G01558",
+      "sha256": "ef1af2391cfac34e9a1b047c9e6222fd48382819bb274bac416a2e43d950dd3e",
+      "character": "さ",
+      "confidence": "Manual glyph label"
+    },
+    "0C": {
+      "glyph_id": "G00893",
+      "sha256": "86ce0bb709eb71db3c6824bd2871ad218caa613449fe3c24a7afd73e2b38d3cf",
+      "character": "し",
+      "confidence": "Manual glyph label"
+    },
+    "0D": {
+      "glyph_id": "G00446",
+      "sha256": "4422ab919e7cfe848d7ce547d7bf537a70f8aff046470940e3d262063b0022f7",
+      "character": "す",
+      "confidence": "Manual glyph label"
+    },
+    "0E": {
+      "glyph_id": "G00311",
+      "sha256": "31bc27db62192bfc288b7ac5cd6d1fa576c92377fa83e93fdb6100b81869d3db",
+      "character": "せ",
+      "confidence": "Manual glyph label"
+    },
+    "0F": {
+      "glyph_id": "G00136",
+      "sha256": "195972eb3e091fac115a96fcf70d2d7f83fdbe5cbcac692a377de4f3a1ec64f4",
+      "character": "そ",
+      "confidence": "Manual glyph label"
+    },
+    "10": {
+      "glyph_id": "G00939",
+      "sha256": "8d1b884200d581786a498980bd014f453394c95856b6f4d1ca37cd0a07716216",
+      "character": "た",
+      "confidence": "Manual glyph label"
+    },
+    "11": {
+      "glyph_id": "G01129",
+      "sha256": "aaea1f257a796c20f30e2a6548c6e905bc0659d68b0b78aa494b823adc76a088",
+      "character": "ち",
+      "confidence": "Manual glyph label"
+    },
+    "12": {
+      "glyph_id": "G01216",
+      "sha256": "b87daf9386d20bff181bd3b139fe1b8e196919c9596579e21a8d0d44c6f8b2fb",
+      "character": "つ",
+      "confidence": "Manual glyph label"
+    },
+    "13": {
+      "glyph_id": "G01269",
+      "sha256": "c1ae4f4d0bdf4716f694ff56654b7eed986676d9c8c8452f40b0dc0edc06fe6d",
+      "character": "て",
+      "confidence": "Manual glyph label"
+    },
+    "14": {
+      "glyph_id": "G00041",
+      "sha256": "06f527d40d6d5f50b85abd2468d43c1e33b0245559349754c79d5fd0377c52f4",
+      "character": "と",
+      "confidence": "Manual glyph label"
+    },
+    "15": {
+      "glyph_id": "G00576",
+      "sha256": "57b648a90e38341188ccf9eddc9879bbbebafa31b0b2c0dcce3771212cafbf72",
+      "character": "な",
+      "confidence": "Manual glyph label"
+    },
+    "16": {
+      "glyph_id": "G01281",
+      "sha256": "c3c935bad2338c16a3d6ce92d7ace4860dc596c28c54c3283ac8afed88863732",
+      "character": "に",
+      "confidence": "Manual glyph label"
+    },
+    "17": {
+      "glyph_id": "G00544",
+      "sha256": "5392011d1fbbc3a66c712fed8f0caaa00006f83f3e0160a74ea70ab2f80e66ce",
+      "character": "ぬ",
+      "confidence": "Manual glyph label"
+    },
+    "18": {
+      "glyph_id": "G01083",
+      "sha256": "a5d185d7b359a145f8a39635791c0ff39bbc14596332a2a1e1489db4a4fc7201",
+      "character": "ね",
+      "confidence": "Manual glyph label"
+    },
+    "19": {
+      "glyph_id": "G01284",
+      "sha256": "c3f549b9554c86387ca68669a3c1ababf3fe9bb6eebfc1b87d1749f941566955",
+      "character": "の",
+      "confidence": "Manual glyph label"
+    },
+    "1A": {
+      "glyph_id": "G01263",
+      "sha256": "c0ee0a8d71ab904c6e6d10e44df87dfca8b1b68763c24022f18d12268d855c4f",
+      "character": "は",
+      "confidence": "Manual glyph label"
+    },
+    "1B": {
+      "glyph_id": "G00378",
+      "sha256": "3b717ac3d081cf75aa52d206ebf6deb4e6ec7b30c0068674af8e05c54f383b74",
+      "character": "ひ",
+      "confidence": "Manual glyph label"
+    },
+    "1C": {
+      "glyph_id": "G00824",
+      "sha256": "7f93415704d5275de7f387d6b779cc400c59582ba335530166ff716020c9c183",
+      "character": "ふ",
+      "confidence": "Manual glyph label"
+    },
+    "1D": {
+      "glyph_id": "G00851",
+      "sha256": "8288d47d5199a846737fae17c4409eadb9031a244f8551c36bf1a2e5efb5d4b6",
+      "character": "へ",
+      "confidence": "Manual glyph label"
+    },
+    "1E": {
+      "glyph_id": "G00570",
+      "sha256": "56d4462d175fcf8ad3baa976097528b61a3a3a548039286f81cd8e195047e151",
+      "character": "ほ",
+      "confidence": "Manual glyph label"
+    },
+    "1F": {
+      "glyph_id": "G01183",
+      "sha256": "b34558f8198c3b01bc6e9406f45d2f75ce880dfd777a3d849da1f9c701af283b",
+      "character": "ま",
+      "confidence": "Manual glyph label"
+    },
+    "20": {
+      "glyph_id": "G01361",
+      "sha256": "d146d0dbf5dbf79f2e4ea06c95964755cf5e366cee590c37c2efa866e23a367e",
+      "character": "み",
+      "confidence": "Manual glyph label"
+    },
+    "21": {
+      "glyph_id": "G01292",
+      "sha256": "c4d10cd15a462ecbfbfd3417aac83718e88a30f95b06fea1b2da238889fa580a",
+      "character": "む",
+      "confidence": "Manual glyph label"
+    },
+    "22": {
+      "glyph_id": "G00459",
+      "sha256": "4653cda70f1818e5a587c7a21b839ba34fde745234f8358bb8c0a328dee0d3d4",
+      "character": "め",
+      "confidence": "Manual glyph label"
+    },
+    "23": {
+      "glyph_id": "G01169",
+      "sha256": "b1403eb6c658a6cc7cf9d305d24f23182538f251899ea05f88c2632619d3e8b1",
+      "character": "も",
+      "confidence": "Manual glyph label"
+    },
+    "24": {
+      "glyph_id": "G00297",
+      "sha256": "30d16a73b19f4084ef9047b0b9ffcbd67b3d818f183e27dabbc088364b42c6d5",
+      "character": "や",
+      "confidence": "Manual glyph label"
+    },
+    "25": {
+      "glyph_id": "G01331",
+      "sha256": "c93fc5933e42fc2c94a2a0d3dc88e55c7a73449000dc03bd6082c70f11b55f4e",
+      "character": "ゆ",
+      "confidence": "Manual glyph label"
+    },
+    "26": {
+      "glyph_id": "G00144",
+      "sha256": "1b22432d5b90390f0a1b334fbdc889fda764518a8e32323ead125796742448dd",
+      "character": "よ",
+      "confidence": "Manual glyph label"
+    },
+    "27": {
+      "glyph_id": "G00782",
+      "sha256": "78d683ec2af16449da45ba4ba9bb05a3c49be45a5f6ba46c2d9a7abeee60d0c0",
+      "character": "ら",
+      "confidence": "Manual glyph label"
+    },
+    "28": {
+      "glyph_id": "G00243",
+      "sha256": "29fd48d2076848081a2505a03f584f99d0bb2f6ddb7204aaada8997b22a4441f",
+      "character": "り",
+      "confidence": "Manual glyph label"
+    },
+    "29": {
+      "glyph_id": "G01588",
+      "sha256": "f43fb3ad0e2da03b3affcbdd4095ab2e9ea5b9314b6f7505f9454fcda04fff78",
+      "character": "る",
+      "confidence": "Manual glyph label"
+    },
+    "2A": {
+      "glyph_id": "G01555",
+      "sha256": "eebcf7e78e18e437b2cea4e72a6663af1eeac2cb85be7233c7362c4d500125b7",
+      "character": "れ",
+      "confidence": "Manual glyph label"
+    },
+    "2B": {
+      "glyph_id": "G01111",
+      "sha256": "a91256d0479ff2978ff9ede79010b43c661778f7f33b5afedc620c2b9e45042d",
+      "character": "ろ",
+      "confidence": "Manual glyph label"
+    },
+    "2C": {
+      "glyph_id": "G00763",
+      "sha256": "7648669411f4c0a07199ded4c4be257fe60ae0961b99178c4fde0137c9a149b6",
+      "character": "わ",
+      "confidence": "Manual glyph label"
+    },
+    "2D": {
+      "glyph_id": "G00457",
+      "sha256": "464e04a86ceb1acaef6bb91d4630031eff45eea0a3e976009f96af7565bcbfe0",
+      "character": "を",
+      "confidence": "Manual glyph label"
+    },
+    "2E": {
+      "glyph_id": "G00181",
+      "sha256": "2099d12ad9d3ee81b58c102a7edeaac8502ae13ad91983f4f3313259ee3bd382",
+      "character": "ん",
+      "confidence": "Manual glyph label"
+    },
+    "2F": {
+      "glyph_id": "G00722",
+      "sha256": "6fd0a6f50fbb83f83ae2f076130be23a0554cbb8efeca13a02daf8facca505b4",
+      "character": "が",
+      "confidence": "Manual glyph label"
+    },
+    "30": {
+      "glyph_id": "G00801",
+      "sha256": "7b6b3b915ede85ceb08f525f85f81916e32782f8bb1d94acd6cee27c8c66503f",
+      "character": "ぎ",
+      "confidence": "Manual glyph label"
+    },
+    "31": {
+      "glyph_id": "G00854",
+      "sha256": "82acddc286a3b6f29bc41f2cebba71d0e0f04ce341b1064891ddcede5194778d",
+      "character": "ぐ",
+      "confidence": "Manual glyph label"
+    },
+    "32": {
+      "glyph_id": "G01480",
+      "sha256": "e38311750b7c7498356e8d9abb82bb8fda77637afc1f749164b1a5dac00dfaa4",
+      "character": "げ",
+      "confidence": "Manual glyph label"
+    },
+    "33": {
+      "glyph_id": "G00085",
+      "sha256": "120aa3c80c76bd6d899fd8828c6d5143d96a974c94ef4d54f364a67b04e1ed84",
+      "character": "ご",
+      "confidence": "Manual glyph label"
+    },
+    "34": {
+      "glyph_id": "G00499",
+      "sha256": "4c99d360ac229b0aa8c891f1de7373dedf69c0c15b10edbd17f3498ee5806a1a",
+      "character": "ざ",
+      "confidence": "Manual glyph label"
+    },
+    "35": {
+      "glyph_id": "G00468",
+      "sha256": "472ff5df64221284b3a7a4c01639968031cedd4e9d0dda1677aa8bb98c586d1b",
+      "character": "じ",
+      "confidence": "Manual glyph label"
+    },
+    "36": {
+      "glyph_id": "G00540",
+      "sha256": "527b43dbee3221b36d2af2407ed42e2d599610282fa102aaf883415354f23175",
+      "character": "ず",
+      "confidence": "Manual glyph label"
+    },
+    "37": {
+      "glyph_id": "G01187",
+      "sha256": "b3e3d0f6351616adf32c486ba228b22f62a4fee7d344c30563e4d65315c82f7e",
+      "character": "ぜ",
+      "confidence": "Manual glyph label"
+    },
+    "38": {
+      "glyph_id": "G00040",
+      "sha256": "06eedfab631256d52c5852ed83cfe692fc9cfb947187934d75ced7f0d548a3b2",
+      "character": "ぞ",
+      "confidence": "Manual glyph label"
+    },
+    "39": {
+      "glyph_id": "G01130",
+      "sha256": "ab13b6e0d66a2d18181fc3c8f78a9f05e763d9f19cc366d08aef9f75ce77a497",
+      "character": "だ",
+      "confidence": "Manual glyph label"
+    },
+    "3A": {
+      "glyph_id": "G01349",
+      "sha256": "cef7a5d762de667d48fe0f380938d9234b4b6396bc4729c04d06641652b43dbf",
+      "character": "ぢ",
+      "confidence": "Manual glyph label"
+    },
+    "3B": {
+      "glyph_id": "G00272",
+      "sha256": "2df2fdb87a5f93e46eec81a92669ef0a3b99e836fc487f05a13c81e5a362c210",
+      "character": "づ",
+      "confidence": "Manual glyph label"
+    },
+    "3C": {
+      "glyph_id": "G00634",
+      "sha256": "603785fe43e94efe014b375a9f92c0d0dbdae768c1ae31d83ba6db6860a28d79",
+      "character": "で",
+      "confidence": "Manual glyph label"
+    },
+    "3D": {
+      "glyph_id": "G00347",
+      "sha256": "364ee1f1b6a29345dc6a5e305106f6b458da2382472b0ed66390e9c4ce1ecf1d",
+      "character": "ど",
+      "confidence": "Manual glyph label"
+    },
+    "3E": {
+      "glyph_id": "G00179",
+      "sha256": "204963048edbe6fd40b38120a360630880201349d44854426071cbe95768c616",
+      "character": "ば",
+      "confidence": "Manual glyph label"
+    },
+    "3F": {
+      "glyph_id": "G00860",
+      "sha256": "82fc8229368ea706f8cf7cbfbe77d75101d9e380faefca8016cb7fcd9074f897",
+      "character": "び",
+      "confidence": "Manual glyph label"
+    },
+    "40": {
+      "glyph_id": "G01084",
+      "sha256": "a5e66ae1554b40e19c1fb23289a44d1f906f324373bd9082ca8aaea4909ec66b",
+      "character": "ぶ",
+      "confidence": "Manual glyph label"
+    },
+    "41": {
+      "glyph_id": "G00666",
+      "sha256": "666713e45e416a574ce81a0574f4358f216d8840f4b70e86f5b711a119cf6188",
+      "character": "べ",
+      "confidence": "Manual glyph label"
+    },
+    "42": {
+      "glyph_id": "G01334",
+      "sha256": "cae85b13f54302835bd018c67cdcb8d84882f52581afdf541e94151b66b84f84",
+      "character": "ぼ",
+      "confidence": "Manual glyph label"
+    },
+    "43": {
+      "glyph_id": "G00380",
+      "sha256": "3ba730fd3205da72baa19926f61ac7a365363ccabd27eb0e700f7eb9a3ff7c41",
+      "character": "ぱ",
+      "confidence": "Manual glyph label"
+    },
+    "44": {
+      "glyph_id": "G00764",
+      "sha256": "764ec011af9e685960e3ce727c440bf1ec2c60e26a20776c42cd41a0a230e56a",
+      "character": "ぴ",
+      "confidence": "Manual glyph label"
+    },
+    "45": {
+      "glyph_id": "G00092",
+      "sha256": "12f5f270053468964e4365db3fd89c9d5ad95ae087d16200304c8c3f24342ea5",
+      "character": "ぷ",
+      "confidence": "Manual glyph label"
+    },
+    "46": {
+      "glyph_id": "G00382",
+      "sha256": "3bcef11baeab732b82eb62c93053d690f7ba3ea514bfbbb44849f89777d451d7",
+      "character": "ぺ",
+      "confidence": "Manual glyph label"
+    },
+    "47": {
+      "glyph_id": "G00885",
+      "sha256": "864112cbf0c51d283c5d8e6098069d233a6a62be2d5b0e89829c31c26bd2ac32",
+      "character": "ぽ",
+      "confidence": "Manual glyph label"
+    },
+    "48": {
+      "glyph_id": "G01030",
+      "sha256": "9dd8af686dc9eba0f78f03fb2c75b2dffffbe0c18a3231c716768adaf59aaaf0",
+      "character": "っ",
+      "confidence": "Manual glyph label"
+    },
+    "49": {
+      "glyph_id": "G01407",
+      "sha256": "d72551a8f32d63edbc7e0202201c5b56b313a076f21b3ae7b870b117c4114e48",
+      "character": "ゃ",
+      "confidence": "Manual glyph label"
+    },
+    "4A": {
+      "glyph_id": "G00009",
+      "sha256": "00ffa252c09d59dfee3f357ec557e43a1cc354998505b9911bb26e216e60734c",
+      "character": "ゅ",
+      "confidence": "Manual glyph label"
+    },
+    "4B": {
+      "glyph_id": "G01597",
+      "sha256": "f560e1ade6f44f74026c9f52bb09e6b1b1625343855f0e7c17406a589cc9dc0f",
+      "character": "ょ",
+      "confidence": "Manual glyph label"
+    },
+    "4C": {
+      "glyph_id": "G01288",
+      "sha256": "c442c583c71a66aa8da829ac83baa5e21d54423edf5193f619532a11a578e44c",
+      "character": "あ",
+      "confidence": "Manual glyph label"
+    },
+    "4D": {
+      "glyph_id": "G00194",
+      "sha256": "2358e709642dc9ba1e1e55e4e1a41c3cf14f5d5b1714eba3297a3b9a52b06dc8",
+      "character": "ぃ",
+      "confidence": "Manual glyph label"
+    },
+    "4E": {
+      "glyph_id": "G00199",
+      "sha256": "23c9441db2b62aedf30b851760e28a824bbba9265ef7f8bd5dd5defe2975537f",
+      "character": "ち",
+      "confidence": "Manual glyph label"
+    },
+    "4F": {
+      "glyph_id": "G00911",
+      "sha256": "897cbefe639798fd9f36f8ec904bd8e228740897ee2d8c7317feed3e3e3ae75c",
+      "character": "え",
+      "confidence": "Manual glyph label"
+    },
+    "50": {
+      "glyph_id": "G00628",
+      "sha256": "5eaca7d2ae15729ca1e95082c436525338bc84eaa2203db39ff103a92b45c243",
+      "character": "ぉ",
+      "confidence": "Manual glyph label"
+    },
+    "51": {
+      "glyph_id": "G00128",
+      "sha256": "18745255574b6da546876d8f1266d3c57809f1f3b7aa5b884e5649ff78c34870",
+      "character": "ア",
+      "confidence": "Manual glyph label"
+    },
+    "52": {
+      "glyph_id": "G00238",
+      "sha256": "29716a96511602b006aff281556a888c5d7864ac6fcb2d10be52bf713809e6ad",
+      "character": "イ",
+      "confidence": "Manual glyph label"
+    },
+    "53": {
+      "glyph_id": "G00756",
+      "sha256": "75909f7f4d7735199d23f71c43738435dbc4e18ec6ff8d2c7544535d2bfd6329",
+      "character": "ウ",
+      "confidence": "Manual glyph label"
+    },
+    "54": {
+      "glyph_id": "G01208",
+      "sha256": "b751e2b5809851a0f67416ea05edda16f36be13473b5ad99d6c1c16f5a845939",
+      "character": "エ",
+      "confidence": "Manual glyph label"
+    },
+    "55": {
+      "glyph_id": "G00962",
+      "sha256": "92f1f2c88f57d78bf437a6a28263012ae9afa4489a1826311418380ed4483550",
+      "character": "オ",
+      "confidence": "Manual glyph label"
+    },
+    "56": {
+      "glyph_id": "G01219",
+      "sha256": "b8c7ce7d43616347b5e0bb17e359540ac9067f3a50f076415e3813122ae7cca3",
+      "character": "カ",
+      "confidence": "Manual glyph label"
+    },
+    "57": {
+      "glyph_id": "G00927",
+      "sha256": "8be4a5ba8516e21ab96cb9324095272a8a656c1b5a53d08672893b44399c3450",
+      "character": "キ",
+      "confidence": "Manual glyph label"
+    },
+    "58": {
+      "glyph_id": "G00461",
+      "sha256": "4671e188f4bc95157a8c75342f4dcfff593f3f22e86d7f52a1e3ecd7a23fc5ed",
+      "character": "ク",
+      "confidence": "Manual glyph label"
+    },
+    "59": {
+      "glyph_id": "G00170",
+      "sha256": "1e8c4ba030c320df562b686d823e9e60d1481deace7e4728cf398cbe0f9f866f",
+      "character": "ケ",
+      "confidence": "Manual glyph label"
+    },
+    "5A": {
+      "glyph_id": "G01446",
+      "sha256": "dd26da960c573de39060308df750e543dd3d965e5227c97c966479904f778b72",
+      "character": "コ",
+      "confidence": "Manual glyph label"
+    },
+    "5B": {
+      "glyph_id": "G00887",
+      "sha256": "866423fea09d2e5b6c1a54acaa85575acd7801904c10491ffb0e114376112982",
+      "character": "サ",
+      "confidence": "Manual glyph label"
+    },
+    "5C": {
+      "glyph_id": "G00080",
+      "sha256": "10151c34c83abde9b69ca9f52d6d1e7f24e1bd21556f32dce00eacc8f82751f2",
+      "character": "シ",
+      "confidence": "Manual glyph label"
+    },
+    "5D": {
+      "glyph_id": "G01601",
+      "sha256": "f5cd6d8488cbdf88bcfae5921fd00c50733f840b8fd8b9df5662d48e4fb61298",
+      "character": "ス",
+      "confidence": "Manual glyph label"
+    },
+    "5E": {
+      "glyph_id": "G00327",
+      "sha256": "337d4fa5a5442cf458061d021e29fe762a89b2e64a8c961c72c205934432611f",
+      "character": "セ",
+      "confidence": "Manual glyph label"
+    },
+    "5F": {
+      "glyph_id": "G01564",
+      "sha256": "efd309621e7671c66dffb643148d317dd044ae7a7d2ea6558bf028c88b34f2f9",
+      "character": "ソ",
+      "confidence": "Manual glyph label"
+    },
+    "60": {
+      "glyph_id": "G01545",
+      "sha256": "ed5105d1d2ab335bf6dfc02ab7590992d28c80bc64f3c11d99e357a12d061c58",
+      "character": "タ",
+      "confidence": "Manual glyph label"
+    },
+    "61": {
+      "glyph_id": "G00594",
+      "sha256": "5a530273d39a43c8f7138d4ae81f02648b2f22d4e344dc16d09675a809dd45c4",
+      "character": "チ",
+      "confidence": "Manual glyph label"
+    },
+    "62": {
+      "glyph_id": "G01295",
+      "sha256": "c4de3b2cbd4fe25473989f284426c150fe329ee2236e153176fc39f159fec122",
+      "character": "ツ",
+      "confidence": "Manual glyph label"
+    },
+    "63": {
+      "glyph_id": "G00304",
+      "sha256": "31531e8125ebc2a1c075c3c937b6486e094c6fcf3ce60d69106d581826a26574",
+      "character": "テ",
+      "confidence": "Manual glyph label"
+    },
+    "64": {
+      "glyph_id": "G00405",
+      "sha256": "3e0f50dda02b746fee33fb0577ecc6e3618cdc43b8013eacaee2ba69714c216e",
+      "character": "ト",
+      "confidence": "Manual glyph label"
+    },
+    "65": {
+      "glyph_id": "G01390",
+      "sha256": "d487cb10773f9a2650decd8be7621f624db7779a3d7585577c1eba5c1f98682f",
+      "character": "ナ",
+      "confidence": "Manual glyph label"
+    },
+    "66": {
+      "glyph_id": "G00879",
+      "sha256": "8563757563ee5de6abfd05f815f4f40585ddcac9d12009f457ac62a6006fc8df",
+      "character": "ニ",
+      "confidence": "Manual glyph label"
+    },
+    "67": {
+      "glyph_id": "G00089",
+      "sha256": "12a5b0d78d3bb021f896b3a3942d6b0879e941e293d9cb64f341f17f7e6b0bd4",
+      "character": "ヌ",
+      "confidence": "Manual glyph label"
+    },
+    "68": {
+      "glyph_id": "G01276",
+      "sha256": "c35e6ba053ad21291179c68f04c3e1ec831d5bf9be3ede35c3ea451b65e7d74f",
+      "character": "ネ",
+      "confidence": "Manual glyph label"
+    },
+    "69": {
+      "glyph_id": "G01220",
+      "sha256": "b8d58e2a6a2fa8f86d1d283d3e2f69adb4eb9f74584350b8615e630db94f4b36",
+      "character": "ノ",
+      "confidence": "Manual glyph label"
+    },
+    "6A": {
+      "glyph_id": "G01056",
+      "sha256": "a230284b3a8520342c5455409dcdea28ff2de483fd0bc49bc45ebfbb140a8351",
+      "character": "ハ",
+      "confidence": "Manual glyph label"
+    },
+    "6B": {
+      "glyph_id": "G00749",
+      "sha256": "742d89b51d8ff1252bed722197cf80e8c678fa252010a00cda12a8a26ff6cf03",
+      "character": "ヒ",
+      "confidence": "Manual glyph label"
+    },
+    "6C": {
+      "glyph_id": "G01573",
+      "sha256": "f13816baad203ff29199f9bdc1bcc5a1834bcdfeb635bb32c8114655c3b6dcb6",
+      "character": "フ",
+      "confidence": "Manual glyph label"
+    },
+    "6D": {
+      "glyph_id": "G00830",
+      "sha256": "806536c4e0b80b989a0fd7ceafa148f3f82fca6107ff12f4ae8374f83f2f054e",
+      "character": "ヘ",
+      "confidence": "Manual glyph label"
+    },
+    "6E": {
+      "glyph_id": "G01610",
+      "sha256": "f6c4d84d4dbdd7b5feef3017f410c336554f1b47c9965366630f17bf3a22e7ec",
+      "character": "ホ",
+      "confidence": "Manual glyph label"
+    },
+    "6F": {
+      "glyph_id": "G00693",
+      "sha256": "6ac1b1bfe0824162c4a7fd78a9f3417502a7fcc8357528290a6ec284d0ccceb9",
+      "character": "マ",
+      "confidence": "Manual glyph label"
+    },
+    "70": {
+      "glyph_id": "G00543",
+      "sha256": "5355b4bf86c874f573f281ee73900f0b2f76a9caaf7f94836dbe3ebaf8395baa",
+      "character": "ミ",
+      "confidence": "Manual glyph label"
+    },
+    "71": {
+      "glyph_id": "G00999",
+      "sha256": "985ad865a0de1c2c1a6296b6a98a9ddbbcb6967ec780b3ccfe85f35a7b8c7fb2",
+      "character": "ム",
+      "confidence": "Manual glyph label"
+    },
+    "72": {
+      "glyph_id": "G00350",
+      "sha256": "370254ca17734adfb658be23a06599c16a996e966fd291c577f9551652897b39",
+      "character": "メ",
+      "confidence": "Manual glyph label"
+    },
+    "73": {
+      "glyph_id": "G00821",
+      "sha256": "7ee92981a0d87f71ac24bd54433335760f210fa70a244b9d5534e9ba33be35eb",
+      "character": "モ",
+      "confidence": "Manual glyph label"
+    },
+    "74": {
+      "glyph_id": "G01007",
+      "sha256": "99ef5e4286ed603ee58876cc8d81dea4343f836b1e47ae17a8bd36b6cf66e50e",
+      "character": "ヤ",
+      "confidence": "Manual glyph label"
+    },
+    "75": {
+      "glyph_id": "G01038",
+      "sha256": "9fd910b2df58e49c6f92b9180502ebc28d5decd31c09c0b4661cd62b70f69863",
+      "character": "ユ",
+      "confidence": "Manual glyph label"
+    },
+    "76": {
+      "glyph_id": "G00104",
+      "sha256": "1420e1d21f92e0ee344c0469a16c3f140edf7cd127ded9a4ffcd392339d33575",
+      "character": "ヨ",
+      "confidence": "Manual glyph label"
+    },
+    "77": {
+      "glyph_id": "G00883",
+      "sha256": "85d84d3bc1e120dbda6eb6285ff225755f64fbd1767ba971ffbe58551a9e2709",
+      "character": "ラ",
+      "confidence": "Manual glyph label"
+    },
+    "78": {
+      "glyph_id": "G01583",
+      "sha256": "f3199e657c1f29605d9624c371de7db24eecdab334e23b7d1f1c036c979aa711",
+      "character": "リ",
+      "confidence": "Manual glyph label"
+    },
+    "79": {
+      "glyph_id": "G01123",
+      "sha256": "aa4b830575c2c0664b0a34426a86316eaa5d45a4b8b0ec5d610b2f80297d1d69",
+      "character": "ル",
+      "confidence": "Manual glyph label"
+    },
+    "7A": {
+      "glyph_id": "G00134",
+      "sha256": "19208191b3f073dcea2ad04c2feed8c6fa76af6158fe630184d30935421ac999",
+      "character": "レ",
+      "confidence": "Manual glyph label"
+    },
+    "7B": {
+      "glyph_id": "G00450",
+      "sha256": "4487618e833618b44b83d0e25b78b76b2e7cc47163012eae09fa95873abcd8d2",
+      "character": "ロ",
+      "confidence": "Manual glyph label"
+    },
+    "7C": {
+      "glyph_id": "G01405",
+      "sha256": "d698c045175eb9b1c610a1e7ae3a33870afa24cf3939130b713a62a67e7e4d66",
+      "character": "ワ",
+      "confidence": "Manual glyph label"
+    },
+    "7D": {
+      "glyph_id": "G00049",
+      "sha256": "09a7fe4f94f2112727f77361884322439ce04151f6fc04e5c136f6edbc61d48f",
+      "character": "ヲ",
+      "confidence": "Manual glyph label"
+    },
+    "7E": {
+      "glyph_id": "G00047",
+      "sha256": "098ce0cc501b4d4e20995e4a9dec3233c0c34b06588af412ea201586259e2e0e",
+      "character": "ン",
+      "confidence": "Manual glyph label"
+    },
+    "7F": {
+      "glyph_id": "G00352",
+      "sha256": "379d916000d11022912977920edf4249511e4c6bfd63b93fed1db68028978a3c",
+      "character": "ガ",
+      "confidence": "Manual glyph label"
+    }
+  }
+}

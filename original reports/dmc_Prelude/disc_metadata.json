@@ -1,0 +1,17 @@
+{
+  "image": "Yutona Eiyuu Senki - TearRingSaga - Prelude (Japan) (Demo).bin",
+  "raw_bytes": 529494000,
+  "sector_size": 2352,
+  "sector_payload_offset": 24,
+  "sector_count": 225125,
+  "volume_base_lba": 0,
+  "system_id": "PLAYSTATION",
+  "volume_id": "TEARRINGSAGA",
+  "volume_space_size": 225125,
+  "publisher": "ENTERBRAIN",
+  "data_preparer": "TIRNANOG",
+  "application_id": "PLAYSTATION",
+  "creation_date": "1901032815032900$",
+  "modification_date": "0000000000000000\u0000",
+  "raw_sha256": "ebc3522bf0fd0234590f7de8df18c9cddb27967fd77772f526ee605ad5a7fb50"
+}
