@@ -1,6 +1,3 @@
-/* =========================================================
-   IMAGE LIGHTBOX
-   ========================================================= */
 
 const lightbox = document.getElementById("imageLightbox");
 const lightboxImage = document.getElementById("lightboxImage");
@@ -18,7 +15,6 @@ const maxZoom = 8;
 const zoomStep = 0.25;
 
 
-/* UPDATE IMAGE ZOOM */
 
 function updateZoom() {
 
@@ -29,7 +25,7 @@ function updateZoom() {
     return;
   }
 
-  // Preserve the current viewing position
+
   const centerX =
     (viewport.scrollLeft + viewport.clientWidth / 2) /
     Math.max(viewport.scrollWidth, 1);
@@ -38,13 +34,13 @@ function updateZoom() {
     (viewport.scrollTop + viewport.clientHeight / 2) /
     Math.max(viewport.scrollHeight, 1);
 
-  // Calculate fitted image dimensions at 100%
+
   const fitScale = Math.min(
     (viewport.clientWidth - 4) / image.naturalWidth,
     (viewport.clientHeight - 4) / image.naturalHeight
   );
 
-  // Resize the actual image rather than transforming it
+
   image.style.transform = "none";
 
   image.style.width =
@@ -58,7 +54,6 @@ function updateZoom() {
 
   image.classList.toggle("zoomed", zoom > 1);
 
-  // Restore the viewing position after resizing
   viewport.scrollLeft =
     centerX * viewport.scrollWidth -
     viewport.clientWidth / 2;
@@ -70,7 +65,6 @@ function updateZoom() {
 }
 
 
-/* OPEN LIGHTBOX */
 
 function openLightbox(image) {
 
@@ -99,7 +93,6 @@ function openLightbox(image) {
 }
 
 
-/* CLOSE LIGHTBOX */
 
 function closeLightbox() {
 
@@ -116,7 +109,6 @@ function closeLightbox() {
 }
 
 
-/* REGISTER ARTWORK IMAGES */
 
 document.querySelectorAll(".artwork-grid img")
   .forEach(image => {
@@ -141,7 +133,6 @@ document.querySelectorAll(".artwork-grid img")
   });
 
 
-/* CLICK IMAGE TO TOGGLE ZOOM */
 
 lightboxImage.addEventListener("click", () => {
 
@@ -151,8 +142,6 @@ lightboxImage.addEventListener("click", () => {
 
 });
 
-
-/* MOUSE WHEEL ZOOM */
 
 lightbox.addEventListener("wheel", event => {
 
@@ -175,7 +164,7 @@ lightbox.addEventListener("wheel", event => {
 }, { passive: false });
 
 
-/* ZOOM BUTTONS */
+
 
 document.getElementById("zoomIn")
   .addEventListener("click", () => {
@@ -202,7 +191,7 @@ document.getElementById("zoomReset")
   });
 
 
-/* CLOSE CONTROLS */
+
 
 lightboxClose.addEventListener("click", closeLightbox);
 

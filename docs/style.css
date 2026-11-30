@@ -1,8 +1,3 @@
-/* HK's Research Laboratory — dark charcoal and antique-gold theme */
-
-
-
-
 
 * {
   box-sizing: border-box;
@@ -349,12 +344,6 @@ a:hover {
 
 
 
-/* =========================================================
-   FIRE EMBLEM 64 — RESEARCH EXTENSIONS
-   ========================================================= */
-
-
-/* TITLE AND HERALDIC EMBLEM */
 
 .site-header h1 {
   font-size: clamp(36px, 6.5vw, 68px);
@@ -406,8 +395,6 @@ a:hover {
 }
 
 
-/* SECTION TYPOGRAPHY */
-
 .panel h3 {
   color: #e2c17f;
   margin: 15px 0 8px;
@@ -434,8 +421,6 @@ a:hover {
 }
 
 
-/* TERMINAL-STYLE INLINE REFERENCES */
-
 code,
 .byte-reference,
 .hex-reference,
@@ -461,8 +446,6 @@ code,
   overflow-wrap: anywhere;
 }
 
-
-/* TERMINAL BLOCKS */
 
 pre.terminal {
 
@@ -506,7 +489,7 @@ pre.terminal code {
 }
 
 
-/* RESEARCH TABLES */
+
 
 .table-scroll {
   width: 100%;
@@ -565,7 +548,6 @@ pre.terminal code {
 }
 
 
-/* PROJECT STATISTICS */
 
 .statistics {
   display: grid;
@@ -602,7 +584,7 @@ pre.terminal code {
 }
 
 
-/* EVIDENCE CLASSIFICATIONS */
+
 
 .evidence-label {
   font-size: 10px;
@@ -628,7 +610,6 @@ pre.terminal code {
 }
 
 
-/* RESEARCH NOTES */
 
 .research-note {
 
@@ -649,7 +630,7 @@ pre.terminal code {
 }
 
 
-/* ORIGINAL AND TRANSLATED TEXT */
+
 
 .transcript {
 
@@ -705,8 +686,6 @@ pre.terminal code {
 }
 
 
-/* COLLAPSIBLE RESEARCH TRANSCRIPTS */
-
 details {
 
   margin: 14px 0;
@@ -741,8 +720,6 @@ details[open] summary {
 }
 
 
-/* TECHNICAL LISTS */
-
 .technical-steps {
   padding-left: 23px;
   margin: 13px 0 20px;
@@ -768,7 +745,6 @@ details[open] summary {
 }
 
 
-/* GRAPHICAL RESEARCH GALLERY */
 
 .artwork-grid {
   display: flex;
@@ -818,7 +794,6 @@ details[open] summary {
 }
 
 
-/* PALETTE STRUCTURE DIAGRAM */
 
 .palette-diagram {
 
@@ -856,7 +831,7 @@ details[open] summary {
 }
 
 
-/* SCREEN FRAGMENT DIAGRAM */
+
 
 .screen-diagram {
 
@@ -892,7 +867,6 @@ details[open] summary {
 }
 
 
-/* MOBILE ADJUSTMENTS */
 
 @media (max-width: 620px) {
 
@@ -966,10 +940,6 @@ details[open] summary {
 }
 
 
-
-/* =========================================================
-   YOUTUBE VIDEO THUMBNAILS
-   ========================================================= */
 
 .youtube-thumbnail {
   display: block;
@@ -1064,11 +1034,6 @@ code,
 }
 
 
-
-
-/* =========================================================
-   IMAGE LIGHTBOX AND ZOOM
-   ========================================================= */
 
 .artwork-grid img {
   cursor: zoom-in;
@@ -1194,9 +1159,6 @@ code,
 
 
 
-/* =========================================================
-   SCROLLABLE LIGHTBOX
-   ========================================================= */
 
 .lightbox-viewport {
   position: absolute;
@@ -1237,7 +1199,6 @@ code,
   transition: none;
 }
 
-/* Custom scrollbar appearance */
 
 .lightbox-viewport::-webkit-scrollbar {
   width: 10px;
