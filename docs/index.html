@@ -1,0 +1,2807 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>FE64/ES Datamine</title>
+
+  <meta name="description"
+        content="A datamine of TRS/ES in hopes of finding FE64.">
+
+  <meta name="theme-color" content="#191714">
+
+  <!-- Browser tab icon -->
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+
+  <!-- Discord and social media previews -->
+  <meta property="og:type" content="website">
+
+  <meta property="og:site_name"
+        content="A datamine of TRS/ES in hopes of finding FE64.">
+
+  <meta property="og:title"
+        content="A datamine of TRS/ES in hopes of finding FE64.">
+
+  <meta property="og:description"
+        content="A datamine of TRS/ES in hopes of finding FE64.">
+
+  <meta property="og:image"
+        content="logo.png">
+
+  <meta property="og:image:width" content="2172">
+  <meta property="og:image:height" content="724">
+
+  <meta property="og:image:alt"
+        content="A datamine of TRS/ES in hopes of finding FE64.">
+
+  <meta property="og:url"
+        content="A datamine of TRS/ES in hopes of finding FE64.">
+
+  <!-- Twitter / X previews -->
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="twitter:title"
+        content="A datamine of TRS/ES in hopes of finding FE64.">
+
+  <meta name="twitter:description"
+        content="A datamine of TRS/ES in hopes of finding FE64.">
+
+  <meta name="twitter:image"
+        content="logo.png">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="page">
+
+  <!-- SITE HEADER -->
+<header class="site-header">
+  <img
+    src="logo.png"
+    class="site-logo"
+    alt="FE64/ES Datamine"
+  >
+</header>
+
+
+  <div class="layout" id="home">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+      <h2 class="bar-heading">RESEARCH INDEX</h2>
+
+      <ul class="side-menu">
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#comparison">Build Comparisons</a></li>
+        <li><a href="#lewyn">Lewyn's Opening</a></li>
+        <li><a href="#miradona">Miradona's Ending</a></li>
+        <li><a href="#decoder">Text Reconstruction</a></li>
+        <li><a href="#units">Hidden Unit Data</a></li>
+        <li><a href="#unused">Unused Content</a></li>
+        <li><a href="#campaigns">Original Campaigns</a></li>
+        <li><a href="#monsters">Monster Comparisons</a></li>
+        <li><a href="#artwork">Restored Artwork</a></li>
+        <li><a href="#image-decoder">Image Reconstruction</a></li>
+        <li><a href="#whatnow">What Now?</a></li>
+        <li><a href="#credits">Credits</a></li>
+        <li><a href="https://github.com/jyuumiko/emblem-archive/tree/main">Resources</a></li>
+      </ul>
+
+      <section class="info-box">
+
+        <h2>PROJECT INFORMATION</h2>
+
+        <dl>
+          <dt>Last updated</dt>
+          <dd>2026/11/30</dd>
+
+          <dt>Status</dt>
+          <dd>ES/TRS: 97.67%</dd>
+
+          <dt></dt>
+          <dd>BS: 0%</dd>
+        </dl>
+
+      </section>
+
+
+
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+
+    <main class="content">
+
+      <!-- INTRODUCTION -->
+
+      <section class="panel" id="introduction">
+
+        <h2 class="bar-heading">PROJECT INTRODUCTION</h2>
+
+        <div class="panel-body">
+
+          <h3>What is this Project About?</h3>
+
+          <p>
+            After obtaining Dengeki Demo Disc D43, also known as Emblem Saga, I decided to launch a full investigation into the remnants of the abandoned and discarded Fire Emblem 64 - which is barely known outside for a few concept artworks, and a single screenshot of the game:
+            
+            
+
+          </p>
+
+
+          <div class="artwork-grid">
+
+            <figure>
+              <img src="fe64_1.jpg"
+                   alt="screenshot"
+                   loading="lazy">
+              <figcaption>
+                The only screenshot of FE64
+              </figcaption>
+            </figure>
+
+            <figure>
+              <img src="fe64_2.jpg"
+                   alt="concept art"
+                   loading="lazy">
+              <figcaption>
+                Roster Concept Art
+              </figcaption>
+            </figure>
+
+            <figure>
+              <img src="fe64_3.jpg"
+                   alt="concept art"
+                   loading="lazy">
+              <figcaption>
+                Idunn Concept Art
+              </figcaption>
+            </figure>
+
+            <figure>
+              <img src="fe64_4.jpg"
+                   alt="concept art"
+                   loading="lazy">
+              <figcaption>
+                Unnamed Character Concept Art
+              </figcaption>
+            </figure>
+
+
+          </div>
+
+   
+          
+
+          <p>
+            It's a somewhat well known fact that Shouzou Kaga (the creator of Fire Emblem) left Intelligent Systems just before Thracia 776 released to found his own company: Tirnanog; to continue his series, before getting sued by Nintendo for copyright infringement of Fire Emblem and for direct use of Fire Emblem 64's plans. Leading up to this he stated he wanted to create one more game set in the Archanea/Jugdral universe on more powerful hardware. This court case is documented by Faerghast on Youtube, so I'm not going to waste my time
+            rewriting events already established, I'm here to find new things. If you're interested in how I extracted the data, that's all at the bottom, and the tools are all open source in the Github Repo.
+          </p>
+
+<a class="youtube-thumbnail"
+   href="https://youtu.be/AoduDiidoSc"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Watch the video on YouTube">
+
+  <img
+    src="https://i.ytimg.com/vi/AoduDiidoSc/maxresdefault.jpg"
+    onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/AoduDiidoSc/hqdefault.jpg';"
+    alt="Faerghast's Documentary"
+    loading="lazy"
+  >
+
+</a>
+
+<p class="youtube-caption">
+  Faerghast's Documentary
+</p>
+
+
+          <p>
+            Through binary analysis, archive extraction, executable
+            disassembly, native text reconstruction and graphical
+            restoration, the project seeks to document development
+            remnants that are otherwise inaccessible through ordinary
+            gameplay.
+          </p>
+
+          <p>
+            My goal is to find anything Fire Emblem related, and also look at differences between the Dengeki Demo, TRS Prelude Demo, and the Retail version of TRS.
+          </p>
+
+          <div class="artwork-grid">
+
+            <figure>
+              <img src="dengeki.JPG"
+                   alt="dengeki disc"
+                   loading="lazy">
+              <figcaption>
+                Dengeki D43 Disc
+              </figcaption>
+            </figure>
+
+            <figure>
+              <img src="prelude.jpg"
+                   alt="prelude disc"
+                   loading="lazy">
+              <figcaption>
+                TRS Prelude Disc
+              </figcaption>
+            </figure>
+
+            <figure>
+              <img src="retail.jpg"
+                   alt="retail disc"
+                   loading="lazy">
+              <figcaption>
+                Final Retail Disc
+              </figcaption>
+            </figure>
+
+
+
+
+          </div>
+
+
+
+          <div class="research-note">
+
+            <strong>Before we Start:</strong>
+<br>
+            A common misconception about FE64 is that it had the subtitle Maiden of Darkness. This is not true, and the idea was in result of a translation error with Kaga. FE64 is its own game, but Maiden of Darkness was a parallel build to go alongside it, deemed to be more dumbed down and easier due to it running on weaker hardware - the GameBoy Advance. But these projects were cancelled, but Maiden of Darkness continued only in name for the GBA prototype of this game, and was eventually renamed Binding Blade.
+
+          </div>
+
+          
+
+        </div>
+
+      </section>
+
+      <!-- BUILD COMPARISON -->
+
+      <section class="panel" id="comparison">
+
+        <h2 class="bar-heading">BUILD COMPARISONS</h2>
+
+        <article class="article">
+
+          <h3>Original Filesystems</h3>
+
+          <p class="meta">
+            Here are just some boring stats between the actual disc data of each game:
+          </p>
+
+          <div class="table-scroll">
+
+            <table class="research-table">
+
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Dengeki</th>
+                  <th>Prelude</th>
+                  <th>Final</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>Filesystem files</td>
+                  <td>6,112</td>
+                  <td>6,073</td>
+                  <td>7,526</td>
+                </tr>
+
+                <tr>
+                  <td>Executable files identified</td>
+                  <td>19</td>
+                  <td>1</td>
+                  <td>1</td>
+                </tr>
+
+                <tr>
+                  <td>AR archives</td>
+                  <td>3,220</td>
+                  <td>3,220</td>
+                  <td>3,865</td>
+                </tr>
+
+                <tr>
+                  <td>Extracted archive entries</td>
+                  <td>37,014</td>
+                  <td>37,044</td>
+                  <td>43,708</td>
+                </tr>
+              </tbody>
+
+            </table>
+
+          </div>
+
+          <h3>Filesystem-Level Differences</h3>
+
+          <div class="table-scroll">
+
+            <table class="research-table">
+
+              <thead>
+                <tr>
+                  <th>Comparison</th>
+                  <th>Identical</th>
+                  <th>Modified</th>
+                  <th>First only</th>
+                  <th>Second only</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>Dengeki / Prelude</td>
+                  <td>5,936</td>
+                  <td>135</td>
+                  <td>41</td>
+                  <td>2</td>
+                </tr>
+
+                <tr>
+                  <td>Dengeki / Final</td>
+                  <td>3,760</td>
+                  <td>2,301</td>
+                  <td>51</td>
+                  <td>1,465</td>
+                </tr>
+
+                <tr>
+                  <td>Prelude / Final</td>
+                  <td>3,822</td>
+                  <td>2,240</td>
+                  <td>11</td>
+                  <td>1,464</td>
+                </tr>
+              </tbody>
+
+            </table>
+
+          </div>
+
+          <h3>Individual Archive Member Differences</h3>
+
+
+
+          <div class="table-scroll">
+
+            <table class="research-table">
+
+              <thead>
+                <tr>
+                  <th>Comparison</th>
+                  <th>Identical</th>
+                  <th>Modified</th>
+                  <th>Removed</th>
+                  <th>Added</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>Dengeki / Prelude</td>
+                  <td>36,864</td>
+                  <td>148</td>
+                  <td>2</td>
+                  <td>32</td>
+                </tr>
+
+                <tr>
+                  <td>Dengeki / Final</td>
+                  <td>25,857</td>
+                  <td>8,873</td>
+                  <td>2,284</td>
+                  <td>8,978</td>
+                </tr>
+
+                <tr>
+                  <td>Prelude / Final</td>
+                  <td>26,033</td>
+                  <td>8,729</td>
+                  <td>2,282</td>
+                  <td>8,946</td>
+                </tr>
+              </tbody>
+
+            </table>
+
+          </div>
+
+          <p>
+            Honestly, there's not too much different between Dengeki and Prelude. It's mostly just graphical changes, but there are a few things in Dengeki that's not in Prelude that does relate to what I'm trying to find.
+          </p>
+
+          <p>
+            The final release introduces much more extensive changes,
+            additions and removals at both filesystem and archive-member
+            level.
+          </p>
+
+          <p class="small-note">
+            Matching is based on resource paths and binary content.
+            A renamed or relocated resource can appear as a removal
+            and addition rather than as a modification.
+          </p>
+
+        </article>
+
+      </section>
+
+      <!-- LEWYN -->
+
+      <section class="panel" id="lewyn">
+
+        <h2 class="bar-heading">THE OPENING NARRATION</h2>
+
+        <article class="article">
+
+          <h3>Lewyn and the Continent of Forceria</h3>
+
+          <p>
+            The opening narration preserved in the prototype message
+            resources refers to a travelling bard named Lewyn.
+            It describes Forceria, the conflict between the Canaan
+            and Jugd peoples, and the destruction of the Kingdom
+            of Reeve.
+
+
+            This is the first thing I found relating this game not just to FE64, but also to the Archanea/Jugdral Universe in Fire Emblem. Lewyn - a bard from Jugdral is meant to recount the entire backstory of the game, however after the lawsuit, this whole backstory is completely scrapped. I've included 3 versions of the intro:
+          <br>
+          1. Unresolved Glyphs - This is the raw decoder output that I got
+        </br>2. Restored Japanese - As there are missing glyphs that would take forever for the decoder to decode, I personally reconstructed it by looking at the glyph images using the payload offsets
+          <br>3. English Translation - I think this is pretty self explanatory
+          </p>
+
+
+
+          <pre class="terminal"><code>Resource : MG1/GMOP1.MES
+Builds   : Dengeki / Prelude
+Payload  : 0x25–0x28
+Bytes    : 7A A1 9D 7E
+Reading  : レヴィン
+
+SHA-256:
+00236d5798a0c904a5e5f97a8f70f0d85e1c305011bec1fc52491d604adb0978</code></pre>
+
+          <h4>Unresolved Glyphs</h4>
+
+          <div class="transcript japanese" lang="ja">
+            <p>・・・[G01127]遊[G00940]人レヴィンは[G01623]う・・・。</p>
+
+            <p>神の在りし大地、フォーセリア・・・かの地もまた、戦[G01372]の宿命を逃れ得ず・・・それは、人がヒトであるが[G00002]に、[G01606]り返される[G00591]の[G01496][G01421]・・・</p>
+
+            <p>かつて、[G01298]大陸フォーセリアにおいて古の時代から続いていた先[G01324]民族・カナン人と、他大陸からの[G00452][G01324]民族・ユグド人の争い。</p>
+
+            <p>しかし、その[G00750][G01633]は時を経て、カナン人による邪教帝国とユグド人により[G01547]かれたリーヴェ王国との戦[G01372]の時代の引き金となった。</p>
+
+            <p>邪神の力を得た帝国を相手にリーヴェ王国は敗退を[G01606]り返し、[G01113]敗した王[G00766]・貴族[G01476][G01579]の相[G01590]ぐ次[G01460]と[G01556]反によって王[G00497]リーヴェラントは[G00626]落した。</p>
+
+            <p>これに対し、セネー[G01099][G00597]に点[G00719]するマール、ウエルト、ブラードを中心とする小国連合は、帝国の[G00027][G00229]を[G00840]止するべくヴァルト要[G00063]を拠点とし、戦いに[G00954]んだが、カナンの誇る名将アクトゥルスと、帝国の[G01552]る魔竜クラニオンの前に、大敗を[G01250]した。</p>
+
+            <p>・・・そして、リーヴェ王国滅亡から、2年の[G00516]日が[G00839]れた・・・。</p>
+          </div>
+
+          <p class="small-note">
+            [XXXX] indicate glyphs that my decoder just couldn't read, but is still readable if I look at it and match the glyphs myself.
+          </p>
+
+          <h4>Restored Japanese</h4>
+
+
+
+          <div class="transcript japanese" lang="ja">
+
+            <p>・・・吟遊詩人レヴィンは歌う・・・。</p>
+
+            <p>神の在りし大地、フォーセリア・・・かの地もまた、戦乱の宿命を逃れ得ず・・・それは、人がヒトであるが故に、繰り返される［悲劇の歴史］・・・</p>
+
+            <p>かつて、［大］大陸フォーセリアにおいて、古の時代から続いていた先住民族・カナン人と、他大陸からの移住民族・ユグド人の争い。</p>
+
+            <p>しかし、その［争い］は時を経て、カナン人による邪教帝国とユグド人により築かれたリーヴェ王国との戦乱の時代の引き金となった。</p>
+
+            <p>邪神の力を得た帝国を相手にリーヴェ王国は敗退を繰り返し、腐敗した王族・貴族［たち］の相次ぐ［失政］と謀反によって王都リーヴェラントは陥落した。</p>
+
+            <p>これに対し、セネー［沿岸］に点在するマール、ウエルト、ブラードを中心とする小国連合は、帝国の侵攻を阻止するべくヴァルト要塞を拠点とし、戦いに挑んだが、カナンの誇る名将アクトゥルスと、帝国の操る魔竜クラニオンの前に、大敗を喫した。</p>
+
+            <p>・・・そして、リーヴェ王国滅亡から、2年の歳月が流れた・・・。</p>
+
+          </div>
+
+          <h4>English Translation</h4>
+
+          <div class="transcript translation">
+
+            <p>
+              ...The travelling bard Lewyn sings...
+            </p>
+
+            <p>
+              Forceria, the land where the gods once dwelt.
+              That land, too, could not escape the destiny of war.
+              Such is the tragic history that repeats itself,
+              because humans are human.
+            </p>
+
+            <p>
+              Since ancient times, conflict had persisted upon the
+              continent of Forceria between its indigenous people,
+              the Canaan, and the Jugd, who had migrated from another
+              continent.
+            </p>
+
+            <p>
+              In time, this conflict became the catalyst for an age
+              of warfare between the religious empire established
+              by the Canaan and the Kingdom of Reeve founded by
+              the Jugd.
+            </p>
+
+            <p>
+              Facing an empire empowered by an evil god, the Kingdom
+              of Reeve suffered repeated defeats. Amid the corruption,
+              political failures and betrayals of its royal family
+              and nobility, the capital of Reeveland fell.
+            </p>
+
+            <p>
+              In response, an alliance of smaller nations, centred
+              upon Marl, Welt and Braid in the Senee region,
+              established its base at Valt Fortress to halt the
+              imperial advance.
+            </p>
+
+            <p>
+              Yet before Canaan's celebrated commander Arcturus
+              and the demon dragon Cranion wielded by the Empire,
+              the alliance suffered a devastating defeat.
+            </p>
+
+            <p>
+              ...And two years passed following the destruction
+              of the Kingdom of Reeve...
+            </p>
+
+          </div>
+
+
+
+          
+          <h4>Additional Payload References</h4>
+
+          <div class="table-scroll">
+
+            <table class="research-table">
+
+              <thead>
+                <tr>
+                  <th>Reading</th>
+                  <th>Japanese</th>
+                  <th>Payload offsets</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>Lewyn</td>
+                  <td lang="ja">レヴィン</td>
+                  <td><code>0x25–0x28</code></td>
+                </tr>
+
+                <tr>
+                  <td>Forceria</td>
+                  <td lang="ja">フォーセリア</td>
+                  <td>
+                    <code>0x3E–0x43</code>,
+                    <code>0x8E–0x93</code>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>Jugd</td>
+                  <td lang="ja">ユグド</td>
+                  <td>
+                    <code>0xBF–0xC1</code>,
+                    <code>0xEB–0xED</code>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>Canaan</td>
+                  <td lang="ja">カナン</td>
+                  <td>
+                    <code>0xAC–0xAE</code>,
+                    <code>0xDD–0xDF</code>,
+                    <code>0x1B4–0x1B6</code>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>Reeve</td>
+                  <td lang="ja">リーヴェ</td>
+                  <td>
+                    <code>0xF6–0xF9</code>,
+                    <code>0x121–0x124</code>,
+                    <code>0x150–0x153</code>,
+                    <code>0x1F4–0x1F7</code>
+                  </td>
+                </tr>
+              </tbody>
+
+            </table>
+
+          </div>
+
+
+          <p>
+          It's quite interesting "Jugd" is used, as it is the exact same spelling as "Jugdal" in Japnese (more like a shortening), and it lines up wtih Kaga saying it takes place in the same universe. We can also derive the location of Forencia (also known as Liberia in the final game) with the item Jugd Wood with the item description of "A valuable hardwood from
+the far east, coveted for its
+durability and strength"; Hence, the world map thus far:
+          </p>
+
+
+          <div class="artwork-grid">
+
+            <figure>
+              <img src="worldmap.png"
+                   alt="worldmap"
+                   loading="lazy">
+              <figcaption>
+                World map of the Fire Emblem World according to Kaga (BoL to 64)
+              </figcaption>
+            </figure>
+
+
+
+          </div>
+
+          <p>
+          Before you guys completely burn me at the stake for Valentia being on the right of Archanea, this is the world map according to Kaga. It was later retconned for Valentia/Valm to be on the left of Archanea in Awakening and Echoes. 
+          </p>
+
+
+          <div class="artwork-grid">
+
+            <figure>
+              <img src="valentia right.jpg"
+                   alt="valentia on the right"
+                   loading="lazy">
+              <figcaption>
+                Official artwork of Valentia on the right
+              </figcaption>
+            </figure>
+
+
+
+          </div>
+
+
+        </article>
+
+
+                  <p>
+          Apart from that, the fall of Reeve very heavily mirrors the fall of Archanea, with 2 years passing blah blah blah, it's almost like both games were made by the same person or something like that.
+          </p>
+
+
+      </section>
+
+      <!-- MIRADONA -->
+
+      <section class="panel" id="miradona">
+
+        <h2 class="bar-heading">THE ENDING NARRATION</h2>
+
+        <article class="article">
+
+          <h3>Miradona and the Origins of Yutona</h3>
+          <p>
+            The discarded ending dialogue contains an account attributed
+            to Miradona, a princess of the Emiyu *cough* (Manaketes but for legal reasons renamed to Emiyu) people, describing
+            the origins of Yutona, the rise of the evil god empire,
+            the sacrifice of young women and the creation of
+            guardian creatures.
+          </p>
+
+
+          <pre class="terminal"><code>Resource : MB1/MB59.MES
+Builds   : Dengeki / Prelude
+
+Miradona : 0x445–0x448
+Yutona   : 0x40C–0x40E
+Emiyu    : 0x43E–0x440
+Gerxel   : 0x607–0x60A
+
+SHA-256:
+fc0e4c6916bfc6218f393f7056b3a35bc8c30f45e566e480cccecfb9d13b06ad</code></pre>
+
+          <details open>
+
+            <summary>Unresolved Glyphs</summary>
+
+            <div class="transcript japanese" lang="ja">
+
+              <p>ありがとう……ユトナの戦士たちあなたたちのおかげで目覚めることが出来ました私は次われしエミユ族の王女ミラドナ……大いなる運命によってこの大地に外魂の在りをさだめられはるか古の時代に北の大陸から復って来たもの</p>
+
+              <p>かつてこの世界に[G00600][G00820]を誇ったエミユ族は神をも悲れぬ達[G00960]の果てに自滅の道を[G00934]みましたタでは私たち少激の者だけがわずかな[G00527]望を[G00559]に[G00768]いて時の[G00839]れに分を[G01375]ねています</p>
+
+              <p>エミユ族は人間にとって神にも無魔にもなりえる忘険な存[G00719]それゆえに、人間とのかかわりは[G00872]く[G00423]じられておりました私の[G00160]者たちは、私を守るためにシエロ山の地[G00303][G00448]くに神殿を最け人タが血づかぬように、魔[G00868]や守[G01647]聖竜を生み出したのです</p>
+
+              <p>タから[G01136]00年ほど前この大陸では山[G01303]民のゾーア人と中原を[G00933]配するリーヴェ人との間で[G00172]しい戦争がありましたゾーア人の族良カルバザンは私の存[G00719]を、役らが言[G00071]する古の[G00065]黒神ガーゼルだと思い必みその力を[G00353]りて、リーヴェ人への[G01568][G01528]を果たそうと考えたのです</p>
+
+              <p>役は、部下たちを[G00160]えて地下神殿に入り必み、在る私を傷つけてエミユの[G00161]を手に入れましたそのために大きな力を得てその後、[G01205][G01482]年にわたりこの大陸を[G00933]配したのです</p>
+
+              <p>自今に[G00160]わない者にはゾーア人・リーヴェ人の[G01091]なく[G00384][G01014]な[G00245]圧を[G00663]え後の人タから邪神帝国と呼ばれる強大な[G01102]前国家を[G00364]りあげたのでした</p>
+
+              <p>カルバザンは私を[G00065]黒神だと言じていたためその[G00907]言に[G00160]い、多くの少女たちを生け[G01666]に書し出しましたその中の一人、ユトナという名の少女が殺されたとき私はようやく目覚めたのです</p>
+
+              <p>少女の[G00582][G00334]をたどり、全てを知った私はあまりの悲しさに[G00138]を[G00839]しましたその[G00138]は[G00805]りの[G00916]となり少女に[G01362]しい生命とエミユ族の力を与えたのです</p>
+
+              <p>後にリーベリアの守[G01647]女神となる聖女ユトナはこのようにして生まれました……私はユトナにエミユの聖剣を[G00946]し人[G01209]を救って[G00483]しいと頭みました</p>
+
+              <p>役女は生まれて[G00913]めて剣を宿ちカルバザンに血ち向かいましたが戦いに敗れて、[G01635]われてしまったのですそのユトナを救い出したのが反[G01372]攻[G01464]の[G00115]年、カーリュオンでした</p>
+
+              <p>二人は夢しあい、いたわりあいながら邪神帝国と戦い被き最後には、カーリュオンの聖剣がカルバザンを討ち果たしたのです</p>
+
+              <p>全てを見[G00727]けた私は、[G00160]者モースに人間たちを見守るように命じて再び、良い在りにつきましたその後の[G01496][G01421]はあなたたちもご存知ですね</p>
+
+              <p>私が人間に[G00328]わったことでユトナの子[G00343]である少女たちには大きな悲しみを与えてしまいました本当に申し訳なく思っていますでも、役女たちは務して次われたわけではありませんタはまだ在っていますが間もなく、目覚めることでしょう</p>
+
+              <p>あなたたちは本当によく戦ってくれました私がユトナに与えた聖剣は再び一つになって無しき[G01607]を[G00284]ち[G00277]いてくれたのですそう……あの[G00015]れな娘、ティータ王女も無[G00590]から解放されましょう[G00500][G00094]の[G00582][G00334]は次われますがあなたたちに守られて[G00942]せになれると言じています</p>
+
+              <p>グエンもまた[G00015]れな人間ですが役をどうするべきかはタ少し考えてみたいと思いますありがとう、万者たち私はもう在らなければなりません私はリーベリアの大地となって外[G01489]にあなたたちを夢しましょう</p>
+
+              <p>[G00019]年の[G00658]に私を夢してくれた人間たちその[G00554][G01343]を心に[G00768]いて私はエミユ族の運命に[G00160]いますさようなら、人間たちあなたたちの万気と、[G00057]実の夢に大いなる、神の[G01614]みがあらんことを……</p>
+
+            </div>
+
+          </details>
+
+          <details>
+
+            <summary>Restored Japanese</summary>
+
+            <div class="transcript japanese" lang="ja">
+
+              <p>ありがとう……ユトナの戦士たち。あなたたちのおかげで目覚めることが出来ました。</p>
+
+              <p>私は［失われし］エミユ族の王女ミラドナ……大いなる運命によってこの大地に永遠の眠りを定められ、はるか古の時代に北の大陸から渡って来た者。</p>
+
+              <p>かつてこの世界に［繁栄］を誇ったエミユ族は、神をも恐れぬ［行い］の果てに自滅の道を歩みました。今では私たち少数の者だけが、わずかな希望を胸に抱いて、時の流れに身を委ねています。</p>
+
+              <p>エミユ族は人間にとって神にも悪魔にもなりえる危険な存在。それゆえに、人間との関わりは固く禁じられておりました。</p>
+
+              <p>私の従者たちは、私を守るためにシエロ山の地下深くに神殿を築き、人々が近づかぬように、魔物や守護聖竜を生み出したのです。</p>
+
+              <p>今から［不明］百年ほど前、この大陸では山岳民のゾーア人と中原を支配するリーヴェ人との間で激しい戦争がありました。</p>
+
+              <p>ゾーア人の族長カルバザンは私の存在を、彼らが信仰する古の暗黒神ガーゼルだと思い込み、その力を借りてリーヴェ人への［復讐］を果たそうと考えたのです。</p>
+
+              <p>彼は部下たちを従えて地下神殿に入り込み、眠る私を傷つけてエミユの血を手に入れました。そのために大きな力を得て、その後、［不明］年にわたりこの大陸を支配したのです。</p>
+
+              <p>自分に従わない者には、ゾーア人・リーヴェ人の区別なく残酷な弾圧を加え、後の人々から邪神帝国と呼ばれる強大な［国家］を作り上げたのでした。</p>
+
+              <p>カルバザンは私を暗黒神だと信じていたため、その［神託］に従い、多くの少女たちを生贄に捧げました。その中の一人、ユトナという名の少女が殺されたとき、私はようやく目覚めたのです。</p>
+
+              <p>少女の記憶をたどり、全てを知った私は、あまりの悲しさに涙を流しました。その涙は［祈りの光］となり、少女に新しい生命とエミユ族の力を与えたのです。</p>
+
+              <p>後にリーベリアの守護女神となる聖女ユトナは、このようにして生まれました。</p>
+
+              <p>私はユトナにエミユの聖剣を託し、人類を救って欲しいと頼みました。</p>
+
+              <p>彼女は生まれて初めて剣を持ち、カルバザンに立ち向かいましたが、戦いに敗れて捕らわれてしまったのです。そのユトナを救い出したのが［反乱軍の青年］、カーリュオンでした。</p>
+
+              <p>二人は愛し合い、いたわり合いながら邪神帝国と戦い続け、最後にはカーリュオンの聖剣がカルバザンを討ち果たしたのです。</p>
+
+              <p>全てを見届けた私は、従者モースに人間たちを見守るように命じて、再び長い眠りにつきました。その後の歴史はあなたたちもご存知ですね。</p>
+
+              <p>私が人間に関わったことで、ユトナの子孫である少女たちには大きな悲しみを与えてしまいました。本当に申し訳なく思っています。</p>
+
+              <p>でも、彼女たちは決して失われたわけではありません。今はまだ眠っていますが、間もなく目覚めることでしょう。</p>
+
+              <p>あなたたちは本当によく戦ってくれました。私がユトナに与えた聖剣は再び一つになって、悪しき［者］を打ち砕いてくれたのです。</p>
+
+              <p>そう……あの哀れな娘、ティータ王女も苦しみから解放されましょう。［過去］の記憶は失われますが、あなたたちに守られて幸せになれると信じています。</p>
+
+              <p>グエンもまた哀れな人間ですが、彼をどうするべきかは今少し考えてみたいと思います。</p>
+
+              <p>ありがとう、勇者たち。私はもう［去ら］なければなりません。私はリーベリアの大地となって永遠にあなたたちを愛しましょう。</p>
+
+              <p>［長い］年月の間に私を愛してくれた人間たち、その思い出を心に抱いて、私はエミユ族の運命に従います。</p>
+
+              <p>さようなら、人間たち。あなたたちの勇気と真実の愛に、大いなる神の恵みがあらんことを……。</p>
+
+            </div>
+
+          </details>
+
+          <details>
+
+            <summary>English Translation</summary>
+
+            <div class="transcript translation">
+
+              <p>
+                Thank you, warriors of Yutona. It is thanks to you
+                that I have been able to awaken.
+              </p>
+
+              <p>
+                I am Miradona, princess of the Emiyu people.
+                Bound by a great destiny to sleep upon this land,
+                I came from the northern continent in an age
+                long since passed.
+              </p>
+
+              <p>
+                The Emiyu once flourished throughout this world,
+                but through deeds that feared even no god, they
+                walked the path of their own destruction.
+                Only a small number of us remain, carrying a
+                faint hope as we surrender ourselves to the
+                passage of time.
+              </p>
+
+              <p>
+                To humanity, the Emiyu are dangerous beings,
+                capable of becoming either gods or demons.
+                For that reason, involvement with humanity
+                was strictly forbidden.
+              </p>
+
+              <p>
+                To protect me, my followers built a temple
+                deep beneath Mount Cielo. They created monsters
+                and guardian holy dragons to prevent humans
+                from approaching.
+              </p>
+
+              <p>
+                Many centuries ago, a fierce war took place
+                between the Zoa people of the mountains and
+                the Reeve people who controlled the central plains.
+              </p>
+
+              <p>
+                Kalbazan, leader of the Zoa, mistook me for
+                Gerxel, the ancient dark god worshipped by
+                his people. He sought to borrow my power
+                to exact vengeance upon the Reeve people.
+              </p>
+
+              <p>
+                Accompanied by his followers, he entered
+                the underground temple, wounded me while I
+                slept and obtained the blood of the Emiyu.
+              </p>
+
+              <p>
+                Through that blood he acquired tremendous
+                power and ruled the continent for many years.
+                He oppressed all who refused to obey him,
+                regardless of whether they were Zoa or Reeve.
+                His mighty state became known to later
+                generations as the Evil God Empire.
+              </p>
+
+              <p>
+                Believing me to be the dark god, Kalbazan
+                offered many young women as sacrifices.
+                When one of them, a girl named Yutona,
+                was killed, I finally awakened.
+              </p>
+
+              <p>
+                Tracing the girl's memories, I learned
+                everything that had occurred. Overcome with
+                sorrow, I shed tears, and through their power
+                the girl received a new life and the strength
+                of the Emiyu.
+              </p>
+
+              <p>
+                Thus was born the holy maiden Yutona,
+                who would later become the guardian goddess
+                of Lieberia.
+              </p>
+
+              <p>
+                I entrusted Yutona with the sacred sword
+                of the Emiyu and asked her to save humanity.
+                She took up a sword for the first time in
+                her life and confronted Kalbazan, but was
+                defeated and captured.
+              </p>
+
+              <p>
+                It was Carluon, a young man associated with
+                the rebellion, who rescued her. Loving and
+                caring for one another, they continued their
+                struggle against the Evil God Empire until
+                Carluon's sacred sword finally defeated Kalbazan.
+              </p>
+
+              <p>
+                Having witnessed these events, I ordered
+                my servant Morse to watch over humanity,
+                and returned to my long sleep.
+                You already know the history that followed.
+              </p>
+
+              <p>
+                Because I involved myself in human affairs,
+                I brought great sorrow upon the girls descended
+                from Yutona. For that, I am truly sorry.
+                But they have not been lost forever. Though
+                they still sleep, they will awaken before long.
+              </p>
+
+              <p>
+                You have fought exceptionally well.
+                The sacred sword I entrusted to Yutona
+                has once again become whole and has overcome
+                the evil that confronted you.
+              </p>
+
+              <p>
+                That unfortunate girl, Princess Tita,
+                shall also be released from her suffering.
+                Though her memories may be lost, I believe
+                that, protected by you, she can find happiness.
+              </p>
+
+              <p>
+                Guen, too, is a pitiable human being.
+                I must consider what should become of him.
+              </p>
+
+              <p>
+                Thank you, heroes. I must now depart.
+                Becoming one with the land of Lieberia,
+                I shall love you for eternity.
+              </p>
+
+              <p>
+                Carrying within my heart the memories of
+                those humans who loved me throughout the
+                years, I shall follow the destiny of the Emiyu.
+              </p>
+
+              <p>
+                Farewell, humanity. May the great blessing
+                of the gods be upon your courage and your
+                genuine love...
+              </p>
+
+            </div>
+
+          </details>
+
+          <div class="research-note">
+
+            <strong>Context:</strong>
+<br>For legal reasons, alot of Fire Emblem terminology was changed and stuff was renamed.
+<br> Emiyu = Divine Dragon
+<br> Gerxel = Cranion
+<br> Liberia = Forencia 
+          </div>
+
+          <h4>Additional Message References</h4>
+
+          <pre class="terminal"><code>Yutona:
+0x40C–0x40E
+0x7D1–0x7D3
+0x8A0–0x8A2
+0x8BD–0x8BF
+0x948–0x94A
+0xA7E–0xA80
+0xB44–0xB46
+
+Emiyu:
+0x43E–0x440
+0x4A4–0x4A6
+0x4F9–0x4FB
+0x689–0x68B
+0x872–0x874
+0x8C1–0x8C3
+0xCE4–0xCE6
+
+Guardian holy dragon:
+0x583–0x584
+
+Sacred sword:
+0x8C5–0x8C6
+0x9CE–0x9CF
+0xB4F–0xB50</code></pre>
+
+
+
+
+          <p>
+            The backstory of the Emiyu people were removed in the final game, so this just confirms that Manaketes are Emiyu people, as they both are dragon races who suffer from degredation as they age. It's also interesting as there is a hidden class - Naga Dragon which is supposed to be Miradona's class, however she isn't playable in the final game. This just further confirms Miradona herself is either a Divine Dragon, or a reincarnation of Naga himself.
+        
+          </p>
+
+
+                    <p>
+           (Before you guys kill me AGAIN), Naga was originally the King of the Divine Dragons, however was retconned in Awakening to be Female, and was further expanded upon to have multiple forms in Heroes. It's similar to the FW Sothis situation.
+          </p>
+
+
+                              <p>
+           Another interesting this is Miradona herself. In the final game, she is known as the Earth Mother. And you know who else is the Earth Mother? Divine Dragon Mila from Valentia. As in the ending of Gaiden, it's not established that Mila and Duma are killed, but rather put to rest, it could be a possibilty that Miradona herself is a reincarnation of Mila and Duma.
+          <br> For those who don't read Japanese, Mila in Japanese is Mira (ミラ) and Duma in Japanese is Do-ma (ドーマ), so it's entirely plausible Miradona is a fusion of those two.
+          </p>
+          
+
+          <div class="artwork-grid">
+
+            <figure>
+              <img src="mila.png"
+                   alt="mila fegm"
+                   loading="lazy">
+              <figcaption>
+                The only artworks of Mila during Kaga Era
+              </figcaption>
+            </figure>
+
+            <figure>
+              <img src="duma.png"
+                   alt="dumaboxart"
+                   loading="lazy">
+              <figcaption>
+                Duma in the background
+              </figcaption>
+            </figure>
+
+            <figure>
+              <img src="miradona.png"
+                   alt="concept art"
+                   loading="lazy">
+              <figcaption>
+                Miradona
+              </figcaption>
+            </figure>
+
+
+          </div>
+                              <p>
+           Unfortunately this conflicts the idea that Miradona came from another continent 1500 years ago, as this game is supposed to take place straight after FE3, however Mila and Duma "sleep" at the end of FE2, so there's just not enough time between the two games, so I guess Miradona is another Divine Dragon as established prior.
+          </p>
+
+        </article>
+
+      </section>
+
+      <!-- TEXT DECODER -->
+
+      <section class="panel" id="decoder">
+
+        <h2 class="bar-heading">TEXT RECONSTRUCTION</h2>
+
+        <article class="article">
+
+          <h3>Recovering the Original Character Encoding</h3>
+
+          <p>
+
+
+          Unfortunately, TRS stores text is the most mind-numbing way possible, as it isn't in standard Unicode or Shift-JIS, rather the glyphs refer to specific locations on a glyph sheet in memory.
+          </p>
+
+          <p>
+            Consequently, a single byte-to-character dictionary
+            cannot accurately decode every resource, so it instead identifies the
+            graphical appearance of individual glyphs and
+            associates verified character labels with their
+            corresponding graphical identities. Remaining glyphs are just decoded by me looking at them and determining which one looks the same.
+          </p>
+
+          <ol class="technical-steps">
+
+            <li>
+              Extract the original message payload and its
+              associated font resource.
+            </li>
+
+            <li>
+              Decode the font's indexed graphical pixels.
+            </li>
+
+            <li>
+              Divide the font atlas into individual 16 × 16 glyphs.
+            </li>
+
+            <li>
+              Hash and group equivalent glyph shapes.
+            </li>
+
+            <li>
+              Assign manually verified Japanese character labels.
+            </li>
+
+            <li>
+              Parse ESMD message blocks and control commands.
+            </li>
+
+            <li>
+              Resolve the appropriate local font bank for
+              each text token.
+            </li>
+
+            <li>
+              Export readable Japanese while retaining
+              unresolved glyph identifiers.
+            </li>
+
+          </ol>
+
+          <h4>Font Resource Structure</h4>
+
+          <pre class="terminal"><code>Atlas dimensions : 256 × 384 pixels
+Glyph dimensions : 16 × 16 pixels
+Glyph positions  : 384
+Indexed depth    : 4 bits
+Pixel data       : 49,152 bytes
+
+First pixel  = byte &amp; 0x0F
+Second pixel = byte &gt;&gt; 4</code></pre>
+
+          <h4>ESMD Message Structure</h4>
+
+          <pre class="terminal"><code>0x00  4 bytes  ESMD signature
+0x04  4 bytes  First block length
+0x08  4 bytes  Block identifier
+0x0C  ...      First block payload</code></pre>
+
+          <p>
+            Subsequent message blocks are processed using
+            their length and identifier fields. Control sequences
+            must be consumed before attempting to interpret
+            the following bytes as glyphs or font-bank commands.
+          </p>
+
+          <h4>Control Parameter Lengths</h4>
+
+          <pre class="terminal"><code>OPCODE  PARAMETER BYTES
+
+0x50    2 - Portrait Selection
+0x51    2 - Portrait State
+0x53    1 - Presentation State
+0x54    0 - Unresolved Parameter
+0x56    1 - Unresolved Control
+0x57    1 - Scene or Dialogue Config
+0x58    1 - Dialogue
+0x59    2 - Unresolved Control
+0x5A    2 - Dialogue Positioning
+0x5C    1 - Unresolved Control
+0x5D    1 - Dialogue Timing
+</code></pre>
+
+          <p class="small-note">
+            These are the bytes that control dialogue between characters.
+          </p>
+
+          <h4>Final Reconstruction Statistics</h4>
+
+          <table class="research-table">
+
+            <tbody>
+              <tr>
+                <th>Unique message resources</th>
+                <td>177</td>
+              </tr>
+
+              <tr>
+                <th>Message blocks</th>
+                <td>2,000</td>
+              </tr>
+
+              <tr>
+                <th>Nonblank glyph instances</th>
+                <td>63,215</td>
+              </tr>
+
+              <tr>
+                <th>Unique glyph groups</th>
+                <td>1,670</td>
+              </tr>
+
+              <tr>
+                <th>Manually labelled glyphs</th>
+                <td>561</td>
+              </tr>
+
+              <tr>
+                <th>Unresolved glyph groups</th>
+                <td>1,109</td>
+              </tr>
+
+              <tr>
+                <th>Total message tokens</th>
+                <td>177,082</td>
+              </tr>
+
+              <tr>
+                <th>Labelled tokens</th>
+                <td>169,413</td>
+              </tr>
+
+              <tr>
+                <th>Unresolved tokens</th>
+                <td>7,669</td>
+              </tr>
+
+              <tr>
+                <th>Labelled-token coverage</th>
+                <td>95.67%</td>
+              </tr>
+
+              <tr>
+                <th>Recognised ESMD commands</th>
+                <td>14,013</td>
+              </tr>
+            </tbody>
+
+          </table>
+
+          <p class="small-note">
+            Basically how much I was able to decode with my final tool.
+          </p>
+
+
+
+      <!-- TAKI -->
+
+
+
+
+
+          <h3>Why Font Banks Matter</h3>
+
+          <p>
+            An earlier reconstruction appeared to recover the
+            name Taki, which was a name I searched for in the glyphs.
+          </p>
+
+          <p>
+            However, the game also switches between glyph sheets/banks, and it's important to find which glyph sheet is being read, otherwise you can end up finding garble, or false positives, in this case, Taki.
+          </p>
+
+          <pre class="terminal"><code>Resource : MB1/MB12.MES
+Payload  : 0x340–0x341
+Candidate: Taki / タキ
+Status   : FALSE POSITIVE
+
+SHA-256:
+2c84da7d047e87e26e5fb284ba2eb99974f613d56207159dfaa58a792e1b29d5</code></pre>
+
+          <h4>The Control-Command Error</h4>
+
+          <pre class="terminal"><code>Payload offset 0xFC:
+
+00 50 02 84 00 41 DE
+               ^^
+               Misinterpreted byte</code></pre>
+
+          <p>
+            The sequence caused the earlier parser to treat
+            a control parameter as a standalone instruction
+            selecting font bank 0x41.
+          </p>
+
+          <p>
+            Subsequent characters were therefore interpreted
+            using the wrong area of the font atlas.
+          </p>
+
+          <div class="table-scroll">
+
+            <table class="research-table">
+
+              <thead>
+                <tr>
+                  <th>Interpretation</th>
+                  <th>Result</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>Incorrect bank 0x41</td>
+                  <td lang="ja">タキ</td>
+                </tr>
+
+                <tr>
+                  <td>Correct contextual bank</td>
+                  <td lang="ja">一公子にすぎない</td>
+                </tr>
+
+                <tr>
+                  <td>Contextual translation</td>
+                  <td>Merely a young nobleman.</td>
+                </tr>
+              </tbody>
+
+            </table>
+
+          </div>
+
+          <div class="artwork-grid">
+
+            <figure>
+              <img src="Taki_Glyph_Verification.png"
+                   alt="taki glyphs"
+                   loading="lazy">
+              <figcaption>
+                Bank 40 showing the intended text, with Bank 41 showing the False Positive.
+              </figcaption>
+            </figure>
+
+
+
+          </div>
+
+
+          <div class="research-note">
+            This could potentially mean there is more connections in terms of text to Fire Emblem 64, as they could have switched out the glyph bank in order to hide it in the files, however to be able to search every possible bank, that would take approximately... 
+            <span class="power-number">2<sup>177082</sup></span> years to decode it.
+          </div>
+
+        </article>
+
+      </section>
+
+      <!-- UNIT DATA -->
+
+      <section class="panel" id="units">
+
+        <h2 class="bar-heading">HIDDEN UNIT DATA</h2>
+
+        <article class="article">
+
+          <h3>Naga Dragon</h3>
+
+
+          <p>
+            Both prototype builds contain the native name
+            <span lang="ja">ナーガドラゴン</span>,
+            interpreted as Naga Dragon.
+          </p>
+
+          <pre class="terminal"><code>Native name bytes:
+65 C8 7F 8D 77 83 7E
+
+Dengeki executable:
+0xAC4F4
+0xADA08
+
+Prelude executable:
+0xAC5E0
+0xADAF4
+
+Unit ID: 260 / 0x104
+Class candidate: 132 / 0x84</code></pre>
+
+          <h4>Original Unit Placement</h4>
+
+          <pre class="terminal"><code>Resource       : UDATAE83.DAT
+Record offset  : 0x3E8
+Record size    : 100 bytes
+Packed ID      : 0x10700104
+Packed offset  : 0x404
+Packed bytes   : 04 01 70 10
+
+Class byte     : 84
+Class offset   : 0x446</code></pre>
+
+          <h4>Original 100-Byte Record</h4>
+
+          <pre class="terminal"><code>0000  00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00
+0010  00 00 00 00 10 00 00 00 30 00 00 00 04 01 70 10
+0020  70 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0030  9F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 84 00
+0060  00 00 00 00</code></pre>
+
+          <p>
+            As stated, this is supposed to be Miradona's Class.
+          </p>
+
+        </article>
+
+        <article class="article">
+
+          <h3>Gerxel</h3>
+
+          <pre class="terminal"><code>Resource       : UDATAE83.DAT
+Record offset  : 0x384
+Unit ID        : 255 / 0xFF
+Packed word    : 0x107000FF
+Packed bytes   : FF 00 70 10
+Class candidate: 133 / 0x85</code></pre>
+
+          <p>
+            Gerxel is present within the same historical
+            unit-placement resource as Naga Dragon.
+            This provides a useful starting point for
+            investigating the relationship between these
+            entities and the prototype's ending sequence.
+          </p>
+
+        </article>
+
+        <article class="article">
+
+          <h3>Unused 21</h3>
+
+          <p>
+            Unit 12 retains the placeholder name
+            <span lang="ja">みしよう21</span>,
+            interpreted as Unused 21.
+          </p>
+
+          <pre class="terminal"><code>Unit ID : 12
+
+Dengeki name table:
+0xACA88
+
+Prelude name table:
+0xACB74
+
+Original name bytes:
+20 0C 26 03 A6 A5 00 00 00 00 00 00 00 00 00 00
+
+Dengeki default record:
+0xADC10
+
+Prelude default record:
+0xADCFC
+
+Identical 24-byte default record:
+AA 8E 50 23 0A CF A8 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 E0 10 00</code></pre>
+
+          <p>
+            Although the entry retains populated default data,
+            no verified evidence connects this placeholder
+            with Xane or another specific Fire Emblem character.
+          </p>
+
+        </article>
+
+        <article class="article">
+
+          <h3>Rishel / Daniel</h3>
+
+          <p>
+            The name associated with unit 35 changes between
+            the two prototype builds, while its default
+            unit record remains identical.
+          </p>
+
+          <table class="research-table">
+            <thead>
+              <tr>
+                <th>Build</th>
+                <th>Name</th>
+                <th>Default offset</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Dengeki</td>
+                <td lang="ja">リシュエル</td>
+                <td><code>0xADE38</code></td>
+              </tr>
+              <tr>
+                <td>Prelude</td>
+                <td lang="ja">ダニエル</td>
+                <td><code>0xADF24</code></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <pre class="terminal"><code>Identical 24-byte default record:
+
+BA 01 64 23 8A CC 6D 04
+00 00 00 00 0F 29 00 00
+00 00 00 00 00 C2 2F 00
+
+Placement resource:
+UDATAE00.DAT
+
+Placement offset:
+0xCE4
+
+Packed word:
+0x1085F823
+
+Packed bytes:
+23 F8 85 10</code></pre>
+
+        </article>
+
+        <article class="article">
+
+          <h3>Other Historical Unit Placements</h3>
+
+          <div class="table-scroll">
+
+            <table class="research-table">
+
+              <thead>
+                <tr>
+                  <th>Entity</th>
+                  <th>Resource</th>
+                  <th>Offset</th>
+                  <th>Unit ID</th>
+                  <th>Packed word</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>Xane (Narcus for legal reasons)</td>
+                  <td>UDATAE00.DAT</td>
+                  <td><code>0x2BC</code></td>
+                  <td>13</td>
+                  <td><code>0x1000C40D</code></td>
+                </tr>
+
+                <tr>
+                  <td>Rebecca</td>
+                  <td>UDATAE00.DAT</td>
+                  <td><code>0x7D0</code></td>
+                  <td>70</td>
+                  <td><code>0x10054046</code></td>
+                </tr>
+
+                <tr>
+                  <td>Mars priest (potentially Mars = Marth)</td>
+                  <td>UDATA39.DAT</td>
+                  <td><code>0x2BC</code></td>
+                  <td>188</td>
+                  <td><code>0x200000BC</code></td>
+                </tr>
+
+                <tr>
+                  <td>Yutona</td>
+                  <td>UDATAE83.DAT</td>
+                  <td><code>0x320</code></td>
+                  <td>132</td>
+                  <td><code>0x1001EC84</code></td>
+                </tr>
+
+                <tr>
+                  <td>Lloyd</td>
+                  <td>UDATAT13.DAT</td>
+                  <td><code>0x12C</code></td>
+                  <td>108</td>
+                  <td><code>0x1003786C</code></td>
+                </tr>
+              </tbody>
+
+            </table>
+
+          </div>
+
+          <p class="small-note">
+            These aren't cut characters, but rather characters that moved in the list.
+          </p>
+
+        </article>
+
+      </section>
+
+      <!-- UNUSED CONTENT -->
+
+      <section class="panel" id="unused">
+
+        <h2 class="bar-heading">NAMES AND ITEMS</h2>
+
+        <article class="article">
+
+          <h3>Starlight</h3>
+
+          <p>
+            Present in the final game, but also present in Fire Emblem 1.
+          </p>
+
+          <pre class="terminal"><code>Japanese: スターライト
+
+Dengeki : 0xA93ED
+Prelude : 0xA94D9
+
+Bytes:
+5D 60 C8 77 52 64</code></pre>
+
+
+        </article>
+
+        <article class="article">
+
+          <h3>Mars / Marth</h3>
+
+          <pre class="terminal"><code>Japanese: マルス
+
+Bytes:
+6F 79 5D
+
+Dengeki:
+0xA6418
+0xA66D4
+0xA66EC
+0xA6748
+0xAC894
+0xAD588
+
+Prelude:
+0xA6504
+0xA67C0
+0xA67D8
+0xA6834
+0xAC980
+0xAD674</code></pre>
+
+          <p>
+            Mars/Marth is the supposed Water Deity in Tear Ring Saga, whcih is quite interesting as Marth is the only (apart from Pirate Classes) character that can walk on water in the original games.
+          </p>
+
+        </article>
+
+        <article class="article">
+
+          <h3>Emblem Terminology</h3>
+
+          <pre class="terminal"><code>Japanese: エムブレム
+
+Bytes:
+54 71 90 7A 71
+
+Dengeki:
+0xA95BB
+0xA95C7
+0xA95D3
+0xA95DE
+
+Prelude:
+0xA96A7
+0xA96B3
+0xA96BF
+0xA96CA</code></pre>
+
+          <p>
+            Four item records associated with royal emblems
+            were identified in the extracted item resource.
+          </p>
+
+          <pre class="terminal"><code>Archive: M/ITEMEXP.AR
+
+Entry 139:
+Archive offset 0x26D4
+56 65 7E 05 03 09 19 00 42 FF FF 00
+40 23 2E 0C 4B 03 00 00
+
+Entry 140:
+Archive offset 0x26E8
+78 C8 A1 9F 05 03 09 19 00 42 FF 00
+40 23 2E 0C 4B 03 00 00
+
+Entry 141:
+Archive offset 0x26FC
+5B 78 51 05 03 09 19 00 42 FF FF 00
+40 23 2E 0C 4B 03 00 00
+
+Entry 142:
+Archive offset 0x2710
+7A 89 05 03 09 19 00 42 FF FF FF 00
+40 23 2E 0C 4B 03 00 00</code></pre>
+
+          <p>
+            These records preserve the internal terminology
+            and original binary data. Their exact gameplay
+            effects require further runtime investigation.
+          </p>
+
+        </article>
+
+  
+
+      </section>
+
+      <!-- CAMPAIGN DATA -->
+
+      <section class="panel" id="campaigns">
+
+        <h2 class="bar-heading">ORIGINAL CAMPAIGN STRUCTURE</h2>
+
+        <article class="article">
+
+          <h3>Four Historical Campaign Groups</h3>
+
+          <p>
+            The prototype chapter selection features 4 campaigns (for each Emblem) before it was cut to 2 campaigns.
+          </p>
+
+          <pre class="terminal"><code>Resource:
+MG1/GMCHAP01.MES
+
+SHA-256:
+013a3b8807b3cf782e4b6e81fd1ac1a0ce05cd1c56731fed935781b19d2c2fb1
+
+Teo campaign label offsets:
+0x73
+0x87
+0x9B
+0xAF
+0xC3</code></pre>
+
+          <h4>Teo</h4>
+
+          <pre class="terminal"><code>Japanese : テオ
+Unit ID  : 26
+
+Dengeki default offset:
+0xADD60
+
+Prelude default offset:
+0xADE4C
+
+Default record:
+5A A2 46 1E 19 0F A5 00
+00 00 00 00 12 08 00 1C
+04 00 00 00 00 22 2E 00</code></pre>
+
+          <p>
+            Prototype narrative material associates Teo with
+            the restoration of Salia, territory seized by
+            Ahab and an alliance with imperial forces.
+          </p>
+
+          <p>
+            Other passages describe attempts to persuade him
+            to abandon the alliance and the consequences
+            of his decisions.
+          </p>
+
+        </article>
+
+      </section>
+
+      <!-- MONSTERS -->
+
+      <section class="panel" id="monsters">
+
+        <h2 class="bar-heading">MONSTERS AND FIRE EMBLEM 8</h2>
+
+        <article class="article">
+
+          <h3>Shared Fantasy and Mechanical Concepts</h3>
+
+
+          <p>
+            The prototype mythology contains monstrous
+            guardians, underground temples, dragon creatures
+            and sacred weapons used against supernatural threats.
+          </p>
+
+          <p>
+            These concepts provide an interesting comparison
+            with Fire Emblem: The Sacred Stones, which later
+            incorporated monsters into its own narrative
+            and combat systems.
+          </p>
+
+          <table class="research-table">
+            <thead>
+              <tr>
+                <th>Prototype concept</th>
+                <th>FE8 comparison</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Gargoyle creatures</td>
+                <td>Gargoyle / Deathgoyle</td>
+              </tr>
+              <tr>
+                <td>Dragon Zombie</td>
+                <td>Draco Zombie</td>
+              </tr>
+              <tr>
+                <td>Supernatural enemy empire</td>
+                <td>Demon King and monster mythology</td>
+              </tr>
+              <tr>
+                <td>Underground magical temples</td>
+                <td>Monster-associated ruins and dungeons</td>
+              </tr>
+              <tr>
+                <td>Holy weapons against dragons</td>
+                <td>Sacred weapons effective against monsters</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h4>Recovered Message Evidence</h4>
+
+          <pre class="terminal"><code>MB1/MB130.MES
+0x60  : Gargoyle reference
+0xCA  : Gerxel-related context
+
+MB1/MB121.MES
+0x5DE–0x5E4 : Dragon Zombie reference
+
+MB1/MB54.MES
+0x113       : Dragon-related reference
+0x187       : Dragon-related reference
+0x6DB–0x6E1 : Sacred sword / dragon context
+
+MB1/MB59.MES
+0x583–0x584 : Holy dragon reference</code></pre>
+
+          <p>
+            The dialogue describes supernatural creatures
+            associated with ancient temples and the protective
+            measures intended to prevent humans from entering
+            restricted locations.
+          </p>
+
+
+        </article>
+
+      </section>
+
+      <!-- ARTWORK -->
+
+      <section class="panel" id="artwork">
+
+        <h2 class="bar-heading">RESTORED ARTWORK</h2>
+
+        <article class="article">
+
+          <h3>Original Title Screens</h3>
+
+          <p>
+            The title-screen resources preserve the visual
+            transition from Emblem Saga to TearRing Saga.
+            The images are reconstructed from the original
+            indexed textures and their external colour palettes,
+            rather than recoloured manually.
+          </p>
+
+          <div class="artwork-grid">
+
+            <figure>
+              <img src="https://raw.githubusercontent.com/jyuumiko/emblem-archive/refs/heads/main/graphics/title/dengeki3x.png"
+                   alt="Restored Dengeki title screen"
+                   loading="lazy">
+              <figcaption>
+                Dengeki — TITLE.AR
+              </figcaption>
+            </figure>
+
+            <figure>
+              <img src="https://raw.githubusercontent.com/jyuumiko/emblem-archive/refs/heads/main/graphics/title/prelude3x.png"
+                   alt="Restored Prelude title screen"
+                   loading="lazy">
+              <figcaption>
+                Prelude — TITLE.AR
+              </figcaption>
+            </figure>
+
+            <figure>
+              <img src="https://raw.githubusercontent.com/jyuumiko/emblem-archive/refs/heads/main/graphics/title/retail3x.png"
+                   alt="Restored final title resource"
+                   loading="lazy">
+              <figcaption>
+                Final — TITLE.AR
+              </figcaption>
+            </figure>
+
+          </div>
+
+          <h3>Promotional Artwork — YOKOKU</h3>
+
+          <div class="artwork-grid">
+
+            <figure>
+              <img src="https://raw.githubusercontent.com/jyuumiko/emblem-archive/refs/heads/main/graphics/yokoku/dengeki3x.png"
+                   alt="Restored Dengeki promotional artwork"
+                   loading="lazy">
+              <figcaption>
+                Dengeki — YOKOKU.AR
+              </figcaption>
+            </figure>
+
+            <figure>
+              <img src="https://raw.githubusercontent.com/jyuumiko/emblem-archive/refs/heads/main/graphics/yokoku/prelude3x.png"
+                   alt="Restored Prelude promotional artwork"
+                   loading="lazy">
+              <figcaption>
+                Prelude — YOKOKU.AR
+              </figcaption>
+            </figure>
+
+            <figure>
+              <img src="https://raw.githubusercontent.com/jyuumiko/emblem-archive/refs/heads/main/graphics/yokoku/retail3x.png"
+                   alt="Restored final promotional resource"
+                   loading="lazy">
+              <figcaption>
+                Final — YOKOKU.AR
+              </figcaption>
+            </figure>
+
+          </div>
+
+          <p >
+            It's interesting because the Tear Ring Saga Yokoku image is never actually used, except in a single promotional poster, but even there it's modified slightly.
+          </p>
+
+
+          <div class="artwork-grid">
+
+            <figure>
+              <img src="poster.jpg"
+                   alt="poster"
+                   loading="lazy">
+              <figcaption>
+                Poster of Emblem Saga
+              </figcaption>
+            </figure>
+
+
+          </div>
+
+          <h3>Image Sheets 461 - 463</h3>
+
+          <div class="artwork-grid">
+            <figure>
+              <img src="Sheet_0461.png"
+                   alt="461"
+                   loading="lazy">
+              <figcaption>
+                Sheet 461
+              </figcaption>
+            </figure>
+
+
+
+            <figure>
+              <img src="Sheet_0462.png"
+                   alt="462"
+                   loading="lazy">
+              <figcaption>
+                Sheet 462
+              </figcaption>
+            </figure>
+
+            <figure>
+              <img src="Sheet_0463.png"
+                   alt="463"
+                   loading="lazy">
+              <figcaption>
+                Sheet 463
+              </figcaption>
+            </figure>
+
+          </div>
+<p> I find these the most interesting image sheets as it shows portraits that changed overtime, artwork that changed in Prelude but went back to the Emblem Saga version in the Retail release, but all the image sheets of graphics that changed are in the github repository.</p>
+
+
+        </article>
+
+
+
+      </section>
+
+      <!-- IMAGE RECONSTRUCTION -->
+
+      <section class="panel" id="image-decoder">
+
+        <h2 class="bar-heading">11 — GRAPHICAL RECONSTRUCTION</h2>
+
+        <article class="article">
+
+          <h3>The External Palette Format</h3>
+
+          <p>
+
+            Just like the text, the way images are stored in this game is equally fucked. Images are rendered using their colour data, somehow, for some reason, so I just spent awhile rerolling colour palettes until it looked right.
+          </p>
+
+          <p>
+            The TITLE and YOKOKU archives contain paired
+            resources named <code>t####.tim</code> and
+            <code>c####.tim</code>.
+          </p>
+
+          <h4>Original Colour Resource Header</h4>
+
+          <pre class="terminal"><code>Resource:
+EBG/TITLE.AR/c0201.tim
+
+Dengeki header:
+10 00 00 00 02 00 00 00
+70 00 00 00 A0 00 A0 00
+20 00 19 00
+
+0x00 : TIM signature
+0x04 : Flags (16-bit colour)
+0x08 : Declared block length = 112
+0x0C : X coordinate = 160
+0x0E : Y coordinate = 160
+0x10 : Width = 32
+0x12 : Height = 25
+0x14 : Colour payload begins</code></pre>
+
+          <p>
+            Although the block declares a length of 112 bytes,
+            the original colour resource occupies 1,620 bytes
+            and contains 1,600 bytes of colour data.
+          </p>
+
+          <p>
+            Reading the complete payload recovers 800 native
+            16-bit colour values, equivalent to fifty
+            separate palettes of sixteen colours each.
+          </p>
+
+          <div class="palette-diagram">
+
+            <div class="palette-header">
+              20-byte header
+            </div>
+
+            <div class="palette-data">
+              1,600-byte native colour payload
+            </div>
+
+          </div>
+
+          <pre class="terminal"><code>50 palettes × 16 colours × 2 bytes
+
+Palette offset:
+0x14 + palette_id × 0x20
+
+Colour offset:
+0x14 + palette_id × 0x20 + colour_index × 2</code></pre>
+
+          <h4>RGB555 Colour Conversion</h4>
+
+          <pre class="terminal"><code>red   = value &amp; 31
+green = (value &gt;&gt; 5) &amp; 31
+blue  = (value &gt;&gt; 10) &amp; 31
+stp   = (value &gt;&gt; 15) &amp; 1
+
+R8 = (red &lt;&lt; 3) | (red &gt;&gt; 2)
+G8 = (green &lt;&lt; 3) | (green &gt;&gt; 2)
+B8 = (blue &lt;&lt; 3) | (blue &gt;&gt; 2)</code></pre>
+
+          <h4>Texture Reconstruction</h4>
+
+          <p>
+            Each indexed texture has dimensions of
+            160 × 80 pixels. At four bits per pixel,
+            every pixel selects one of sixteen colours.
+          </p>
+
+          <p>
+            Dividing each fragment into 16 × 16 regions
+            produces fifty tiles, corresponding to the
+            fifty recovered palettes.
+          </p>
+
+          <pre class="terminal"><code>160 ÷ 16 = 10 tile columns
+ 80 ÷ 16 = 5 tile rows
+
+10 × 5 = 50 tile palettes
+
+Low nibble  = first pixel
+High nibble = second pixel</code></pre>
+
+          <p>
+            The portable restoration utility provides
+            selectable texture storage and palette ordering.
+            The default candidate uses linear indexed pixels
+            and row-major palette assignment.
+          </p>
+
+          <h4>Screen Fragment Assembly</h4>
+
+          <div class="screen-diagram">
+
+            <div>t0000.tim<br>c0000.tim<br>0, 0</div>
+
+            <div>t0001.tim<br>c0001.tim<br>160, 0</div>
+
+            <div>t0100.tim<br>c0100.tim<br>0, 80</div>
+
+            <div>t0101.tim<br>c0101.tim<br>160, 80</div>
+
+            <div>t0200.tim<br>c0200.tim<br>0, 160</div>
+
+            <div>t0201.tim<br>c0201.tim<br>160, 160</div>
+
+          </div>
+
+          <p class="small-note">
+            Six 160 × 80 fragments form one 320 × 240 image.
+          </p>
+
+          <h4>Original Texture Evidence</h4>
+
+          <pre class="terminal"><code>Dengeki TITLE.AR/t0000.tim
+
+Archive offset : 0x271C
+Resource size  : 6464 bytes
+
+SHA-256:
+963113fc222899d99b681802ce9a878743e7e84fab9bb24e37799d66724ab4ee
+
+
+Dengeki YOKOKU.AR/t0000.tim
+
+Archive offset : 0x271C
+Resource size  : 6464 bytes
+
+SHA-256:
+083ae982bcd8c0c99f60b354460093212aaafaa95aed12a8e7425b85a08857ea</code></pre>
+
+          <p>
+            All reconstructed colours originate from the
+            native binary palette resources.
+          </p>
+          <div class="artwork-grid">
+            <figure>
+              <img src="sheets/01_Branding.png"
+                   alt="sheet"
+                   loading="lazy">
+              <figcaption>
+                01_Branding
+              </figcaption>
+            </figure>
+
+
+                        <figure>
+              <img src="sheets/02_Ending1.png"
+                   alt="sheet"
+                   loading="lazy">
+              <figcaption>
+                02_Ending1
+              </figcaption>
+            </figure>
+
+
+                        <figure>
+              <img src="sheets/03_Ending2.png"
+                   alt="sheet"
+                   loading="lazy">
+              <figcaption>
+                03_Ending2
+              </figcaption>
+            </figure>
+            
+
+                        <figure>
+              <img src="sheets/04_Ending3.png"
+                   alt="sheet"
+                   loading="lazy">
+              <figcaption>
+                04_Ending3
+              </figcaption>
+            </figure>
+
+
+                        <figure>
+              <img src="sheets/05_Backgrounds.png"
+                   alt="sheet"
+                   loading="lazy">
+              <figcaption>
+                05_Backgrounds
+              </figcaption>
+            </figure>
+
+
+                        <figure>
+              <img src="sheets/06_Battle_Maps.png"
+                   alt="sheet"
+                   loading="lazy">
+              <figcaption>
+                06_Battle_Maps
+              </figcaption>
+            </figure>
+
+                                    <figure>
+              <img src="sheets/07_Title_Screen.png"
+                   alt="sheet"
+                   loading="lazy">
+              <figcaption>
+                07_Title_Screen
+              </figcaption>
+            </figure>
+
+                                    <figure>
+              <img src="sheets/08_Preview_Screen.png"
+                   alt="sheet"
+                   loading="lazy">
+              <figcaption>
+                08_Preview_Screen
+              </figcaption>
+            </figure>
+
+                                    <figure>
+              <img src="sheets/TITLE.AR_Comparison.png"
+                   alt="sheet"
+                   loading="lazy">
+              <figcaption>
+                TITLE.AR
+              </figcaption>
+            </figure>
+
+                                    <figure>
+              <img src="sheets/YOKOKU.AR_Comparison.png"
+                   alt="sheet"
+                   loading="lazy">
+              <figcaption>
+                YOKOKU.AR
+              </figcaption>
+            </figure>
+
+
+
+
+
+          </div>
+        </article>
+
+      </section>
+
+      <!-- MEMORY REFERENCES -->
+
+      <section class="panel" id="memory">
+
+        <h2 class="bar-heading">ADDRESSING AND BINARY REFERENCES</h2>
+
+        <article class="article">
+
+          <h3>Executable Offsets and RAM Addresses</h3>
+
+          <p>
+            PlayStation executables contain an 0x800-byte
+            header followed by their loadable program data.
+            The prototypes executable uses a
+            load address of 0x80010000.
+          </p>
+
+          <pre class="terminal"><code>PS-X EXE header size:
+0x800
+
+Program load address:
+0x80010000
+
+Static address conversion:
+
+RAM = 0x80010000 + file_offset - 0x800
+
+RAM = file_offset + 0x8000F800</code></pre>
+
+          <p>
+            This conversion applies to offsets within the
+            loaded executable segment. Message payload offsets,
+            archive member offsets and disc offsets require
+            separate addressing calculations.
+          </p>
+
+          <table class="research-table">
+
+            <thead>
+              <tr>
+                <th>Example</th>
+                <th>File offset</th>
+                <th>Static RAM address</th>
+              </tr>
+            </thead>
+
+            <tbody>
+
+              <tr>
+                <td>Dengeki Starlight</td>
+                <td><code>0xA93ED</code></td>
+                <td><code>0x800B8BED</code></td>
+              </tr>
+
+              <tr>
+                <td>Prelude Starlight</td>
+                <td><code>0xA94D9</code></td>
+                <td><code>0x800B8CD9</code></td>
+              </tr>
+
+              <tr>
+                <td>Dengeki Unused 21 default</td>
+                <td><code>0xADC10</code></td>
+                <td><code>0x800BD410</code></td>
+              </tr>
+
+              <tr>
+                <td>Prelude Unused 21 default</td>
+                <td><code>0xADCFC</code></td>
+                <td><code>0x800BD4FC</code></td>
+              </tr>
+
+            </tbody>
+
+          </table>
+
+          <h4>Prototype Unit Placement Format</h4>
+
+          <pre class="terminal"><code>Record size       : 100 bytes
+Packed unit word  : Record + 0x1C
+Candidate class   : Record + 0x5E
+
+Unit ID = packed_word &amp; 0x3FF</code></pre>
+
+          <h4>Original AR Container Format</h4>
+
+          <pre class="terminal"><code>Header:
+uint32_le entry_count
+
+Each member descriptor:
+uint32_le offset
+uint32_le size
+char[16]  filename
+
+Descriptor size: 24 bytes</code></pre>
+
+        </article>
+
+      </section>
+
+      <!-- SOURCES -->
+
+
+
+      <!-- ABOUT -->
+
+      <section class="panel" id="whatnow">
+
+        <h2 class="bar-heading">What Now?</h2>
+
+        <div class="panel-body">
+
+          <p>
+            Well, it looks like I've exhausted searching Emblem Saga for possible remnants, however I think it gave quite a decent amount of stuff showing its connections to Fire Emblem. I guess my next step is to datamine Berwick Saga - The sequel to TRS as it does have some known connections to FE64 and Fire Emblem.
+
+        </div>
+
+      </section>
+
+
+
+
+
+<section class="panel" id="credits">
+
+  <h2 class="bar-heading">CREDITS AND ACKNOWLEDGEMENTS</h2>
+
+  <div class="panel-body">
+
+    <p>
+      This project acknowledges the original developers,
+      artists, writers, interviewers, translators, researchers
+      and preservation communities whose work has contributed
+      to documenting the history of Fire Emblem 64,
+      Emblem Saga and TearRing Saga.
+    </p>
+
+    <h3>Original Game Development</h3>
+
+    <ul class="source-list">
+
+      <li>
+        <strong>Shouzou Kaga</strong> —
+        Creator of Fire Emblem and game designer and
+        scenario writer of TearRing Saga.
+      </li>
+
+      <li>
+        <strong>Mayumi Hirota</strong> —
+        Character illustrations and original artwork
+        for TearRing Saga and earlier Fire Emblem material.
+      </li>
+
+      <li>
+        <strong>Intelligent Systems</strong> —
+        Original development of the Fire Emblem series
+        and the cancelled Nintendo 64 project.
+      </li>
+
+      <li>
+        <strong>Tirnanog</strong> —
+        Development of Emblem Saga and TearRing Saga.
+      </li>
+
+      <li>
+        <strong>Nintendo</strong> —
+        Original publisher of the Fire Emblem series.
+      </li>
+
+      <li>
+        <strong>Enterbrain</strong> —
+        Publication of TearRing Saga and associated
+        historical promotional material.
+      </li>
+
+      <li>
+        <strong>MediaWorks / Dengeki PlayStation</strong> —
+        Contemporary promotional coverage and distribution
+        of the Emblem Saga demonstration.
+      </li>
+
+    </ul>
+
+    <h3>Original Games and Prototype Resources</h3>
+
+    <ul class="source-list">
+      <li>Fire Emblem: Maiden of Darkness — cancelled N64 project</li>
+      <li>Emblem Saga — Dengeki demonstration (2001)</li>
+      <li>TearRing Saga — Prelude demonstration (2001)</li>
+      <li>TearRing Saga: Yutona Eiyuu Senki (2001)</li>
+      <li>Fire Emblem: Genealogy of the Holy War (1996)</li>
+      <li>Fire Emblem: Thracia 776 (1999)</li>
+      <li>Fire Emblem: The Binding Blade (2002)</li>
+      <li>Fire Emblem: The Blazing Blade (2003)</li>
+      <li>Fire Emblem: The Sacred Stones (2004)</li>
+      <li>Fire Emblem: Path of Radiance (2005)</li>
+      <li>Fire Emblem: Radiant Dawn (2007)</li>
+    </ul>
+
+    <h3>Interviews and Publications</h3>
+
+    <ul class="source-list">
+
+      <li>
+        <strong>Shouzou Kaga / Famitsu</strong> —
+        Original pre-release Emblem Saga interview,
+        discussing its world, characters, narrative
+        and proposed gameplay systems.
+
+        <a href="https://serenesforest.net/general/emblem-saga/"
+           target="_blank" rel="noopener noreferrer">
+          Read the translated interview
+        </a>
+      </li>
+
+      <li>
+        <strong>Fire Emblem: Treasure (1999)</strong> —
+        interview with Shouzou Kaga discussing
+        the series, its creative direction and future projects.
+
+        <a href="https://serenesforest.net/general/interviews/holy-war/fire-emblem-treasure/page/88/"
+           target="_blank" rel="noopener noreferrer">
+          Read the translated interview
+        </a>
+      </li>
+
+      <li>
+        <strong>The Making of Fire Emblem (2015)</strong> —
+        Official retrospective publication containing
+        developer interviews, early concept artwork
+        and information concerning Fire Emblem 64.
+      </li>
+
+      <li>
+        <strong>Famitsu and Dengeki PlayStation</strong> —
+        Contemporary Japanese video game journalism,
+        interviews, screenshots and promotional coverage.
+      </li>
+
+    </ul>
+
+    <h3>Research and Translations</h3>
+
+    <ul class="source-list">
+
+      <li>
+        <strong>
+          <a href="https://serenesforest.net/"
+             target="_blank" rel="noopener noreferrer">
+            Serenes Forest
+          </a>
+        </strong> —
+        Historical documentation of Fire Emblem,
+        Emblem Saga and their development history.
+      </li>
+
+      <li>
+        <strong>VincentASM (Aveyn Knight)</strong> —
+        Serenes Forest historical research and
+        documentation, including the article
+        The Making of Fire Emblem 64.
+
+        <a href="https://serenesforest.net/2015/12/09/the-making-of-fire-emblem-64/"
+           target="_blank" rel="noopener noreferrer">
+          Read the article
+        </a>
+      </li>
+
+      <li>
+        <strong>TheEnd</strong> —
+        Translation of the first two questions of
+        the Famitsu Emblem Saga interview and
+        associated screenshot captions.
+      </li>
+
+      <li>
+        <strong>North2</strong> —
+        English translation work on the
+        Fire Emblem: Treasure interview.
+      </li>
+
+      <li>
+        <strong>Microwaveit</strong> —
+        Examination and summarisation of developer
+        interview material concerning Fire Emblem 64
+        in The Making of Fire Emblem.
+      </li>
+
+      <li>
+        <strong>Kirokan</strong> —
+        Provision of historical images from
+        The Making of Fire Emblem, contributing
+        to the documentation of the cancelled project.
+      </li>
+
+      <li>
+        <strong>
+          <a href="https://www.pegasusknight.com/"
+             target="_blank" rel="noopener noreferrer">
+            Pegasus Knight
+          </a>
+        </strong> —
+        Japanese game documentation and retail dialogue
+        transcripts used for narrative comparisons.
+      </li>
+
+      <li>
+        <strong>
+          <a href="https://shmuplations.com/"
+             target="_blank" rel="noopener noreferrer">
+            Shmuplations
+          </a>
+        </strong> —
+        Preservation and English translation of
+        historical Japanese developer interviews.
+      </li>
+
+    </ul>
+
+    <h3>Documentary and Video Research</h3>
+
+    <p>
+      Special acknowledgement is given to
+      <strong>Faerghast</strong> for his documentary
+      examining the origins of Fire Emblem 64,
+      Shouzou Kaga's departure from Intelligent Systems,
+      the development of Emblem Saga and the subsequent
+      legal dispute.
+    </p>
+
+
+
+    <p>
+      <a href="https://www.youtube.com/@Faerghast"
+         target="_blank" rel="noopener noreferrer">
+        Faerghast's YouTube Channel
+      </a>
+    </p>
+
+    <h3>Technical Resources</h3>
+
+    <ul class="source-list">
+
+      <li>
+        <strong>
+          <a href="https://psx-spx.consoledev.net/"
+             target="_blank" rel="noopener noreferrer">
+            PSX-SPX / Martin Korth
+          </a>
+        </strong> —
+        PlayStation hardware, executable and
+        graphical format documentation.
+      </li>
+
+      <li>
+        <strong>Python</strong> —
+        Binary analysis and decoder development.
+      </li>
+
+      <li>
+        <strong>Pillow</strong> —
+        Graphical reconstruction, font extraction
+        and image processing.
+      </li>
+
+      <li>
+        <strong>Capstone</strong> —
+        MIPS executable disassembly.
+      </li>
+
+      <li>
+        <strong>ChatGPT / OpenAI</strong> —
+        AI-assisted programming, binary analysis,
+        decoder development, contextual translation
+        and research documentation.
+      </li>
+
+    </ul>
+
+    <h3>Independent Preservation and Data Mining</h3>
+
+    <p>
+      Original binary investigation, prototype comparisons,
+      native text reconstruction, glyph identification,
+      graphical restoration and technical documentation
+      presented within this archive were undertaken as part
+      of the Fire Emblem 64/The Lost Maiden of Darkness
+      independent research project.
+    </p>
+
+    <p>
+      Previously documented historical information is
+      distinguished from discoveries independently recovered
+      or verified through the examination of original
+      game resources.
+    </p>
+
+    <h3>Copyright and Ownership</h3>
+
+    <p>
+      All original games, characters, dialogue, artwork,
+      music, promotional materials, trademarks and associated
+      intellectual property remain the property of their
+      respective rights holders.
+    </p>
+
+    <p>
+      The original documentary and its thumbnail belong
+      to their respective rights holders. External articles,
+      interviews and translations retain their original
+      attribution and copyright.
+    </p>
+
+    <p>
+      The MIT License applies exclusively to original
+      project material that the contributors have the
+      necessary rights to license.
+    </p>
+
+    <div class="research-note">
+
+      This is an independent, unofficial preservation
+      and reverse-engineering project. It is not affiliated
+      with, sponsored by or endorsed by Nintendo,
+      Intelligent Systems, Tirnanog, Enterbrain,
+      MediaWorks or the external researchers and
+      content creators acknowledged above.
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+
+    </main>
+
+  </div>
+
+  <footer class="site-footer">
+
+    <p>
+      Fire Emblem 64/The Lost Maiden of Darkness
+    </p>
+
+    <p>
+      Independent preservation and reverse-engineering research
+      / 2026
+    </p>
+
+    <p>
+      Original game material belongs to its respective
+      copyright holders.
+    </p>
+
+        <p>
+      Research by Ｄｉａ！♪～☆
+    </p>
+
+    <p><a href="#home">Return to top ▲</a></p>
+
+  </footer>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="image-lightbox"
+     id="imageLightbox"
+     role="dialog"
+     aria-modal="true"
+     aria-label="Enlarged image"
+     aria-hidden="true">
+
+  <button class="lightbox-close"
+          id="lightboxClose"
+          aria-label="Close image">
+    &times;
+  </button>
+
+<div class="lightbox-viewport" id="lightboxViewport">
+
+  <div class="lightbox-canvas">
+
+    <img class="lightbox-image"
+         id="lightboxImage"
+         alt="">
+
+  </div>
+
+</div>
+
+  <div class="lightbox-caption"
+       id="lightboxCaption">
+  </div>
+
+  <div class="lightbox-controls">
+
+    <button id="zoomOut" aria-label="Zoom out">−</button>
+
+    <span class="lightbox-percentage"
+          id="zoomPercentage">
+      100%
+    </span>
+
+    <button id="zoomIn" aria-label="Zoom in">+</button>
+
+    <button id="zoomReset">RESET</button>
+
+  </div>
+
+</div>
+
+<script src="lightbox.js"></script>
+</body>
+</html>
